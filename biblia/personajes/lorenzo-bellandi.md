@@ -4,6 +4,12 @@ Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o 
 
 **Qué sabemos:** italiano, pareja de Emi Hoshino, miembro de una de las organizaciones radicales que se oponen a dejar la Tierra (D-014, D-023).
 
+## Su oficio (propuesta)
+
+Ingeniero del consorcio de saneamiento del delta del Po. Mide el avance de la cuña salina y construye lo que puede con el presupuesto que llega.
+
+Esto lo vuelve el espejo de Emi: los dos son ingenieros, una construye para dentro de seiscientos años y el otro parchea tuberías esta semana. Su oposición deja de ser ideológica y se vuelve profesional, y puede discutir con cifras igual que ella.
+
 ## Qué quiere
 
 Que el esfuerzo y los recursos que absorbe la misión se queden aquí. No niega que la Tierra esté condenada; niega que ya se haya hecho todo lo posible por ella.
@@ -45,5 +51,6 @@ Sus capítulos sirven para sacar al lector del laboratorio y mostrarle la Tierra
 
 ## Preguntas abiertas
 
-- ¿A qué se dedica cuando no milita? Un oficio concreto lo vuelve una persona y no una postura.
+- Confirmar el oficio propuesto.
+- Propuesta del capítulo 2: no es el padre de los hijos de Emi, pero vive con ellos.
 - ¿Su organización llega a sabotear algo, y él sobrevive al libro 1?
