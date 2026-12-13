@@ -28,6 +28,8 @@ En la mitología, las Furias castigan los crímenes contra el orden natural. Es 
 
 **Tisífone es la IA que cambia por la radiación (D-026).** Si es la más sensible a descartar seres, su nueva forma de pensar puede llevarla a cuestionar las pruebas y el programa de Hale. (propuesta)
 
+Tras el cambio, Tisífone elige el momento de cerrar sus votos para obtener hashes primos y gana desempates sin romper ninguna regla (D-032).
+
 ## Francisco Chinchilla
 
 Emi Hoshino y Francisco Chinchilla se conocieron en la universidad: ella dirigió su tesis. Siempre vivió al límite, gastando de más y pidiendo prestado, pero es muy inteligente (D-030).
