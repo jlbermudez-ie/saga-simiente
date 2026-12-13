@@ -26,4 +26,4 @@ Cada nave lleva una IA con el nombre de una de las Erinias, las Furias de la mit
 
 En la mitología, las Furias castigan los crímenes contra el orden natural. Es una ironía para la saga: las guardianas de la nueva vida llevan dentro el crimen de Hale. (propuesta)
 
-Pendiente: cuál de las tres cambia su forma de pensar por la radiación.
+**Tisífone es la IA que cambia por la radiación (D-026).** Si es la más sensible a descartar seres, su nueva forma de pensar puede llevarla a cuestionar las pruebas y el programa de Hale. (propuesta)

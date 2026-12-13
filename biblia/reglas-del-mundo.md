@@ -10,14 +10,13 @@ Las naves viajan durante siglos al 1% de la velocidad de la luz, gobernadas por 
 
 ## Velocidad y destino
 
-Velocidad de crucero: 1% de la velocidad de la luz (D-021). Destino: la estrella siguiente a Próxima Centauri (D-022, pendiente confirmar cuál).
+- **Velocidad de crucero:** 1% de la velocidad de la luz (D-021).
+- **Destino:** la estrella de Barnard (D-022), una enana roja a 5.96 años luz. Es la estrella aislada más cercana al Sol después del sistema de Alfa Centauri.
+- **Duración:** unos 600 años de crucero, más la aceleración y el frenado; la llegada se estima hacia el año 620.
+- **Planetas conocidos hoy:** cuatro planetas rocosos confirmados en 2024–2025, todos con menos masa que la Tierra y más cerca de su estrella que Mercurio del Sol. Son demasiado calientes para la vida.
+- La dilatación del tiempo es despreciable. Aun al 1% de la luz, un grano de polvo golpea con mucha energía.
 
-| Destino posible | Distancia | Viaje al 1% de la luz |
-| --- | --- | --- |
-| Alfa Centauri A y B (mismo sistema que Próxima) | ~4.4 años luz | ~440 años |
-| Estrella de Barnard (siguiente sistema) | ~6 años luz | ~600 años |
-
-Los tiempos no incluyen la aceleración y el frenado. La dilatación del tiempo es despreciable. Aun al 1% de la luz, un grano de polvo golpea con mucha energía.
+Fuentes: [Big Think](https://bigthink.com/starts-with-a-bang/confirmed-exoplanets-nearest-single-star/), [Space.com](https://www.space.com/the-universe/exoplanets/4-rocky-exoplanets-found-around-barnards-star-one-of-the-suns-nearest-neighbors).
 
 ## Las tres IA y la votación
 
@@ -33,7 +32,7 @@ Los tiempos no incluyen la aceleración y el frenado. La dilatación del tiempo 
 
 ## Rayos cósmicos y la IA "diferente"
 
-- La radiación, más intensa de lo estimado, altera el funcionamiento de una de las tres naves.
+- La radiación, más intensa de lo estimado, altera el funcionamiento de la nave de Tisífone (D-026).
 - La IA se reajusta: sus tres copias internas adoptan la misma nueva configuración. La redundancia detecta desacuerdos, no cambios coherentes, así que no hay daño que demostrar.
 - Las otras dos IA la consideran diferente, no dañada, y no pueden anularla.
 - Paralelo: la misma radiación altera el ADN de la vida que llevan.
