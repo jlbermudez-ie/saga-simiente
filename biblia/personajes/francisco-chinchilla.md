@@ -1,0 +1,50 @@
+# Francisco Chinchilla
+
+Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o descartar.
+
+**Qué sabemos:** científico del equipo de Emi Hoshino, corrompido por Richard Hale (D-014, D-023). Se conocieron en la universidad, donde ella dirigió su tesis. Siempre vivió al límite, gastando de más y pidiendo prestado, pero es muy inteligente (D-030). Inserta el ADN de los políticos y el adoctrinamiento donde Emi no lo detecta.
+
+## Qué quiere
+
+Primero, dejar de deber. Después, que alguien registre que él también estuvo ahí.
+
+Es tan bueno como Emi y lo sabe. La diferencia entre los dos nunca fue el talento: fue que ella supo esperar y él no. En la misión más importante de la historia, su nombre va a quedar en una lista de colaboradores.
+
+## Qué teme
+
+La cara de Emi. No las consecuencias legales, no el juicio público: el momento exacto en que ella entienda.
+
+## Cómo se lo justifica
+
+No se dice a sí mismo que se vendió. Se dice que resolvió un problema:
+
+- Lo que Hale pide es una variable más entre miles. Un sesgo mínimo en un programa educativo que ni siquiera va a ejecutarse en seis siglos.
+- La misión necesitaba el dinero de Hale. Alguien tenía que pagar el precio y a él le tocó firmarlo.
+- Si no lo hacía él, lo habría hecho otro, peor y con menos cuidado. Él al menos se aseguró de que no rompiera nada.
+
+Ese tercer argumento es el que lo condena, porque es el que casi es cierto.
+
+## Cómo lo esconde
+
+Conoce la forma de revisar de Emi porque ella se la enseñó. Sabe qué mira primero, qué da por bueno y en qué capa deja de leer línea por línea. No esconde el adoctrinamiento en un lugar oscuro: lo pone donde ella ya confió una vez.
+
+## Su arco en el libro 1
+
+Una sucesión de pasos pequeños, cada uno defendible por separado, que al final no se parecen a nada que él hubiera aceptado al principio.
+
+Sugerencia de estructura: empieza como un favor sin dinero de por medio (una opinión, una presentación, un contacto), y el dinero aparece después, cuando retroceder ya costaría más que seguir.
+
+## Como narrador
+
+Es el narrador más valioso del libro, porque permite que el lector sepa antes que Emi. Cada escena entre ellos se vuelve insoportable: el lector ve la trampa y la ve a ella confiar.
+
+Su voz es más rápida que la de Emi, más defensiva, con explicaciones que nadie le pidió.
+
+## Pregunta que encarna
+
+¿En qué momento deja de ser un favor y se vuelve un crimen?
+
+## Preguntas abiertas
+
+- ¿Lo descubren en el libro 1, o la misión parte sin que nadie lo sepa?
+- ¿A quién le debe dinero y qué pasa si no paga? Eso define si actúa por miedo o por ambición.

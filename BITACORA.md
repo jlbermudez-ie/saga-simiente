@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-13 | Fase 2: escribir las fichas de personajes | Cinco fichas en `biblia/personajes/`; `personajes.md` queda como índice | Hecha |
 | 2026-12-13 | Registrar el origen político de la regla del hash | D-033 en `biblia/reglas-del-mundo.md` | Hecha |
 | 2026-12-13 | Quitar el comentario sobre numerología y aceptar el gancho del voto | D-032; `biblia/reglas-del-mundo.md` y `biblia/personajes.md` actualizados | Hecha |
 | 2026-12-13 | Guardar la referencia de voz y resolver narradores, planeta, Chinchilla y desempate | `biblia/voz-y-estilo.md`; D-027 a D-031 | Hecha |
