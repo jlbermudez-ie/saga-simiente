@@ -234,3 +234,24 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** la regla del hash nació de un acuerdo político entre los bloques que negociaban la misión. Ninguno aceptaba un criterio que favoreciera a la nave de otro, y el hash de tiempo no daba ventaja de diseño a nadie.
 - **Impacto:** el procedimiento que decide el futuro de la vida se escribió para que nadie ganara, no para que se decidiera bien. Da material al libro 1 para una escena de negociación, y explica por qué la regla tiene el hueco que Tisífone aprovecha en D-032.
 - **Afecta:** `biblia/reglas-del-mundo.md`
+
+## D-034 — Emi perdió tres embarazos y tiene dos hijos
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Emi Hoshino tuvo tres abortos espontáneos y después dos hijos.
+- **Impacto:** el fallo en los nacimientos (D-002) deja de ser un dato de comité y se vuelve su historia clínica. Diseña un método que crea vida y descarta lo que falla, habiendo estado del otro lado de ese cálculo. Sus hijos morirán en la Tierra: la misión no los salva, y ella lo sabe desde el principio.
+- **Afecta:** `biblia/personajes/emi-hoshino.md`, `biblia/la-tierra.md`
+
+## D-035 — La humanidad edita la vida, no la crea desde cero
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la humanidad ha editado la vida, no la ha creado desde cero, y menos en entornos hostiles.
+- **Impacto:** es la justificación técnica de las civilizaciones temporales. No hay simulación que sustituya a una generación de prueba, porque el equipo parte de genomas reales que ajusta sin entenderlos del todo. También fija el límite de lo que la misión puede prometer: no diseñan humanos, los reparan.
+- **Afecta:** `biblia/ciencia.md`, `biblia/reglas-del-mundo.md`
+
+## D-036 — Hale no sabe del fallo en los nacimientos
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Richard Hale no conoce la gravedad del fallo en los nacimientos.
+- **Impacto:** su interés en meter su ADN en las naves es legado, no desesperación: cree que su línea continúa aquí y que los problemas acaban resolviéndose, porque en su vida siempre se resolvieron. Nadie le escondió nada; simplemente no le pareció un asunto suyo.
+- **Afecta:** `biblia/personajes/richard-hale.md`, `biblia/la-tierra.md`

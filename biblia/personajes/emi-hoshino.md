@@ -10,6 +10,17 @@ Que la vida sobreviva en algún lado. No se lo plantea como esperanza sino como 
 
 Debajo hay algo que no admite en voz alta: quiere que lo que llegue siga siendo reconocible como humano. No le basta con que algo vivo pise ese planeta.
 
+## Sus hijos
+
+Emi perdió tres embarazos antes de tener a sus dos hijos (D-034). Es la estadística de D-002 vivida en carne propia, tres veces, antes de que fuera estadística.
+
+Consecuencias (propuesta):
+
+- Cuando el Consejo discute tasas de malformación, ella no oye un argumento: oye su propia historia clínica. Nunca lo dice en una junta.
+- Diseña un método para crear vida y descartar lo que falla, y ella ya estuvo del otro lado de ese cálculo. Eso vuelve insoportable el protocolo de civilizaciones temporales, y también explica por qué nadie está mejor calificada para escribirlo.
+- Sus dos hijos son la razón por la que no puede irse de la Tierra ni en sueños, y por la que entiende a Lorenzo mejor de lo que admite: ella también está construyendo algo para gente que no va a conocer.
+- Sus hijos van a morir aquí. La misión no los salva. Emi lo sabe desde el primer día.
+
 ## Qué teme
 
 Que el procedimiento funcione y el resultado no valga la pena. Que dentro de seiscientos años despierte en Barnard una especie que comparta su ADN y nada más: sin música, sin duda, sin la capacidad de preguntarse si lo que hace está bien.
@@ -48,5 +59,6 @@ Las mejores escenas de los dos no son peleas, son silencios eficientes: dos pers
 
 ## Preguntas abiertas
 
-- ¿Tiene hijos, o quiso tenerlos en un mundo donde los nacimientos salen mal (D-002)? Esto cambiaría mucho su relación con la misión.
+- ¿Qué edad tienen sus hijos durante el libro 1, y aparecen en escena?
+- ¿Lorenzo es el padre?
 - ¿Qué la puso al frente: mérito técnico, equilibrio político entre bloques, o que nadie más quiso el puesto?
