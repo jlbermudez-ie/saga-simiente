@@ -2,6 +2,17 @@
 
 Antes de escribir prosa se cierra la base de la saga y se baja el libro 1 a capítulos.
 
+## Lo que está esperando una decisión tuya
+
+Las fases 1 a 4 están hechas. Para seguir escribiendo capítulos hace falta esto:
+
+1. **Las cuatro decisiones grandes de la escaleta** (`libros/libro-1/escaleta.md`, al final): si Chinchilla es descubierto, si Lorenzo avisa, si Emi lanza sabiendo, y si Hale narra el capítulo 11.
+2. **El borrador del capítulo 2** (`libros/libro-1/capitulos/02-lo-que-se-queda.md`): sirve para calibrar cómo salen mis borradores. Propone el oficio de Lorenzo y que no es el padre de los hijos de Emi.
+3. **El reparto de escritura** propuesto en la escaleta.
+4. **Las preguntas abiertas del libro 1** en `biblia/preguntas-abiertas.md`, sobre todo la época.
+5. **Títulos** de la saga y del libro 1.
+6. **Ritmo de trabajo:** cuántas sesiones por semana.
+
 ## Fase 1. Cerrar la base de la saga
 
 Objetivo: que ninguna decisión pendiente frene la escritura.
@@ -21,7 +32,7 @@ Objetivo: personajes con motivaciones propias, no solo funciones en la trama.
 
 Entregable: `biblia/personajes.md` ampliado.
 
-## Fase 3. Mundo y ciencia del libro 1 — hecha
+## Fase 3. Mundo y ciencia del libro 1
 
 Objetivo: que el lector crea en la Tierra del libro 1.
 
@@ -31,7 +42,7 @@ Objetivo: que el lector crea en la Tierra del libro 1.
 
 Entregable: notas de mundo en `biblia/`, con fuentes cuando haya datos reales.
 
-## Fase 4. Escaleta del libro 1 — en curso
+## Fase 4. Escaleta del libro 1
 
 Objetivo: el mapa completo del libro antes de escribir.
 
