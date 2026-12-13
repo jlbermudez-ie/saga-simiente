@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-13 | Guardar la referencia de voz y resolver narradores, planeta, Chinchilla y desempate | `biblia/voz-y-estilo.md`; D-027 a D-031 | Hecha |
 | 2026-12-13 | Fijar destino en Barnard, elegir a Tisífone y definir el flujo de ramas y PR | D-022 confirmada, D-026; línea de tiempo recalculada (~620 años); flujo de Git en `CLAUDE.md` | Hecha |
 | 2026-12-13 | Registrar nombres, velocidad, destino, IA y modo de escritura | D-021 a D-025; biblia actualizada; línea de tiempo marcada para recalcular | Hecha |
 | 2026-12-13 | Crear la bitácora de tareas y el registro de decisiones | `BITACORA.md` y `DECISIONES.md` con las decisiones D-001 a D-020 | Hecha |

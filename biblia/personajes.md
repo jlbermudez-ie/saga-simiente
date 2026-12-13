@@ -27,3 +27,14 @@ Cada nave lleva una IA con el nombre de una de las Erinias, las Furias de la mit
 En la mitología, las Furias castigan los crímenes contra el orden natural. Es una ironía para la saga: las guardianas de la nueva vida llevan dentro el crimen de Hale. (propuesta)
 
 **Tisífone es la IA que cambia por la radiación (D-026).** Si es la más sensible a descartar seres, su nueva forma de pensar puede llevarla a cuestionar las pruebas y el programa de Hale. (propuesta)
+
+## Francisco Chinchilla
+
+Emi Hoshino y Francisco Chinchilla se conocieron en la universidad: ella dirigió su tesis. Siempre vivió al límite, gastando de más y pidiendo prestado, pero es muy inteligente (D-030).
+
+Consecuencias para el libro 1 (propuesta):
+
+- La deuda es la puerta por donde entra Hale: no hace falta convencerlo de nada, basta con cubrirle lo que debe.
+- Emi lo defiende cuando otros desconfían de él, porque ella lo formó. Esa confianza es la rendija por la que pasa el adoctrinamiento.
+- Chinchilla es lo bastante bueno para esconder su trabajo donde su propia maestra no lo busque.
+- Como narrador, puede creerse con la razón: él no se vendió, él resolvió un problema que nadie más iba a resolverle.
