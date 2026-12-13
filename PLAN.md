@@ -2,7 +2,7 @@
 
 Antes de escribir prosa se cierra la base de la saga y se baja el libro 1 a capítulos.
 
-## Fase 1. Cerrar la base de la saga — en curso
+## Fase 1. Cerrar la base de la saga
 
 Objetivo: que ninguna decisión pendiente frene la escritura.
 
@@ -11,12 +11,13 @@ Objetivo: que ninguna decisión pendiente frene la escritura.
 
 Se necesita del autor: decisiones. Entregable: biblia sin pendientes críticos.
 
-## Fase 2. Personajes a fondo
+## Fase 2. Personajes a fondo — en curso
 
 Objetivo: personajes con motivaciones propias, no solo funciones en la trama.
 
-- [ ] Fichas de Emi Hoshino, su pareja, Richard Hale, el científico corrompido y figuras de la entidad internacional: historia, deseos, miedos, arco
-- [ ] Personalidad de cada una de las tres IA antes del cambio por radiación
+- [x] Fichas de Emi Hoshino, Lorenzo Bellandi, Richard Hale y Francisco Chinchilla en `biblia/personajes/`
+- [ ] Figuras concretas dentro del Consejo para la Continuidad de la Vida
+- [x] Personalidad de cada una de las tres IA, en `biblia/personajes/las-tres-ia.md`
 
 Entregable: `biblia/personajes.md` ampliado.
 

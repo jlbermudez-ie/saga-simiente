@@ -1,0 +1,49 @@
+# Lorenzo Bellandi
+
+Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o descartar.
+
+**Qué sabemos:** italiano, pareja de Emi Hoshino, miembro de una de las organizaciones radicales que se oponen a dejar la Tierra (D-014, D-023).
+
+## Qué quiere
+
+Que el esfuerzo y los recursos que absorbe la misión se queden aquí. No niega que la Tierra esté condenada; niega que ya se haya hecho todo lo posible por ella.
+
+## Su argumento, en serio
+
+No es un fanático y la saga no debe tratarlo como tal. Su caso es sólido:
+
+- **La misión es una coartada moral.** Permite que la humanidad sienta que hizo algo mientras sigue fracasando aquí. Es más fácil financiar una semilla que cambiar lo que nos trajo hasta este punto.
+- **Nadie va a verificar nada.** Seiscientos años (D-022). Ninguna persona viva sabrá si funcionó. Eso no es ciencia, es fe con presupuesto.
+- **Se envía una promesa, no gente.** No va ningún ser vivo. Se manda la receta de la vida y se confía en que una máquina la cocine bien, sola, durante seis siglos.
+- **El dinero tiene dueño.** Cada peso que entra a la misión viene de alguien que quiere algo a cambio, y eso se nota en el diseño. En esto tiene más razón de la que sabe (D-019, D-030).
+
+## Qué teme
+
+Que su convicción sea envidia. Que todo su discurso sea el de un hombre que no soporta competir con algo tan grande, y que si Emi dejara la misión mañana, él perdería la causa junto con el pleito.
+
+## Su defecto
+
+Necesita tener razón más de lo que necesita ganar. Es capaz de desmontar un argumento ajeno con una precisión que no convence a nadie, porque humilla.
+
+## Su arco en el libro 1
+
+Es el moderado dentro de los radicales: cree en la causa y no en los métodos. Esa posición lo deja sin lugar. Para su grupo, dormir con la directora de la misión lo vuelve sospechoso; para la gente de Emi, él es el enemigo en la casa.
+
+Camino propuesto: su grupo decide actuar y él se entera tarde, o se entera a tiempo y tiene que elegir entre avisar o no. Si avisa, traiciona a los suyos; si calla, traiciona a Emi. Cualquiera de las dos lo deja solo.
+
+La saga no debe darle la razón ni quitársela.
+
+## Como narrador
+
+Voz más caliente que la de Emi, más retórica, más dada a la frase que remata. Es el único narrador que se dirige al lector como a un jurado. Donde Emi da cifras, él da consecuencias humanas.
+
+Sus capítulos sirven para sacar al lector del laboratorio y mostrarle la Tierra que se está quedando.
+
+## Pregunta que encarna
+
+¿Salvar la vida allá justifica dejar de salvarla aquí?
+
+## Preguntas abiertas
+
+- ¿A qué se dedica cuando no milita? Un oficio concreto lo vuelve una persona y no una postura.
+- ¿Su organización llega a sabotear algo, y él sobrevive al libro 1?

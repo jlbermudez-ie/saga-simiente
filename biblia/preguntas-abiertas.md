@@ -4,6 +4,20 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 
 ## Pendientes
 
+### Del libro 1
+
+- [ ] ¿Emi tiene hijos, o quiso tenerlos en un mundo donde los nacimientos salen mal?
+- [ ] ¿Qué puso a Emi al frente de la misión?
+- [ ] ¿A qué se dedica Lorenzo cuando no milita, y sobrevive al libro 1?
+- [ ] ¿Richard Hale narra algún capítulo?
+- [ ] ¿Hale tiene descendencia viva, y sabe del fallo en los nacimientos?
+- [ ] ¿Descubren a Chinchilla en el libro 1, o la misión parte sin que nadie lo sepa?
+- [ ] ¿A quién le debe dinero Chinchilla y qué pasa si no paga?
+- [ ] ¿Qué bloque dio forma a las prioridades de cada IA?
+- [ ] ¿El adoctrinamiento de Hale tocó las prioridades de alguna IA?
+
+### Del resto de la saga
+
 - [ ] En qué momento del viaje notan Alecto y Megera que Tisífone gana demasiados desempates (D-032).
 - [ ] Cuándo empieza a cambiar la IA diferente y qué decisión suya resulta acertada.
 - [ ] Qué generación protagoniza el libro 2 y qué saben al nacer: idioma, matemáticas, historia.
