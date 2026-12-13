@@ -44,7 +44,8 @@ Entregable: `libros/libro-1/escaleta.md`.
 
 Objetivo: primer borrador completo, capítulo por capítulo.
 
-- [ ] Decidir quién escribe la prosa: el autor (Claude edita), Claude propone y el autor reescribe, o mixto
+- [x] Decidir quién escribe la prosa: mixto (D-025)
+- [ ] Asignar en la escaleta qué escenas escribe el autor y cuáles propone Claude
 - [ ] Un capítulo por archivo en `libros/libro-1/capitulos/`
 - [ ] Revisar cada capítulo contra la biblia
 
@@ -57,6 +58,6 @@ Entregable: manuscrito del libro 1.
 
 ## Pendiente del autor para arrancar
 
-- [ ] Quién escribe la prosa: autor, Claude o mixto
+- [x] Quién escribe la prosa: mixto (D-025)
 - [ ] Un ejemplo de su escritura (aunque sea una página) para conocer su voz
 - [ ] Ritmo de trabajo: sesiones por semana

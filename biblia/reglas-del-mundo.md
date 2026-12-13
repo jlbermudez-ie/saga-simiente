@@ -1,6 +1,6 @@
 # Reglas del mundo
 
-Las naves viajan durante siglos a un máximo del 5% de la velocidad de la luz, gobernadas por tres IA que deciden por votación.
+Las naves viajan durante siglos al 1% de la velocidad de la luz, gobernadas por tres IA que deciden por votación.
 
 ## Las naves
 
@@ -8,14 +8,16 @@ Las naves viajan durante siglos a un máximo del 5% de la velocidad de la luz, g
 - Llevan maquinaria, laboratorios y una biblioteca genética de humanos, plantas, animales e insectos, además del acervo cultural, musical y científico.
 - No viaja ningún ser vivo al partir.
 
-## Velocidad y distancias
+## Velocidad y destino
 
-| Destino | Al 1% de la luz | Al 5% de la luz |
+Velocidad de crucero: 1% de la velocidad de la luz (D-021). Destino: la estrella siguiente a Próxima Centauri (D-022, pendiente confirmar cuál).
+
+| Destino posible | Distancia | Viaje al 1% de la luz |
 | --- | --- | --- |
-| Próxima Centauri (4.2 años luz) | ~420 años | ~85 años |
-| Una estrella a ~12 años luz | ~1,200 años | ~240 años |
+| Alfa Centauri A y B (mismo sistema que Próxima) | ~4.4 años luz | ~440 años |
+| Estrella de Barnard (siguiente sistema) | ~6 años luz | ~600 años |
 
-Destino propuesto: una estrella a 10–15 años luz, con velocidad de crucero entre 3% y 5%. La dilatación del tiempo es menor al 0.2%, así que no hace falta relatividad compleja. A esta velocidad, un grano de polvo golpea con la energía de una explosión.
+Los tiempos no incluyen la aceleración y el frenado. La dilatación del tiempo es despreciable. Aun al 1% de la luz, un grano de polvo golpea con mucha energía.
 
 ## Las tres IA y la votación
 
@@ -27,7 +29,7 @@ Destino propuesto: una estrella a 10–15 años luz, con velocidad de crucero en
 ## Comunicación
 
 - Entre naves: las señales viajan a la velocidad de la luz y, como las naves se mueven juntas, el retraso depende solo de la distancia. A 1 millón de km son ~3.3 segundos; para una IA eso es mucho tiempo para pensar sola.
-- Con la Tierra: el retraso crece con el viaje. Al año 100 cada mensaje tarda ~5 años en llegar; al año 300, ~15 años.
+- Con la Tierra: el retraso crece con el viaje. Al 1% de la luz, al año 100 cada mensaje tarda ~1 año en llegar; al año 300, ~3 años; al llegar a Barnard, ~6 años.
 
 ## Rayos cósmicos y la IA "diferente"
 

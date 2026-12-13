@@ -1,6 +1,8 @@
 # Línea de tiempo
 
-El viaje dura unos 350 años con un destino a ~12 años luz y crucero al 5% de la luz. Los años se cuentan desde el lanzamiento y son aproximados.
+> **Por recalcular:** esta tabla supone crucero al 5% de la luz y un viaje de ~350 años. Con D-021 (1% de la luz) el viaje dura entre ~440 y ~600 años, según la estrella destino. Se recalcula cuando se confirme D-022.
+
+Los años se cuentan desde el lanzamiento y son aproximados.
 
 | Época | Qué pasa | Libro |
 | --- | --- | --- |

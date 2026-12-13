@@ -1,6 +1,6 @@
 # El adoctrinamiento de Richard Hale
 
-Hale siembra dos cosas en la misión: una ética capitalista del trabajo y una pequeña ventaja para su linaje que, con los siglos, se vuelve poder.
+Richard Hale, presidente de Advanced Global Business, siembra dos cosas en la misión: una ética capitalista del trabajo y una pequeña ventaja para su linaje que, con los siglos, se vuelve poder.
 
 ## Lo que impone
 

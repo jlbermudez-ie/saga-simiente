@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-13 | Registrar nombres, velocidad, destino, IA y modo de escritura | D-021 a D-025; biblia actualizada; línea de tiempo marcada para recalcular | Hecha |
 | 2026-12-13 | Crear la bitácora de tareas y el registro de decisiones | `BITACORA.md` y `DECISIONES.md` con las decisiones D-001 a D-020 | Hecha |
 | 2026-12-13 | Pasar la biblia y el plan al repositorio | Biblia en `biblia/`, `PLAN.md`, `CLAUDE.md` y `README.md` | Hecha |
 | 2026-12-13 | Definir el plan de trabajo | Plan de seis fases, de cerrar la base a escribir los cuatro libros | Hecha |

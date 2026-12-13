@@ -32,6 +32,7 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 
 ## D-005 — Velocidad máxima del 5% de la luz
 
+- **Estado:** Reemplazada por D-021
 - **Fecha:** 2026-12-13
 - **Decisión:** la tecnología alcanza el 1% de la velocidad de la luz y puede llegar al 5%. El viaje es muy largo.
 - **Impacto:** el viaje dura siglos y caben varias generaciones de prueba. La relatividad no es relevante. El polvo interestelar se vuelve un peligro real.
@@ -141,3 +142,39 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** todo el trabajo de la saga se lleva en el repositorio `jlbermudez-ie/saga-simiente`.
 - **Impacto:** la biblia, el plan, la bitácora y los manuscritos viven aquí; el documento de Claude Docs ya no se actualiza.
 - **Afecta:** `README.md`, `CLAUDE.md`
+
+## D-021 — Velocidad de crucero del 1% de la luz
+
+- **Fecha:** 2026-12-13
+- **Reemplaza a:** D-005
+- **Decisión:** las naves viajan al 1% de la velocidad de la luz.
+- **Impacto:** el viaje pasa de ~350 años a entre ~440 y ~600 años, según el destino. Caben más generaciones de prueba (hasta unas 15 a 20) y la Tierra se aleja más despacio: los mensajes tardan menos en llegar que con el 5%, pero el viaje es más largo. Hay que recalcular la línea de tiempo.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/linea-de-tiempo.md`
+
+## D-022 — Destino: la estrella siguiente a Próxima Centauri
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la misión busca la estrella siguiente a Próxima Centauri. Pendiente confirmar si es Alfa Centauri A/B (mismo sistema, ~4.4 años luz) o la estrella de Barnard (siguiente sistema, ~6 años luz).
+- **Impacto:** fija la duración del viaje y el tipo de estrella. Barnard es una enana roja con cuatro planetas confirmados, todos demasiado calientes para la vida; eso obliga a decidir qué planeta se busca.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/linea-de-tiempo.md`
+
+## D-023 — Nombres del reparto humano
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la científica es Emi Hoshino; su pareja italiana, Lorenzo Bellandi; el presidente de la multinacional, Richard Hale, de Advanced Global Business; la entidad paralela a la ONU, el Consejo para la Continuidad de la Vida; el científico corrompido, Francisco Chinchilla.
+- **Impacto:** el reparto del libro 1 queda completo para empezar las fichas de personajes (fase 2).
+- **Afecta:** `biblia/personajes.md`, `biblia/adoctrinamiento.md`
+
+## D-024 — Las tres IA llevan nombres de las Furias
+
+- **Fecha:** 2026-12-13
+- **Decisión:** las tres IA se llaman como las Erinias de la mitología griega: Alecto, Megera y Tisífone.
+- **Impacto:** las Furias castigan los crímenes contra el orden natural, lo que da ironía a la saga: las guardianas de la vida cargan el crimen de Hale. Falta decidir cuál de ellas cambia por la radiación.
+- **Afecta:** `biblia/personajes.md`
+
+## D-025 — La prosa se escribe en modo mixto
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la escritura será mixta entre el autor y Claude.
+- **Impacto:** hay que definir en la escaleta qué escenas escribe el autor y cuáles propone Claude, y cuidar que la voz final sea la del autor.
+- **Afecta:** `PLAN.md`, `CLAUDE.md`
