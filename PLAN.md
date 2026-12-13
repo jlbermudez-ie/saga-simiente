@@ -35,9 +35,10 @@ Entregable: notas de mundo en `biblia/`, con fuentes cuando haya datos reales.
 
 Objetivo: el mapa completo del libro antes de escribir.
 
-- [ ] Definir extensión (referencia: 80,000–100,000 palabras, 25–35 capítulos)
-- [ ] Por capítulo: punto de vista, qué pasa, qué cambia, qué pregunta deja abierta
-- [ ] Ubicar los interludios de las IA y las pistas de la desviación futura
+- [x] Extensión definida: 32 capítulos, ~90,000 palabras
+- [x] Escaleta capítulo por capítulo en `libros/libro-1/escaleta.md`
+- [x] Interludios de las IA ubicados (tras los capítulos 18 y 24, y el 32)
+- [ ] Sembrar en la escaleta las pistas de la desviación futura
 
 Entregable: `libros/libro-1/escaleta.md`.
 
@@ -46,7 +47,8 @@ Entregable: `libros/libro-1/escaleta.md`.
 Objetivo: primer borrador completo, capítulo por capítulo.
 
 - [x] Decidir quién escribe la prosa: mixto (D-025)
-- [ ] Asignar en la escaleta el narrador de cada capítulo, y qué escenas escribe el autor y cuáles propone Claude
+- [x] Narrador y reparto de escritura propuestos en la escaleta
+- [ ] Aprobar las cuatro decisiones grandes que propone la escaleta
 - [ ] Un capítulo por archivo en `libros/libro-1/capitulos/`
 - [ ] Revisar cada capítulo contra la biblia
 
