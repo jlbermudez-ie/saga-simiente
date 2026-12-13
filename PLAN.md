@@ -11,7 +11,7 @@ Objetivo: que ninguna decisión pendiente frene la escritura.
 
 Se necesita del autor: decisiones. Entregable: biblia sin pendientes críticos.
 
-## Fase 2. Personajes a fondo — en curso
+## Fase 2. Personajes a fondo
 
 Objetivo: personajes con motivaciones propias, no solo funciones en la trama.
 
@@ -21,17 +21,17 @@ Objetivo: personajes con motivaciones propias, no solo funciones en la trama.
 
 Entregable: `biblia/personajes.md` ampliado.
 
-## Fase 3. Mundo y ciencia del libro 1
+## Fase 3. Mundo y ciencia del libro 1 — hecha
 
 Objetivo: que el lector crea en la Tierra del libro 1.
 
-- [ ] Estado de la Tierra: qué se destruyó, qué falla en los nacimientos, política global
-- [ ] Funcionamiento de las naves y de la creación de vida, al nivel que el libro necesita
-- [ ] Verificación científica: velocidades, propulsión, radiación, genética
+- [x] Estado de la Tierra en `biblia/la-tierra.md`
+- [x] Funcionamiento de las naves y de la creación de vida, en `biblia/ciencia.md` y `biblia/reglas-del-mundo.md`
+- [x] Verificación científica con fuentes en `biblia/ciencia.md`
 
 Entregable: notas de mundo en `biblia/`, con fuentes cuando haya datos reales.
 
-## Fase 4. Escaleta del libro 1
+## Fase 4. Escaleta del libro 1 — en curso
 
 Objetivo: el mapa completo del libro antes de escribir.
 

@@ -39,6 +39,7 @@ Fuentes: [Big Think](https://bigthink.com/starts-with-a-bang/confirmed-exoplanet
 
 ## Creación de vida
 
+- La humanidad edita la vida, no la crea desde cero, y nunca lo ha hecho en entornos hostiles (D-035). Se parte de genomas reales y se ajustan, sin entenderlos del todo. Por eso cada ajuste hay que probarlo en un ser vivo completo y ninguna simulación sustituye a una generación de prueba.
 - Se crean ecosistemas completos, no solo humanos; ajustar una especie afecta a las demás.
 - Las civilizaciones temporales viven y mueren en algunas décadas.
 - Las IA planean escapes de algunos seres para observarlos fuera del entorno controlado, pero la contención no es completa y surgen situaciones inesperadas.

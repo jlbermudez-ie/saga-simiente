@@ -6,11 +6,14 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 
 ### Del libro 1
 
-- [ ] ¿Emi tiene hijos, o quiso tenerlos en un mundo donde los nacimientos salen mal?
+- [ ] ¿Qué edad tienen los hijos de Emi, aparecen en escena y Lorenzo es el padre?
+- [ ] Fijar la época del libro 1 y cuánto hace que se perdieron los planetas vecinos.
+- [ ] ¿Las naves se construyen en órbita, y quién las construye?
+- [ ] ¿El 1% de la luz es una decisión de fiabilidad del Consejo o un límite de recursos?
 - [ ] ¿Qué puso a Emi al frente de la misión?
 - [ ] ¿A qué se dedica Lorenzo cuando no milita, y sobrevive al libro 1?
 - [ ] ¿Richard Hale narra algún capítulo?
-- [ ] ¿Hale tiene descendencia viva, y sabe del fallo en los nacimientos?
+- [ ] ¿Hale tiene descendencia viva?
 - [ ] ¿Descubren a Chinchilla en el libro 1, o la misión parte sin que nadie lo sepa?
 - [ ] ¿A quién le debe dinero Chinchilla y qué pasa si no paga?
 - [ ] ¿Qué bloque dio forma a las prioridades de cada IA?
@@ -39,5 +42,8 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [x] Relación de Chinchilla con Emi: fue su alumno de tesis (D-030).
 - [x] Regla de desempate entre IA: por hash de tiempo (D-031).
 - [x] Estructura narrativa: varios narradores en primera persona (D-028).
+- [x] Hijos de Emi: dos, tras tres pérdidas (D-034).
+- [x] Límite de la ciencia: se edita la vida, no se crea desde cero (D-035).
+- [x] Hale no sabe del fallo en los nacimientos (D-036).
 - [x] Referencia de voz guardada en `biblia/voz-y-estilo.md` (D-027).
 - [x] Línea de tiempo recalculada al 1% de la luz hacia Barnard.

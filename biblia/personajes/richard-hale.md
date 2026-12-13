@@ -24,6 +24,12 @@ Porque casi todo lo hace a la luz. Negocia su ética del trabajo en la mesa del 
 
 La corrupción está en los detalles, no en la tesis. El peso de su nombre en el linaje no se negocia en la mesa: eso lo mete Chinchilla donde nadie lo revisa (D-030).
 
+## Lo que no sabe
+
+No conoce la gravedad del fallo en los nacimientos (D-036). Nadie se lo escondió: da por hecho que los problemas se resuelven, porque en su vida siempre se resolvieron. Cree que su línea continúa aquí, así que lo que mete en las naves es legado, no desesperación.
+
+Eso lo vuelve más triste y más peligroso que si lo supiera.
+
 ## Su defecto
 
 No distingue entre lo que es bueno para la especie y lo que es bueno para él. Ha vivido tanto tiempo en esa confusión que ya no es hipocresía, es su forma de pensar.
@@ -43,4 +49,3 @@ Decisión pendiente del autor. A favor: un capítulo en su voz, razonable y tran
 ## Preguntas abiertas
 
 - ¿Tiene descendencia viva, o el linaje que protege es solamente el de las naves?
-- ¿Sabe del fallo en los nacimientos (D-002)? Si su propia línea no puede continuar aquí, su obsesión con el ADN de las naves se vuelve desesperación en lugar de vanidad.

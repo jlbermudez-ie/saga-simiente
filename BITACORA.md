@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-13 | Fase 3: mundo y ciencia del libro 1 | `biblia/la-tierra.md` y `biblia/ciencia.md` con fuentes; D-034 a D-036 | Hecha |
 | 2026-12-13 | Fase 2: escribir las fichas de personajes | Cinco fichas en `biblia/personajes/`; `personajes.md` queda como índice | Hecha |
 | 2026-12-13 | Registrar el origen político de la regla del hash | D-033 en `biblia/reglas-del-mundo.md` | Hecha |
 | 2026-12-13 | Quitar el comentario sobre numerología y aceptar el gancho del voto | D-032; `biblia/reglas-del-mundo.md` y `biblia/personajes.md` actualizados | Hecha |
