@@ -7,4 +7,5 @@
 - Tono: filosófico, con trasfondo científico verosímil. Las IA no hablan con humanos; el lector conoce sus pensamientos y deliberaciones entre naves.
 - La ciencia debe ser verificable: velocidades, distancias y fenómenos reales; una sola fuerza desconocida como máximo.
 - Un capítulo por archivo: `libros/libro-N/capitulos/NN-titulo-corto.md`.
-- Actualizar `PLAN.md` al terminar cada tarea.
+- Al terminar cada tarea: marcarla en `PLAN.md` y agregar una fila al inicio de la tabla de `BITACORA.md` (fecha, tarea, resultado, estado).
+- Cada decisión del autor sobre la historia se agrega a `DECISIONES.md` con el siguiente número (D-NNN): fecha, decisión, impacto en la historia y archivos que afecta. Si reemplaza a otra, indicarlo en ambas.

@@ -16,6 +16,8 @@ Saga de ciencia ficción filosófica en cuatro libros. La humanidad, sin poder g
 ```
 README.md            Este archivo
 PLAN.md              Plan de trabajo por fases y estado
+BITACORA.md          Bitácora de tareas realizadas, la más reciente primero
+DECISIONES.md        Decisiones sobre la historia y su impacto (D-001, D-002…)
 CLAUDE.md            Reglas para trabajar la saga con IA
 biblia/              Documento base de la saga (fuente de verdad)
   premisa.md

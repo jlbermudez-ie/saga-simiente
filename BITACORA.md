@@ -1,0 +1,14 @@
+# Bitácora de tareas
+
+Registro de lo que se hace en cada sesión de trabajo, la más reciente primero. El plan por fases está en `PLAN.md`; las decisiones sobre la historia, en `DECISIONES.md`.
+
+| Fecha | Tarea | Resultado | Estado |
+| --- | --- | --- | --- |
+| 2026-12-13 | Crear la bitácora de tareas y el registro de decisiones | `BITACORA.md` y `DECISIONES.md` con las decisiones D-001 a D-020 | Hecha |
+| 2026-12-13 | Pasar la biblia y el plan al repositorio | Biblia en `biblia/`, `PLAN.md`, `CLAUDE.md` y `README.md` | Hecha |
+| 2026-12-13 | Definir el plan de trabajo | Plan de seis fases, de cerrar la base a escribir los cuatro libros | Hecha |
+| 2026-12-13 | Evaluar Aivolut Books como herramienta de escritura | Recomendación: el autor escribe y la IA edita; probar Aivolut con un solo capítulo si se quiere comparar | Hecha |
+| 2026-12-13 | Crear el documento base de la saga | Premisa, reglas del mundo, personajes, adoctrinamiento, línea de tiempo, estructura y preguntas abiertas | Hecha |
+| 2026-12-13 | Revisar la trama original | Huecos de lógica resueltos con el autor (ver D-001 a D-019) | Hecha |
+
+Lo pendiente está en `PLAN.md`.

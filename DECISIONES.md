@@ -1,0 +1,143 @@
+# Registro de decisiones
+
+Cada decisión del autor sobre la historia, con su impacto y los archivos de la biblia que afecta. Las decisiones nuevas se agregan al final con el siguiente número. Si una decisión reemplaza a otra, se indica con "Reemplaza a D-NNN" y la anterior se marca como "Reemplazada por D-NNN".
+
+## D-001 — La Tierra no se destruye: el fin es inminente
+
+- **Fecha:** 2026-12-13
+- **Decisión:** el daño ambiental hace inminente el fin de la Tierra. La humanidad se queda luchando por sobrevivir y revertirlo; la misión es una semilla de vida, no una huida.
+- **Impacto:** la misión deja de ser un escape y se vuelve un seguro de vida para la especie. El destino de la Tierra queda abierto y puede revelarse en el libro 4.
+- **Afecta:** `biblia/premisa.md`
+
+## D-002 — Los nuevos nacimientos tienen problemas
+
+- **Fecha:** 2026-12-13
+- **Decisión:** los nuevos nacimientos llegan con problemas, y la creación de vida no es perfecta: necesita ajustes por experimentación.
+- **Impacto:** justifica enviar ADN y conocimiento en lugar de personas. Las civilizaciones temporales pasan de capricho a necesidad, y el dilema ético se vuelve más profundo.
+- **Afecta:** `biblia/premisa.md`, `biblia/reglas-del-mundo.md`
+
+## D-003 — Tres naves, tres IA y votación
+
+- **Fecha:** 2026-12-13
+- **Decisión:** parten tres naves, cada una con una IA. Cada IA sugiere y votan. Si una fallara y quedaran dos, se da mayor peso a una según la fecha.
+- **Impacto:** las IA tienen conflicto entre ellas sin necesitar personajes humanos a bordo. Permite votos 2 contra 1 y empates.
+- **Afecta:** `biblia/reglas-del-mundo.md`
+
+## D-004 — La destrucción de los planetas vecinos es el libro 4
+
+- **Fecha:** 2026-12-13
+- **Decisión:** el libro sobre cómo la humanidad destruyó los planetas vecinos por crecer económicamente va al final, como precuela y revelación.
+- **Impacto:** el lector ve primero las consecuencias y al final entiende la causa. El libro 4 debe guardar algo que el lector no sepa.
+- **Afecta:** `biblia/estructura-libros.md`
+
+## D-005 — Velocidad máxima del 5% de la luz
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la tecnología alcanza el 1% de la velocidad de la luz y puede llegar al 5%. El viaje es muy largo.
+- **Impacto:** el viaje dura siglos y caben varias generaciones de prueba. La relatividad no es relevante. El polvo interestelar se vuelve un peligro real.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/linea-de-tiempo.md`
+
+## D-006 — La desviación de la ruta es solo natural
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la ruta cambia por una suma de factores naturales: golpes intensos de partículas, fuerzas del espacio profundo no identificadas, la gravedad en contra y una supernova no prevista. Ningún humano interviene.
+- **Impacto:** refuerza el tono filosófico: el universo es indiferente. Obliga a sembrar pistas en los libros 1 y 2 para que la desviación no parezca arbitraria.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/estructura-libros.md`
+
+## D-007 — Las IA no tienen voz
+
+- **Fecha:** 2026-12-13
+- **Decisión:** las IA no hablan; solo tienen pensamientos y comunicación con las otras dos naves.
+- **Impacto:** sus deliberaciones pueden narrarse como interludios entre capítulos.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `CLAUDE.md`
+
+## D-008 — Tono filosófico con trasfondo científico
+
+- **Fecha:** 2026-12-13
+- **Decisión:** el tono es filosófico, con un trasfondo científico.
+- **Impacto:** la ciencia debe ser verosímil y verificable; los dilemas pesan más que la aventura.
+- **Afecta:** `biblia/premisa.md`, `CLAUDE.md`
+
+## D-009 — Las naves llevan todo para terraformar
+
+- **Fecha:** 2026-12-13
+- **Decisión:** las naves llevan maquinaria y laboratorios. Como no viaja vida, el tiempo extra por la desviación no es crítico; lo importante es terraformar y ajustar la vida al entorno.
+- **Impacto:** el conflicto del libro 3 no es la prisa, sino cuánto cambiar el planeta y cuánto cambiar la vida.
+- **Afecta:** `biblia/reglas-del-mundo.md`
+
+## D-010 — Las naves viajan juntas, a distancia
+
+- **Fecha:** 2026-12-13
+- **Decisión:** las tres naves viajan juntas, separadas por una distancia considerable para evitar problemas de operación.
+- **Impacto:** la comunicación entre IA tiene segundos de retraso, mucho tiempo para una IA; cada una delibera sola antes de comparar.
+- **Afecta:** `biblia/reglas-del-mundo.md`
+
+## D-011 — Los seres de las sombras son pruebas
+
+- **Fecha:** 2026-12-13
+- **Decisión:** los seres de las sombras son humanos, pero también pruebas para validar si la creación de vida y el entorno son suficientes.
+- **Impacto:** sus datos alimentan las decisiones del libro 3 sobre adaptar la vida a un planeta hostil.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/personajes.md`
+
+## D-012 — Terraformar lo suficiente y ajustar toda la vida
+
+- **Fecha:** 2026-12-13
+- **Decisión:** al llegar no se gastan siglos: se terraforma lo suficiente y se ajusta la vida al entorno. Se ajustan humanos, plantas, animales e insectos.
+- **Impacto:** las pruebas son de ecosistemas completos; ajustar una especie afecta a las demás. La pregunta del libro 3 es si sobrevive la red de la vida.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/estructura-libros.md`
+
+## D-013 — El escape de los seres está planeado, con contención incompleta
+
+- **Fecha:** 2026-12-13
+- **Decisión:** las IA planean el escape, pero la contención no es completa y surgen situaciones inesperadas.
+- **Impacto:** los seres creen que se liberaron, pero su libertad es otro experimento. La falla de contención da caos dentro del control de las IA y puede dividir sus votos.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/personajes.md`
+
+## D-014 — Reparto principal del libro 1
+
+- **Fecha:** 2026-12-13
+- **Decisión:** se crea una entidad paralela a la ONU. Una científica japonesa la lidera y diseña con su equipo la estrategia para crear vida. El presidente de una multinacional con sede en EE. UU., Richard Hale, corrompe a políticos y a un científico para que la misión lleve sus ideales. Varias organizaciones radicales se oponen a dejar la Tierra; la pareja italiana de la científica pertenece a una de ellas.
+- **Impacto:** el libro 1 tiene conflicto en cuatro niveles: político, económico, personal y técnico.
+- **Afecta:** `biblia/personajes.md`
+
+## D-015 — La científica es una sola persona, japonesa
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la científica líder es japonesa; no hay una científica china.
+- **Impacto:** se corrige la inconsistencia del planteamiento original.
+- **Afecta:** `biblia/personajes.md`
+
+## D-016 — No se pierde ninguna nave; una IA cambia por radiación
+
+- **Fecha:** 2026-12-13
+- **Decisión:** las tres naves sobreviven y siguen juntas en la nueva ruta. Los rayos cósmicos, más intensos de lo estimado, cambian el funcionamiento y las decisiones de una de ellas.
+- **Impacto:** el conflicto pasa de perder una nave a convivir con una mente distinta. Paralelo con la radiación que altera el ADN de la vida que llevan.
+- **Afecta:** `biblia/reglas-del-mundo.md`
+
+## D-017 — La IA alterada es diferente, no dañada
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la IA alterada reajusta sus configuraciones y desarrolla una nueva forma de pensar. Las otras dos notan el cambio pero no la consideran dañada, sino diferente; no la descartan porque todos los sistemas son redundantes.
+- **Impacto:** abre la pregunta de la saga "¿pensar diferente es estar dañado?", que se refleja en la vida ajustada del libro 3.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/premisa.md`
+
+## D-018 — Una IA solo se anula con pruebas de daño en su redundancia triple
+
+- **Fecha:** 2026-12-13
+- **Decisión:** dos IA solo pueden anular a la tercera si hay pruebas de que sus sistemas triplemente redundantes están dañados.
+- **Impacto:** como el cambio es coherente en las tres copias internas, no hay daño que demostrar y la IA diferente no puede ser anulada. Las otras dos deben convencerla o perder votaciones.
+- **Afecta:** `biblia/reglas-del-mundo.md`
+
+## D-019 — Los ideales de Richard Hale
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Hale impone ideales capitalistas: el trabajo es muy importante y hay que ser siempre productivo. Además pone su nombre con un peso preponderante para que sus descendientes sean líderes "naturales", una pequeña ventaja que con el tiempo consolida su legado y su poder.
+- **Impacto:** define el adoctrinamiento que recorre los cuatro libros y conecta la misión con la lógica que destruyó los planetas vecinos.
+- **Afecta:** `biblia/adoctrinamiento.md`
+
+## D-020 — El repositorio es la fuente de verdad
+
+- **Fecha:** 2026-12-13
+- **Decisión:** todo el trabajo de la saga se lleva en el repositorio `jlbermudez-ie/saga-simiente`.
+- **Impacto:** la biblia, el plan, la bitácora y los manuscritos viven aquí; el documento de Claude Docs ya no se actualiza.
+- **Afecta:** `README.md`, `CLAUDE.md`
