@@ -1,0 +1,38 @@
+# Saga Simiente
+
+Saga de ciencia ficción filosófica en cuatro libros. La humanidad, sin poder garantizar su supervivencia en una Tierra dañada, lanza tres naves sin seres vivos, gobernadas por tres IA, con el conocimiento para crear vida en otro mundo.
+
+## Los cuatro libros
+
+| Libro | Tema | Estado |
+| --- | --- | --- |
+| 1 — La partida | Los dilemas de dejar la Tierra, la corrupción de la misión y el lanzamiento | Planeación |
+| 2 — La civilización temporal | Una generación de prueba imperfecta dentro de la nave | Idea |
+| 3 — La llegada | Desviación de la ruta y llegada a un planeta sin terraformar | Idea |
+| 4 — La causa (precuela) | Cómo la humanidad destruyó los planetas vecinos | Idea |
+
+## Estructura del repositorio
+
+```
+README.md            Este archivo
+PLAN.md              Plan de trabajo por fases y estado
+CLAUDE.md            Reglas para trabajar la saga con IA
+biblia/              Documento base de la saga (fuente de verdad)
+  premisa.md
+  reglas-del-mundo.md
+  personajes.md
+  adoctrinamiento.md
+  linea-de-tiempo.md
+  estructura-libros.md
+  preguntas-abiertas.md
+libros/              Escaletas y manuscritos (se crean en las fases 4 y 5)
+  libro-1/
+    escaleta.md
+    capitulos/
+```
+
+## Cómo se trabaja
+
+1. Toda decisión de la saga vive en `biblia/`. Si algo cambia, se actualiza ahí primero.
+2. Cada libro tiene su escaleta antes de escribir capítulos.
+3. Los capítulos se escriben uno por archivo en `libros/libro-N/capitulos/` y se revisan contra la biblia.
