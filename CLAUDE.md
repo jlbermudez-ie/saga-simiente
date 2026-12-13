@@ -6,6 +6,7 @@
 - Distinguir lo decidido por el autor de las propuestas de Claude: las propuestas se marcan como "(propuesta)".
 - Tono: filosófico, con trasfondo científico verosímil. Las IA no hablan con humanos; el lector conoce sus pensamientos y deliberaciones entre naves.
 - La ciencia debe ser verificable: velocidades, distancias y fenómenos reales; una sola fuerza desconocida como máximo.
+- Voz y estructura: leer `biblia/voz-y-estilo.md` antes de escribir prosa. Varios narradores en primera persona y presente (D-028); cada capítulo declara su narrador.
 - La prosa es mixta (D-025): el autor escribe las escenas que la escaleta le asigne; los borradores de Claude son propuestas que el autor reescribe con su voz.
 - Un capítulo por archivo: `libros/libro-N/capitulos/NN-titulo-corto.md`.
 - Al terminar cada tarea: marcarla en `PLAN.md` y agregar una fila al inicio de la tabla de `BITACORA.md` (fecha, tarea, resultado, estado).

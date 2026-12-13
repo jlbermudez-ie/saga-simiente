@@ -185,3 +185,38 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** la radiación altera la nave de Tisífone, que desarrolla una nueva forma de pensar.
 - **Impacto:** el nombre de "la vengadora del asesinato" da peso a su cambio: puede volverse la voz que cuestiona descartar seres y el programa de Hale.
 - **Afecta:** `biblia/personajes.md`, `biblia/reglas-del-mundo.md`, `biblia/linea-de-tiempo.md`
+
+## D-027 — Referencia de voz del autor
+
+- **Fecha:** 2026-12-13
+- **Decisión:** se guarda en `biblia/voz-y-estilo.md` un texto de muestra del autor como referencia de voz para toda la saga.
+- **Impacto:** fija el estilo: primera persona en presente, narrador con oficio técnico, tono conversacional con humor seco, cifras reales integradas en la prosa, contraste entre párrafo denso y frase corta, y una pregunta moral sin resolver al final.
+- **Afecta:** `biblia/voz-y-estilo.md`, `CLAUDE.md`
+
+## D-028 — Varios narradores en primera persona
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la saga se narra con varios narradores en primera persona, con capítulos dedicados a uno solo para cambiar el ritmo.
+- **Impacto:** permite mostrar la corrupción de Hale y el trabajo de Chinchilla sin que Emi lo sepa. Cada narrador se cree con la razón, lo que sostiene el tono filosófico. La escaleta debe asignar narrador a cada capítulo.
+- **Afecta:** `biblia/voz-y-estilo.md`, `CLAUDE.md`
+
+## D-029 — El planeta destino se descubre en el futuro y no es lo esperado
+
+- **Fecha:** 2026-12-13
+- **Decisión:** el destino no es ninguno de los cuatro planetas confirmados hoy, sino uno descubierto más adelante, más templado. Al llegar resulta diferente de lo que esperaban.
+- **Impacto:** da al libro 3 un error humano de origen sin culpables: la apuesta se hizo con la mejor información disponible, pero los datos tenían seiscientos años al llegar y la supernova pudo alterar el planeta. El libro 1 puede sembrar la discusión sobre apostar la misión a un mundo inferido.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/estructura-libros.md`
+
+## D-030 — Chinchilla fue alumno de tesis de Emi
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Emi Hoshino y Francisco Chinchilla se conocieron en la universidad, donde ella dirigió su tesis. Él siempre vivió al límite, gastando de más y pidiendo prestado, pero es muy inteligente.
+- **Impacto:** la deuda es la puerta por donde entra Hale, y la confianza de Emi en su antiguo alumno es la rendija por la que pasa el adoctrinamiento. La traición se vuelve personal.
+- **Afecta:** `biblia/personajes.md`
+
+## D-031 — Desempate entre IA por hash de tiempo
+
+- **Fecha:** 2026-12-13
+- **Decisión:** cada IA vota con un hash del instante en que cerró su deliberación. Gana el hash primo; entre varios primos, el más alto; si ninguno es primo, el impar sobre el par, y entre ellos el más alto. Completado por Claude: empate exacto, sellado del hash y repetición de la votación.
+- **Impacto:** la decisión final de la misión depende de algo tan impredecible como un volado, con apariencia de rigor. Abre el gancho de una IA que elija cuándo cerrar su voto para obtener un hash favorable.
+- **Afecta:** `biblia/reglas-del-mundo.md`

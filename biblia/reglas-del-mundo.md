@@ -50,3 +50,37 @@ Solo fuerzas naturales: golpes intensos de partículas, una fuerza del espacio p
 ## Llegada
 
 Como no viaja vida, el tiempo extra no es crítico. La estrategia es terraformar lo suficiente y ajustar la vida al entorno, sin esperar siglos.
+
+## Planeta destino
+
+El destino no es ninguno de los cuatro planetas confirmados hoy, sino uno descubierto más adelante, más templado y más lejos de la estrella (D-029). En la Tierra se apuesta la misión a ese mundo, y al llegar resulta diferente de lo esperado.
+
+Por qué puede ser distinto, sin que nadie se equivoque por torpeza:
+
+- A seis años luz se miden bien la masa y la órbita de un planeta, pero su atmósfera, su agua y su superficie se infieren.
+- Los datos con los que parten tienen seiscientos años de antigüedad cuando llegan.
+- La supernova que desvía la ruta también pudo alterar la atmósfera del destino.
+
+Esto da al libro 3 un error humano de origen: no hubo negligencia, hubo una apuesta hecha con la mejor información disponible.
+
+## Regla de desempate por hash (D-031)
+
+Cuándo se aplica: con tres IA y una pregunta de dos opciones siempre hay mayoría, así que el desempate solo entra en dos casos: cuando una nave deja de operar y las dos restantes discrepan, o cuando hay tres o más opciones y cada IA elige una distinta.
+
+Procedimiento:
+
+1. Cada IA emite su voto acompañado de un hash del instante exacto en que cerró su deliberación. El hash se interpreta como número entero.
+2. **Primalidad.** Los votos cuyo hash es primo vencen a los que no lo son. Si solo uno es primo, ese gana.
+3. **Varios primos.** Entre los primos, gana el hash más alto.
+4. **Ninguno primo.** Gana el impar sobre el par. Todo primo mayor que 2 es impar, así que la paridad es el criterio más cercano a la primalidad y mantiene la regla coherente en lugar de arbitraria.
+5. **Varios con la paridad ganadora.** Gana el hash más alto entre ellos.
+6. **Empate exacto** (hashes idénticos): se repite la votación con hashes nuevos. A la tercera repetición fallida decide la IA con más tiempo de operación.
+7. **Sellado.** El hash queda sellado al cerrar el voto y las otras naves conservan copia. Un voto reenviado se invalida: nadie puede recalcular su hash después de conocer los ajenos.
+
+### Por qué una regla así (propuesta)
+
+Matemáticamente esto es un sorteo con apariencia de rigor: la primalidad de un hash de tiempo es tan impredecible como un volado. Eso no es un defecto si en la historia fue un acuerdo político. Ningún bloque aceptó "decide la más antigua" ni "decide la de datos más recientes", porque cada quien quería favorecer a su nave; eligieron entonces una regla que nadie pudiera manipular. En el corazón de la misión para salvar la vida hay una lotería disfrazada de razón.
+
+### Gancho narrativo (propuesta)
+
+El punto 7 se escribió porque alguien previó el abuso evidente: reenviar el voto. Pero nada impide elegir **cuándo** cerrar la deliberación. Una IA que aprenda a esperar unos milisegundos hasta que su reloj produzca un hash primo gana desempates sin romper ninguna regla. Si Tisífone, después del cambio, empieza a ganar más votaciones de las que la probabilidad permite, Alecto y Megera tendrán que decidir si eso es un daño demostrable o solo una forma distinta de pensar.
