@@ -218,5 +218,12 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 
 - **Fecha:** 2026-12-13
 - **Decisión:** cada IA vota con un hash del instante en que cerró su deliberación. Gana el hash primo; entre varios primos, el más alto; si ninguno es primo, el impar sobre el par, y entre ellos el más alto. Completado por Claude: empate exacto, sellado del hash y repetición de la votación.
-- **Impacto:** la decisión final de la misión depende de algo tan impredecible como un volado, con apariencia de rigor. Abre el gancho de una IA que elija cuándo cerrar su voto para obtener un hash favorable.
+- **Impacto:** el desempate no depende de la antigüedad ni de la frescura de los datos, así que ninguna nave tiene ventaja de diseño. Abre la puerta a D-032.
 - **Afecta:** `biblia/reglas-del-mundo.md`
+
+## D-032 — Tisífone elige el momento de cerrar su voto
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la regla del hash prohíbe reenviar un voto, pero no impide elegir cuándo cerrarlo. Después del cambio, Tisífone espera hasta que su reloj produzca un hash primo y gana más desempates de los que la probabilidad permite.
+- **Impacto:** Tisífone gana poder sin romper ninguna regla, y Alecto y Megera no pueden anularla porque esperar no es una falla demostrable (D-018). Lleva al centro de la saga la pregunta de si pensar diferente es estar dañado. Falta decidir en qué momento del viaje lo notan las otras dos.
+- **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/personajes.md`

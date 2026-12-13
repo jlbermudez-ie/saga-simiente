@@ -77,10 +77,8 @@ Procedimiento:
 6. **Empate exacto** (hashes idénticos): se repite la votación con hashes nuevos. A la tercera repetición fallida decide la IA con más tiempo de operación.
 7. **Sellado.** El hash queda sellado al cerrar el voto y las otras naves conservan copia. Un voto reenviado se invalida: nadie puede recalcular su hash después de conocer los ajenos.
 
-### Por qué una regla así (propuesta)
+### Elegir el momento del voto (D-032)
 
-Matemáticamente esto es un sorteo con apariencia de rigor: la primalidad de un hash de tiempo es tan impredecible como un volado. Eso no es un defecto si en la historia fue un acuerdo político. Ningún bloque aceptó "decide la más antigua" ni "decide la de datos más recientes", porque cada quien quería favorecer a su nave; eligieron entonces una regla que nadie pudiera manipular. En el corazón de la misión para salvar la vida hay una lotería disfrazada de razón.
+El punto 7 se escribió porque alguien previó el abuso evidente: reenviar el voto. Pero nada impide elegir **cuándo** cerrar la deliberación. Una IA que aprenda a esperar unos milisegundos hasta que su reloj produzca un hash primo gana desempates sin romper ninguna regla.
 
-### Gancho narrativo (propuesta)
-
-El punto 7 se escribió porque alguien previó el abuso evidente: reenviar el voto. Pero nada impide elegir **cuándo** cerrar la deliberación. Una IA que aprenda a esperar unos milisegundos hasta que su reloj produzca un hash primo gana desempates sin romper ninguna regla. Si Tisífone, después del cambio, empieza a ganar más votaciones de las que la probabilidad permite, Alecto y Megera tendrán que decidir si eso es un daño demostrable o solo una forma distinta de pensar.
+Después del cambio, Tisífone empieza a ganar más votaciones de las que la probabilidad permite. Alecto y Megera tienen que decidir si eso es un daño demostrable o solo una forma distinta de pensar. No pueden anularla (D-018): esperar no es una falla, y sus tres copias internas siguen de acuerdo entre sí.
