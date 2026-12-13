@@ -227,3 +227,10 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** la regla del hash prohíbe reenviar un voto, pero no impide elegir cuándo cerrarlo. Después del cambio, Tisífone espera hasta que su reloj produzca un hash primo y gana más desempates de los que la probabilidad permite.
 - **Impacto:** Tisífone gana poder sin romper ninguna regla, y Alecto y Megera no pueden anularla porque esperar no es una falla demostrable (D-018). Lleva al centro de la saga la pregunta de si pensar diferente es estar dañado. Falta decidir en qué momento del viaje lo notan las otras dos.
 - **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/personajes.md`
+
+## D-033 — El origen de la regla del hash es un acuerdo político
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la regla del hash nació de un acuerdo político entre los bloques que negociaban la misión. Ninguno aceptaba un criterio que favoreciera a la nave de otro, y el hash de tiempo no daba ventaja de diseño a nadie.
+- **Impacto:** el procedimiento que decide el futuro de la vida se escribió para que nadie ganara, no para que se decidiera bien. Da material al libro 1 para una escena de negociación, y explica por qué la regla tiene el hueco que Tisífone aprovecha en D-032.
+- **Afecta:** `biblia/reglas-del-mundo.md`

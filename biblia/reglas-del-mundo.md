@@ -77,6 +77,12 @@ Procedimiento:
 6. **Empate exacto** (hashes idénticos): se repite la votación con hashes nuevos. A la tercera repetición fallida decide la IA con más tiempo de operación.
 7. **Sellado.** El hash queda sellado al cerrar el voto y las otras naves conservan copia. Un voto reenviado se invalida: nadie puede recalcular su hash después de conocer los ajenos.
 
+### Origen de la regla (D-033)
+
+La regla del hash nació de un acuerdo político entre los bloques que negociaban la misión en el Consejo para la Continuidad de la Vida. Ninguno aceptó "decide la nave más antigua" ni "decide la de datos más recientes": cada criterio favorecía a la nave de alguien. El hash de tiempo se eligió porque no daba ventaja de diseño a nadie.
+
+Lo que nadie negoció fue el momento de emitir el voto. (propuesta: la regla se redactó pensando en qué nave decide, no en cuándo responde)
+
 ### Elegir el momento del voto (D-032)
 
 El punto 7 se escribió porque alguien previó el abuso evidente: reenviar el voto. Pero nada impide elegir **cuándo** cerrar la deliberación. Una IA que aprenda a esperar unos milisegundos hasta que su reloj produzca un hash primo gana desempates sin romper ninguna regla.
