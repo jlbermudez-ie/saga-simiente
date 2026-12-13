@@ -151,11 +151,11 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Impacto:** el viaje pasa de ~350 años a entre ~440 y ~600 años, según el destino. Caben más generaciones de prueba (hasta unas 15 a 20) y la Tierra se aleja más despacio: los mensajes tardan menos en llegar que con el 5%, pero el viaje es más largo. Hay que recalcular la línea de tiempo.
 - **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/linea-de-tiempo.md`
 
-## D-022 — Destino: la estrella siguiente a Próxima Centauri
+## D-022 — Destino: la estrella de Barnard
 
 - **Fecha:** 2026-12-13
-- **Decisión:** la misión busca la estrella siguiente a Próxima Centauri. Pendiente confirmar si es Alfa Centauri A/B (mismo sistema, ~4.4 años luz) o la estrella de Barnard (siguiente sistema, ~6 años luz).
-- **Impacto:** fija la duración del viaje y el tipo de estrella. Barnard es una enana roja con cuatro planetas confirmados, todos demasiado calientes para la vida; eso obliga a decidir qué planeta se busca.
+- **Decisión:** la misión va a la estrella de Barnard, la siguiente a Próxima Centauri fuera de su sistema, a 5.96 años luz.
+- **Impacto:** el viaje dura unos 620 años con aceleración y frenado, y caben de 15 a 20 civilizaciones temporales. Barnard es una enana roja con cuatro planetas confirmados, todos demasiado calientes para la vida, así que falta decidir a qué planeta llegan.
 - **Afecta:** `biblia/reglas-del-mundo.md`, `biblia/linea-de-tiempo.md`
 
 ## D-023 — Nombres del reparto humano
@@ -178,3 +178,10 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** la escritura será mixta entre el autor y Claude.
 - **Impacto:** hay que definir en la escaleta qué escenas escribe el autor y cuáles propone Claude, y cuidar que la voz final sea la del autor.
 - **Afecta:** `PLAN.md`, `CLAUDE.md`
+
+## D-026 — Tisífone es la IA que cambia
+
+- **Fecha:** 2026-12-13
+- **Decisión:** la radiación altera la nave de Tisífone, que desarrolla una nueva forma de pensar.
+- **Impacto:** el nombre de "la vengadora del asesinato" da peso a su cambio: puede volverse la voz que cuestiona descartar seres y el programa de Hale.
+- **Afecta:** `biblia/personajes.md`, `biblia/reglas-del-mundo.md`, `biblia/linea-de-tiempo.md`
