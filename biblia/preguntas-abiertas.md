@@ -6,12 +6,12 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 
 ### Del libro 1
 
-- [ ] ¿Qué edad tienen los hijos de Emi, aparecen en escena y Lorenzo es el padre?
+- [ ] ¿Qué edad tienen los hijos de Emi y aparecen en escena? El capítulo 2 propone que Lorenzo no es el padre.
 - [ ] Fijar la época del libro 1 y cuánto hace que se perdieron los planetas vecinos.
 - [ ] ¿Las naves se construyen en órbita, y quién las construye?
 - [ ] ¿El 1% de la luz es una decisión de fiabilidad del Consejo o un límite de recursos?
 - [ ] ¿Qué puso a Emi al frente de la misión?
-- [ ] ¿A qué se dedica Lorenzo cuando no milita, y sobrevive al libro 1?
+- [ ] Confirmar el oficio de Lorenzo: ingeniero del consorcio de saneamiento del delta del Po (propuesto en el capítulo 2). ¿Sobrevive al libro 1?
 - [ ] ¿Richard Hale narra algún capítulo?
 - [ ] ¿Hale tiene descendencia viva?
 - [ ] ¿Descubren a Chinchilla en el libro 1, o la misión parte sin que nadie lo sepa?

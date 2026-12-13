@@ -42,7 +42,7 @@ Objetivo: el mapa completo del libro antes de escribir.
 
 Entregable: `libros/libro-1/escaleta.md`.
 
-## Fase 5. Escritura del libro 1
+## Fase 5. Escritura del libro 1 — en curso
 
 Objetivo: primer borrador completo, capítulo por capítulo.
 
@@ -50,6 +50,7 @@ Objetivo: primer borrador completo, capítulo por capítulo.
 - [x] Narrador y reparto de escritura propuestos en la escaleta
 - [ ] Aprobar las cuatro decisiones grandes que propone la escaleta
 - [ ] Un capítulo por archivo en `libros/libro-1/capitulos/`
+- [x] Capítulo 2 en borrador, como muestra para calibrar los borradores de Claude
 - [ ] Revisar cada capítulo contra la biblia
 
 Entregable: manuscrito del libro 1.
