@@ -45,6 +45,8 @@ Al final del libro no se ha perdonado. Sigue trabajando.
 
 Cree en la lectura de la mano. Sabe perfectamente que no es verdad, podría explicar en treinta segundos por qué no puede serlo, y la cree de todos modos, por algo que le pasó hace años y que no discute con nadie.
 
+Se lo enseñó un amigo de la secundaria cuando era muy joven, y varias de aquellas lecturas se cumplieron (D-047). La conserva por quién se la enseñó tanto como por lo que predijo: es anterior a que aprendiera a exigir verificación, y por eso sobrevivió a que la aprendiera.
+
 No es un detalle pintoresco. Es el mismo mecanismo con el que termina el libro: actuar sin poder verificar y sostener de todos modos. Conviene que el lector lo vea temprano, para que el final no parezca una traición a su carácter sino su consecuencia.
 
 ## Su punto ciego
@@ -73,4 +75,5 @@ Las mejores escenas de los dos no son peleas, son silencios eficientes: dos pers
 
 - El mayor tiene quince años al principio (D-046). Si el diseño de la misión toma dieciocho años, tendrá poco más de treinta en el lanzamiento: hay que decidir si el libro cubre ese lapso.
 - ¿Lorenzo es el padre?
+- ¿Qué fue de ese amigo de la secundaria?
 - ¿Qué la puso al frente: mérito técnico, equilibrio político entre bloques, o que nadie más quiso el puesto?

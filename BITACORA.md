@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-13 | Boceto del capítulo 1 y estructura temporal | `01-BOCETO-el-numero.md`; D-047; propuesta de dieciocho años con saltos | Hecha |
 | 2026-12-13 | Cerrar el final del libro 1 y el papel de Hale | D-041 a D-046; escaleta y biblia actualizadas | Hecha |
 | 2026-12-13 | Borradores de la Parte II: capítulos 11, 13 y 14 | Voz de Hale estrenada; origen de las tres IA y del artículo noveno | Hecha |
 | 2026-12-13 | Borradores de la Parte I | Capítulos 3, 4, 5, 6, 8 y 9; biblia actualizada con lo que proponen | Hecha |

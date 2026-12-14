@@ -6,6 +6,32 @@
 
 Las decisiones D-037 a D-040 ya están registradas. Lo que sigue marcado como propuesta es mío.
 
+## El tiempo del libro (propuesta)
+
+El diseño de la misión toma dieciocho años. Recomiendo cubrirlos, no comprimirlos, y repartirlos así:
+
+| Parte | Cuándo transcurre | Cómo se cuenta |
+| --- | --- | --- |
+| I. El diagnóstico | Año 1 | Continuo, en semanas |
+| II. El diseño | Años 2 a 17 | Por saltos, cada capítulo encabezado con su año |
+| III. La partida | Últimos cuatro meses y las semanas posteriores al lanzamiento | Continuo otra vez |
+
+Por qué conviene:
+
+- **La corrupción necesita años.** Chinchilla lo dice él mismo en el capítulo 8: para cuando alguien pueda señalar la página, ya van a ser tres años y catorce actos correctos. Comprimido a cinco años se vuelve una conspiración; estirado a dieciséis se vuelve una erosión, que es lo que es.
+- **Los saltos son el tema.** El lector ve a Chinchilla en el año 3, en el 7 y en el 11, y el cambio se nota precisamente por el hueco. Un libro que enseña a leer en saltos de años prepara para los seiscientos de los libros 2 y 3.
+- **Los hijos son el reloj.** El mayor tiene quince en el capítulo 1 (D-046) y más de treinta en el lanzamiento. No hace falta describir el deterioro del mundo: basta con que crezcan.
+- **Urgencia en las puntas, erosión en medio.** Las partes I y III son continuas y tensas; la II es la que se deshace despacio.
+
+Consecuencias que hay que aceptar:
+
+- Emi pasa de unos cuarenta y tantos a unos sesenta: entrega el último tercio de su vida laboral al proyecto.
+- El hijo mayor llega adulto al lanzamiento y puede tener su propia posición sobre la misión, incluso trabajar en ella o estar enfrente.
+- Lorenzo tiene dieciocho años para que su movimiento se radicalice, lo que vuelve creíble el sabotaje del capítulo 23.
+- Cada capítulo de la Parte II necesita su año en el encabezado, y la voz en presente debe sostenerse a través de los saltos.
+
+**Alternativa:** acortar el diseño a cinco o seis años. Es más tenso y más barato de escribir, pero la corrupción de Chinchilla deja de ser erosión, y hay que cambiar la cifra del capítulo 9.
+
 ## La pregunta de cada parte
 
 | Parte | Capítulos | Pregunta |
