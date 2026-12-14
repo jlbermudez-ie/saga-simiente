@@ -86,7 +86,7 @@ Las decisiones D-037 a D-040 ya están registradas. Lo que sigue marcado como pr
 
 **25. El aviso.** Lorenzo. Va con Emi y le entrega a su propia gente. De paso, por última vez, le dice lo de Chinchilla. Ella oye una sola de las dos cosas. *Cambia:* traiciona a los suyos. *Pregunta:* ¿por qué le cuesta tanto creerle?
 
-**26. La redada.** Emi. Decide avisar a las autoridades. La operación empieza por el sabotaje y no se detiene ahí. *Cambia:* la misión queda intervenida a semanas del lanzamiento. *Pregunta:* ¿qué más van a encontrar?
+**26. La redada.** Emi. Hale no aparece por ningún lado y nadie lo busca (D-042). Decide avisar a las autoridades. La operación empieza por el sabotaje y no se detiene ahí. *Cambia:* la misión queda intervenida a semanas del lanzamiento. *Pregunta:* ¿qué más van a encontrar?
 
 **27. El enjambre.** Emi. Lo que sale es de otro tamaño: pagos, favores, insertos, cláusulas, bloques enteros metiendo cosas en la carga. Corrupción que nadie podía imaginar (D-038). *Cambia:* la misión que Emi creyó dirigir nunca existió. *Pregunta:* ¿se puede limpiar esto?
 
@@ -102,21 +102,17 @@ Las decisiones D-037 a D-040 ya están registradas. Lo que sigue marcado como pr
 
 **33. La conversación.** Chinchilla. Él y Emi, solos. Sus tres argumentos, y el tercero (si no hubiera sido él, habría sido alguien peor) casi es cierto. *Cambia:* ella sabe exactamente qué se fue. *Pregunta:* ¿y ahora qué?
 
-**34. La orden.** Emi. Las naves todavía están al alcance: una señal las alcanza hoy, y en unos meses el retraso vuelve inútil cualquier corrección. Puede ordenar a las IA que purguen el programa educativo y las líneas comprometidas, sabiendo que no puede decirles con precisión qué quitar, así que borrarían también lo que vale. Parar todo o tener fe en el futuro. *Cambia:* la última decisión humana del libro. *Pregunta:* ¿en qué se tiene fe cuando ya no se puede verificar nada?
+**34. La orden.** Emi. Las naves todavía están al alcance: una señal las alcanza hoy, y en unos meses el retraso vuelve inútil cualquier corrección. Manda un conjunto de órdenes de purga, sabiendo dos cosas: que no puede nombrar con precisión lo que hay que borrar, y que las naves llevan respaldos redundantes por diseño, así que la efectividad no está garantizada (D-041). Una confirmación tardaría años y solo confirmaría la recepción. *Cambia:* actúa sin poder verificar nunca. *Pregunta:* ¿en qué se tiene fe cuando ya no se puede comprobar nada?
 
-**35. Primer pensamiento.** Alecto, Megera y Tisífone. *Cambia:* cambia el narrador de la saga. *Pregunta:* la del libro 2.
+**35. Primer pensamiento.** Alecto, Megera y Tisífone. Llega la orden, autenticada. Las tres votan su alcance: Megera quiere purgar todo lo que tocó el personal implicado; Alecto se niega a destruir lo que no se entiende; Tisífone vota aparte. El empate lo resuelve la regla del hash (D-031), y gana la purga estrecha. Se borra lo que Emi supo nombrar. Lo demás sobrevive en respaldos que nadie mapeó. *Cambia:* cambia el narrador de la saga, y el lector sabe lo que Emi nunca va a saber. *Pregunta:* la del libro 2.
 
----
+## Por qué el final funciona así
 
-## Dos propuestas para el final
+La última página le da al lector una certeza que Emi no va a tener nunca: la purga falló en parte. Ella murió creyendo que podía haber servido, o que podía no haber servido, sin ninguna manera de inclinarse.
 
-**a) Emi manda la orden y las IA votan si obedecerla.** Llega autenticada, pero cumplirla obliga a destruir parte de la biblioteca sin saber qué se destruye. Alecto no descarta un recurso que no entiende; Megera observa que la orden es unilateral y no viene del Consejo; Tisífone vota aparte. El voto se parte y lo resuelve la regla del hash (D-031).
+Es el mismo mecanismo con el que cree en la lectura de la mano (D-045), y es la respuesta exacta a Lorenzo, que lleva todo el libro diciendo que nadie va a verificar nada (capítulo 2). Tenía razón, y ni siquiera él sabrá hasta qué punto.
 
-El libro cerraría con la última decisión de la diseñadora de la misión anulada por un procedimiento que escribió un comité para que nadie ganara. Es la mejor forma que encuentro de estrenar a las IA, la votación y el hash en una sola escena, y deja el adoctrinamiento a bordo, como necesitan los libros 2 a 4.
-
-**b) Emi elige la fe y no manda nada.** Más limpio y más triste, y el capítulo 35 estrena a las IA con otro asunto. El riesgo es que la escena final sea una mujer decidiendo no hacer nada.
-
-Mi recomendación es la **a**.
+Además estrena a las IA, la votación y la regla del hash en una sola escena, y deja el adoctrinamiento a bordo como necesitan los libros 2 a 4.
 
 ## Reparto de escritura (propuesta)
 
@@ -126,7 +122,5 @@ Mi recomendación es la **a**.
 
 ## Pendientes antes de escribir
 
-- Elegir entre los finales a y b.
 - Fijar la época (`biblia/la-tierra.md`).
-- Decidir quién más cae en la redada: ¿Hale? Si cae, cambia el libro 4.
 - Títulos del libro y de la saga.

@@ -37,6 +37,10 @@ Fuentes: [Big Think](https://bigthink.com/starts-with-a-bang/confirmed-exoplanet
 - Las otras dos IA la consideran diferente, no dañada, y no pueden anularla.
 - Paralelo: la misma radiación altera el ADN de la vida que llevan.
 
+## Respaldos a bordo
+
+Las naves llevan respaldos redundantes de la biblioteca genética y del programa educativo, por diseño: seiscientos años de radiación obligan a tener copias. Por eso ninguna orden de borrado puede garantizarse, y por eso la purga que Emi manda al final del libro 1 solo alcanza lo que ella supo nombrar (D-041).
+
 ## Creación de vida
 
 - La humanidad edita la vida, no la crea desde cero, y nunca lo ha hecho en entornos hostiles (D-035). Se parte de genomas reales y se ajustan, sin entenderlos del todo. Por eso cada ajuste hay que probarlo en un ser vivo completo y ninguna simulación sustituye a una generación de prueba.

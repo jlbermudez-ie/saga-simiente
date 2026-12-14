@@ -20,4 +20,6 @@ La radiación cambia la forma de pensar de una IA. Partículas, gravedad, una fu
 
 ## Libro 4 — La causa (precuela)
 
+Quien decidió explotar los planetas vecinos es el mismo grupo reducido que maneja el dinero global (D-044). El nombre de Hale va saliendo a la luz con los años, pero nunca como culpable (D-042).
+
 Cómo la humanidad, buscando crecer económicamente, destruyó los planetas vecinos creyendo que no le afectaría. Puede revelar lo que las naves nunca supieron, como el destino de la Tierra o la relación entre Hale y esa destrucción.

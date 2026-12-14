@@ -6,8 +6,9 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 
 ### Del libro 1
 
-- [ ] ¿Se queda Claudia Rueda (capítulo 8) como el contacto real de Chinchilla, en lugar de que Hale lo reclute directo?
 - [ ] ¿Cae Claudia Rueda en la redada?
+- [ ] ¿El libro 1 cubre los dieciocho años de diseño, o el lanzamiento llega antes?
+- [ ] ¿Cuál es la experiencia pasada por la que Emi cree en la lectura de la mano?
 - [ ] Confirmar las cifras del presupuesto propuestas en el capítulo 9 (14% de capacidad industrial, 61/39).
 
 - [ ] ¿Qué edad tienen los hijos de Emi? El capítulo 6 propone que el mayor tiene catorce. El capítulo 2 propone que Lorenzo no es el padre.
@@ -16,8 +17,6 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [ ] ¿El 1% de la luz es una decisión de fiabilidad del Consejo o un límite de recursos?
 - [ ] ¿Qué puso a Emi al frente de la misión?
 - [ ] Confirmar el oficio de Lorenzo: ingeniero del consorcio de saneamiento del delta del Po (propuesto en el capítulo 2). ¿Sobrevive al libro 1?
-- [ ] ¿Hale cae en la redada? Si cae, cambia el libro 4.
-- [ ] Elegir el final del libro 1: Emi manda la orden de purga o elige la fe.
 - [ ] ¿Hale tiene descendencia viva?
 - [ ] ¿Qué hace Chinchilla después de la conversación final con Emi?
 - [ ] Además de Emi, ¿a quién le debe dinero Chinchilla?
@@ -50,6 +49,12 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [x] Hijos de Emi: dos, tras tres pérdidas (D-034).
 - [x] Límite de la ciencia: se edita la vida, no se crea desde cero (D-035).
 - [x] Hale no sabe del fallo en los nacimientos (D-036).
+- [x] Final del libro 1: Emi manda la purga y no está garantizada (D-041).
+- [x] Hale nunca es el culpable; su nombre sale años después (D-042).
+- [x] Claudia Rueda recluta a Chinchilla (D-043).
+- [x] El mundo lo controlan unos cuantos que manejan el dinero global (D-044).
+- [x] Emi cree en la lectura de la mano (D-045).
+- [x] El hijo mayor de Emi tiene quince años (D-046).
 - [x] Chinchilla nunca es descubierto en público (D-037).
 - [x] El aviso de Lorenzo destapa un enjambre de corrupción (D-038).
 - [x] Emi se entera con la misión ya en camino (D-039).

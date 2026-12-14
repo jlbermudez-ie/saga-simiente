@@ -37,6 +37,14 @@ Consecuencias para el libro 1:
 - El Consejo tiene comprometido el 61%. El 39% restante son "aportaciones del sector privado en negociación": siete nombres, y una empresa que sola pone más que las otras seis juntas.
 - No hay retorno económico posible: el proyecto no produce nada ni regresa nada. Quien pone dinero quiere otra cosa, y lo que quiere es que algo suyo vaya adentro.
 
+## Quién manda de verdad (D-044)
+
+El mundo lo controla un grupo reducido de personas que manejan el dinero global. Hale es una de ellas.
+
+Eso cambia la lectura del 39% privado: no son siete donantes compitiendo, es la estructura real del poder entrando por la puerta del frente. Los bloques del Consejo negocian entre sí, pero dependen de ese grupo, y por eso ninguna negociación llega nunca a tocarlo.
+
+También explica el libro 4: la decisión de explotar y arruinar los planetas vecinos la tomó gente de ese tamaño, y por las mismas razones.
+
 ## La política
 
 El **Consejo para la Continuidad de la Vida** es una entidad paralela a la ONU creada para la misión (D-014). Se fundó con la fórmula "ante la imposibilidad de garantizar la continuidad de la especie en su planeta de origen", que no dice que la Tierra esté perdida: dice que no se puede garantizar. Lo forman bloques que no se ponen de acuerdo en casi nada, y esa es su característica definitoria: todo lo que la misión lleva dentro es el resultado de una negociación, no de un diseño.

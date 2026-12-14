@@ -34,6 +34,18 @@ Eso lo vuelve más triste y más peligroso que si lo supiera.
 
 No distingue entre lo que es bueno para la especie y lo que es bueno para él. Ha vivido tanto tiempo en esa confusión que ya no es hipocresía, es su forma de pensar.
 
+## Nunca es el culpable (D-042)
+
+No cae en la redada y su nombre no sale al principio. Con los años va saliendo a la luz, pero nunca se le considera el responsable: queda como un misántropo en pro de la humanidad, un hombre que no quiere a las personas y que aun así puso su fortuna al servicio de que la especie continuara.
+
+Esa es la forma más incómoda de recordarlo, y es la correcta. La corrupción de la misión nunca tiene un villano que la cierre, y por eso nunca se corrige: no hay a quién culpar y, por lo tanto, no hay nada que enmendar.
+
+No da órdenes rastreables. No porque se cuide, sino porque nunca ha tenido que dar órdenes de ese tipo: a Chinchilla lo recluta Claudia Rueda (D-043), y Hale probablemente no sabría decir su nombre.
+
+## Su lugar en el mundo (D-044)
+
+El mundo lo controla un grupo reducido de personas que manejan el dinero global, y Hale es una de ellas. El 39% privado del presupuesto de la misión no es filantropía dispersa: son ellos.
+
 ## Su arco en el libro 1
 
 No cambia. Es el único personaje que termina el libro exactamente igual que como empezó, y esa es la idea: lo que cambia es cuánto de él va dentro de las naves.
