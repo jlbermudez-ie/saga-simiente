@@ -1,7 +1,7 @@
 # 14 — El hash
 
 **Narrador:** Emi Hoshino
-**Parte:** II. El diseño
+**Parte:** II. El diseño · año 4
 **Qué cambia:** queda escrito el hueco del momento del voto.
 **Pregunta que deja abierta:** ¿cuántas cosas más se escribieron así?
 **Estado:** borrador de Claude, para reescribir

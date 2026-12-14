@@ -62,7 +62,8 @@ Objetivo: primer borrador completo, capítulo por capítulo.
 - [ ] Aprobar las cuatro decisiones grandes que propone la escaleta
 - [ ] Un capítulo por archivo en `libros/libro-1/capitulos/`
 - [x] Parte I en borrador: capítulos 2, 3, 4, 5, 6, 8 y 9
-- [x] Parte II iniciada: capítulos 11, 13 y 14
+- [x] Parte II completa en borrador, salvo los capítulos 18 y 19, que son del autor
+- [x] Boceto del capítulo 1 para el autor
 - [ ] Capítulos 1 y 7, que son del autor
 - [ ] Revisar cada capítulo contra la biblia
 

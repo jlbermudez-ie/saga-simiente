@@ -1,7 +1,7 @@
 # 13 — Tres furias
 
 **Narrador:** Emi Hoshino
-**Parte:** II. El diseño
+**Parte:** II. El diseño · año 3
 **Qué cambia:** nacen Alecto, Megera y Tisífone con prioridades enfrentadas.
 **Pregunta que deja abierta:** ¿se puede diseñar un criterio moral?
 **Estado:** borrador de Claude, para reescribir

@@ -1,7 +1,7 @@
 # 11 — El museo
 
 **Narrador:** Richard Hale
-**Parte:** II. El diseño
+**Parte:** II. El diseño · año 2
 **Qué cambia:** el dinero entra con condiciones, y el lector se descubre asintiendo.
 **Pregunta que deja abierta:** ¿se puede tomar el dinero sin tomar la idea?
 **Estado:** borrador de Claude, para reescribir
