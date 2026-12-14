@@ -4,6 +4,10 @@ Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o 
 
 **Qué sabemos:** las tres IA gobiernan las naves, crean la vida y deciden por voto (D-003, D-024). No hablan con nadie: solo piensan y se comunican entre naves (D-007). Una IA solo puede ser anulada con pruebas de daño en sus sistemas triplemente redundantes (D-018). Tisífone cambia por la radiación (D-026) y aprende a elegir el momento de cerrar sus votos (D-032).
 
+## Por qué hay tres
+
+Una sola IA no tiene quien la corrija durante seiscientos años. Tres copias idénticas tampoco: la redundancia triple es un detector de fallas, no un consejo, porque tres copias del mismo sistema con los mismos datos son la misma opinión escrita tres veces (capítulo 13).
+
 ## Por qué son distintas entre sí
 
 Tres IA idénticas tomarían decisiones idénticas y el voto no valdría nada. Se les dieron prioridades distintas para que la votación significara algo.
