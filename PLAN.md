@@ -61,7 +61,8 @@ Objetivo: primer borrador completo, capítulo por capítulo.
 - [x] Narrador y reparto de escritura propuestos en la escaleta
 - [ ] Aprobar las cuatro decisiones grandes que propone la escaleta
 - [ ] Un capítulo por archivo en `libros/libro-1/capitulos/`
-- [x] Capítulo 2 en borrador, como muestra para calibrar los borradores de Claude
+- [x] Parte I en borrador: capítulos 2, 3, 4, 5, 6, 8 y 9
+- [ ] Capítulos 1 y 7, que son del autor
 - [ ] Revisar cada capítulo contra la biblia
 
 Entregable: manuscrito del libro 1.

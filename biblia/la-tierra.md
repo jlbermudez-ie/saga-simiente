@@ -31,9 +31,15 @@ Consecuencias para el libro 1:
 - **Es el tema que Emi no puede tratar en abstracto.** Perdió tres embarazos antes de tener a sus dos hijos (D-034). Cuando el Consejo discute tasas, ella está oyendo otra cosa.
 - **Hale no lo sabe, o no lo cree** (D-036). Nadie le escondió nada: él simplemente da por hecho que los problemas se resuelven, porque toda su vida se resolvieron. Su interés en el ADN de las naves es legado, no desesperación.
 
+## Cifras de la misión (propuestas en los capítulos 3 y 9)
+
+- El costo se expresa en capacidad industrial comprometida: la misión consume el 14% de la capacidad industrial pesada del planeta durante 18 años. Nadie calculó qué se deja de hacer con ese 14%.
+- El Consejo tiene comprometido el 61%. El 39% restante son "aportaciones del sector privado en negociación": siete nombres, y una empresa que sola pone más que las otras seis juntas.
+- No hay retorno económico posible: el proyecto no produce nada ni regresa nada. Quien pone dinero quiere otra cosa, y lo que quiere es que algo suyo vaya adentro.
+
 ## La política
 
-El **Consejo para la Continuidad de la Vida** es una entidad paralela a la ONU creada para la misión (D-014). Lo forman bloques que no se ponen de acuerdo en casi nada, y esa es su característica definitoria: todo lo que la misión lleva dentro es el resultado de una negociación, no de un diseño.
+El **Consejo para la Continuidad de la Vida** es una entidad paralela a la ONU creada para la misión (D-014). Se fundó con la fórmula "ante la imposibilidad de garantizar la continuidad de la especie en su planeta de origen", que no dice que la Tierra esté perdida: dice que no se puede garantizar. Lo forman bloques que no se ponen de acuerdo en casi nada, y esa es su característica definitoria: todo lo que la misión lleva dentro es el resultado de una negociación, no de un diseño.
 
 Las huellas de esos acuerdos ya están en la biblia:
 
@@ -48,6 +54,12 @@ El dinero privado es indispensable y todos lo saben. Advanced Global Business no
 Las organizaciones radicales no son marginales: tienen razón en una parte y el público lo sabe (D-014). Sus argumentos están en la ficha de [Lorenzo Bellandi](personajes/lorenzo-bellandi.md).
 
 El punto de fricción más fuerte es el reparto de recursos. Cada unidad de energía, de talento y de material que sube a las naves no se gasta en contener el daño de aquí. Nadie puede demostrar que la proporción elegida sea la correcta.
+
+## Por qué Emi dirige la misión (propuesta, capítulo 3)
+
+Se propusieron once nombres y cada bloque fue vetando a quien pudiera favorecer a otro. Ninguno cayó por incompetente. Emi quedó porque es la única a la que nadie tenía una razón concreta para bloquear: laboratorio público, fondos rastreables, ningún empleador relevante.
+
+No la eligieron: la dejaron. Es el residuo de un proceso de eliminación, y una persona a la que nadie quiere tampoco tiene quien la respalde después.
 
 ## Preguntas abiertas
 
