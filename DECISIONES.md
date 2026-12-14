@@ -325,3 +325,10 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** el hijo mayor de Emi tiene quince años.
 - **Impacto:** tendrá poco más de treinta cuando las naves partan, si el diseño toma dieciocho años. Hay que decidir si el libro cubre ese lapso o si el lanzamiento llega antes.
 - **Afecta:** `biblia/personajes/emi-hoshino.md`, `libros/libro-1/capitulos/06-el-mismo-cuarto.md`
+
+## D-047 — De dónde viene lo de la lectura de la mano
+
+- **Fecha:** 2026-12-13
+- **Decisión:** un amigo de la secundaria le enseñó a Emi a leer la mano cuando era muy joven, y varias de aquellas lecturas se cumplieron. Le quedó marcado.
+- **Impacto:** la creencia no es un rasgo pintoresco, es un recuerdo de adolescencia con una persona concreta. La científica que exige verificación para todo guarda una excepción que viene de antes de que supiera exigirla, y la conserva por quién se la enseñó más que por lo que predice. Da una escena para el capítulo 7 y prepara el final (D-041, D-045).
+- **Afecta:** `biblia/personajes/emi-hoshino.md`

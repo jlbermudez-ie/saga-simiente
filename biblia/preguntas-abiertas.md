@@ -7,8 +7,8 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 ### Del libro 1
 
 - [ ] ¿Cae Claudia Rueda en la redada?
-- [ ] ¿El libro 1 cubre los dieciocho años de diseño, o el lanzamiento llega antes?
-- [ ] ¿Cuál es la experiencia pasada por la que Emi cree en la lectura de la mano?
+- [ ] Aprobar la estructura temporal propuesta en la escaleta: dieciocho años, con saltos en la Parte II.
+- [ ] ¿Qué fue del amigo de secundaria que le enseñó a leer la mano?
 - [ ] Confirmar las cifras del presupuesto propuestas en el capítulo 9 (14% de capacidad industrial, 61/39).
 
 - [ ] ¿Qué edad tienen los hijos de Emi? El capítulo 6 propone que el mayor tiene catorce. El capítulo 2 propone que Lorenzo no es el padre.
