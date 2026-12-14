@@ -38,7 +38,7 @@ Y se quedó callada. Emi no rellena silencios. Es una ventaja injusta.
 
 Yo tenía derecho a réplica de dos minutos. Usé cincuenta segundos y los usé mal.
 
-Manejé de regreso. Llegué antes que ella, cosa rara. Cociné. Los niños cenaron y se fueron, el chico sin decir nada porque tiene catorce y es su manera de opinar.
+Manejé de regreso. Llegué antes que ella, cosa rara. Cociné. Los niños cenaron y se fueron, el chico sin decir nada porque tiene quince y es su manera de opinar.
 
 Y entonces, a las once y media de la noche, en la cocina, yo que había prometido no hacerlo, lo hice.
 

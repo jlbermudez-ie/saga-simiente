@@ -283,3 +283,45 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** Richard Hale narra el capítulo 11. En su cabeza repasa sus experiencias desde un privilegio que una persona común nunca va a poder entender, un mundo donde lo que él quiere se hace.
 - **Impacto:** el capítulo más perturbador del libro no es una escena de maldad, sino una vida entera en la que nada se resistió nunca. Explica D-036 (no sabe del fallo en los nacimientos) sin necesidad de justificarlo: nunca tuvo que enterarse de nada.
 - **Afecta:** `biblia/personajes/richard-hale.md`, `biblia/voz-y-estilo.md`, `libros/libro-1/escaleta.md`
+
+## D-041 — Emi manda la purga y la purga no está garantizada
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Emi manda un conjunto de órdenes para purgar lo contaminado, pero las naves tienen respaldos redundantes y la efectividad no está garantizada.
+- **Impacto:** cierra el libro 1 con la única forma de incertidumbre que la saga puede sostener seis siglos. Emi actúa y nunca sabrá si sirvió: una confirmación tardaría años y solo confirmaría la recepción, no el resultado. El lector sí lo sabe, porque el capítulo 35 lo muestra. El adoctrinamiento sobrevive en copias que nadie mapeó, como necesitan los libros 2 a 4.
+- **Afecta:** `libros/libro-1/escaleta.md`, `biblia/reglas-del-mundo.md`
+
+## D-042 — Hale nunca es el culpable, y su nombre sale años después
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Hale no cae en la redada ni su nombre sale a relucir al principio. Con los años va saliendo a la luz. Nunca se le considera el culpable: es más bien un misántropo en pro de la humanidad.
+- **Impacto:** la corrupción nunca tiene un villano que la cierre, que es lo que la vuelve inquietante. El libro 4 puede mostrar su papel sin convertirlo en el responsable de todo. Y explica por qué el adoctrinamiento no se revierte: no hay nadie a quien culpar y, por lo tanto, nada que corregir.
+- **Afecta:** `biblia/personajes/richard-hale.md`, `biblia/estructura-libros.md`, `libros/libro-1/escaleta.md`
+
+## D-043 — Claudia Rueda es el contacto real de Chinchilla
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Claudia Rueda, directora de relaciones institucionales de Advanced Global Business, recluta a Chinchilla. Hale no lo hace directo.
+- **Impacto:** sostiene D-042. Hale nunca da una orden que pueda rastrearse, y no porque se cuide: porque nunca ha tenido que dar órdenes de ese tipo.
+- **Afecta:** `biblia/personajes.md`, `libros/libro-1/capitulos/08-el-primer-favor.md`
+
+## D-044 — El mundo lo controlan unos cuantos que manejan el dinero global
+
+- **Fecha:** 2026-12-13
+- **Decisión:** el mundo está controlado por un grupo reducido de personas que manejan el dinero global. Hale es una de ellas.
+- **Impacto:** el 39% privado del presupuesto deja de ser un dato financiero y pasa a ser la estructura del poder en el libro 1. El Consejo negocia con bloques que a su vez dependen de ese grupo, y la redada del libro 3 puede destapar a muchos operadores sin tocar a nadie de arriba. También da al libro 4 la respuesta a quién decidió destruir los planetas vecinos.
+- **Afecta:** `biblia/la-tierra.md`, `biblia/personajes/richard-hale.md`, `biblia/estructura-libros.md`
+
+## D-045 — Emi cree en la lectura de la mano
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Emi es humana y tiene errores. Cree en la lectura de la mano por una experiencia pasada, aunque sabe que no es verdad.
+- **Impacto:** la mujer que termina el libro eligiendo tener fe sin poder verificar nada es la misma que cree en algo que ella misma sabe falso. No es un defecto pintoresco: es el mismo mecanismo, y conviene que el lector lo vea temprano para que el final no parezca una traición a su carácter.
+- **Afecta:** `biblia/personajes/emi-hoshino.md`
+
+## D-046 — El hijo mayor de Emi tiene quince años
+
+- **Fecha:** 2026-12-13
+- **Decisión:** el hijo mayor de Emi tiene quince años.
+- **Impacto:** tendrá poco más de treinta cuando las naves partan, si el diseño toma dieciocho años. Hay que decidir si el libro cubre ese lapso o si el lanzamiento llega antes.
+- **Afecta:** `biblia/personajes/emi-hoshino.md`, `libros/libro-1/capitulos/06-el-mismo-cuarto.md`

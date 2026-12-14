@@ -41,6 +41,12 @@ El punto sin retorno es el día en que firma el protocolo de civilizaciones temp
 
 Al final del libro no se ha perdonado. Sigue trabajando.
 
+## La mano (D-045)
+
+Cree en la lectura de la mano. Sabe perfectamente que no es verdad, podría explicar en treinta segundos por qué no puede serlo, y la cree de todos modos, por algo que le pasó hace años y que no discute con nadie.
+
+No es un detalle pintoresco. Es el mismo mecanismo con el que termina el libro: actuar sin poder verificar y sostener de todos modos. Conviene que el lector lo vea temprano, para que el final no parezca una traición a su carácter sino su consecuencia.
+
 ## Su punto ciego
 
 Le ha prestado dinero a Chinchilla durante años (D-037). Cree conocer la forma exacta del problema de su alumno porque ella es su solución, así que nunca imagina otro prestamista. Y lleva una década oyendo las advertencias de Lorenzo sobre él como lo que parecen: celos.
@@ -65,6 +71,6 @@ Las mejores escenas de los dos no son peleas, son silencios eficientes: dos pers
 
 ## Preguntas abiertas
 
-- ¿Qué edad tienen sus hijos durante el libro 1, y aparecen en escena?
+- El mayor tiene quince años al principio (D-046). Si el diseño de la misión toma dieciocho años, tendrá poco más de treinta en el lanzamiento: hay que decidir si el libro cubre ese lapso.
 - ¿Lorenzo es el padre?
 - ¿Qué la puso al frente: mérito técnico, equilibrio político entre bloques, o que nadie más quiso el puesto?
