@@ -6,9 +6,9 @@ Antes de escribir prosa se cierra la base de la saga y se baja el libro 1 a cap�
 
 Las fases 1 a 4 están hechas. Para seguir escribiendo capítulos hace falta esto:
 
-1. **Las cuatro decisiones grandes de la escaleta** (`libros/libro-1/escaleta.md`, al final): si Chinchilla es descubierto, si Lorenzo avisa, si Emi lanza sabiendo, y si Hale narra el capítulo 11.
-2. **El borrador del capítulo 2** (`libros/libro-1/capitulos/02-lo-que-se-queda.md`): sirve para calibrar cómo salen mis borradores. Propone el oficio de Lorenzo y que no es el padre de los hijos de Emi.
-3. **El reparto de escritura** propuesto en la escaleta.
+1. **Los seis capítulos que son tuyos:** 1 (hay boceto), 7, 18, 19, 33 y 34. El 1 fija la voz de todo el libro.
+2. **Leer los borradores** de los capítulos 2 a 32 y 35, y marcarlos.
+3. **Aprobar la estructura temporal:** dieciocho años con saltos en la Parte II.
 4. **Las preguntas abiertas del libro 1** en `biblia/preguntas-abiertas.md`, sobre todo la época.
 5. **Títulos** de la saga y del libro 1.
 6. **Ritmo de trabajo:** cuántas sesiones por semana.
@@ -63,6 +63,7 @@ Objetivo: primer borrador completo, capítulo por capítulo.
 - [ ] Un capítulo por archivo en `libros/libro-1/capitulos/`
 - [x] Parte I en borrador: capítulos 2, 3, 4, 5, 6, 8 y 9
 - [x] Parte II completa en borrador, salvo los capítulos 18 y 19, que son del autor
+- [x] Parte III completa en borrador, salvo los capítulos 33 y 34, que son del autor
 - [x] Boceto del capítulo 1 para el autor
 - [ ] Capítulos 1 y 7, que son del autor
 - [ ] Revisar cada capítulo contra la biblia
