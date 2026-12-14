@@ -6,7 +6,7 @@ La voz de la saga es la del autor. Este archivo guarda el texto de referencia y 
 
 Varios narradores en primera persona, cada uno con su propia voz y convencido de tener la razón. Hay capítulos dedicados a un solo narrador para cambiar el ritmo.
 
-Narradores del libro 1: Emi Hoshino, Lorenzo Bellandi y Francisco Chinchilla. Richard Hale, por definir.
+Narradores del libro 1: Emi Hoshino, Lorenzo Bellandi y Francisco Chinchilla. Richard Hale narra solo el capítulo 11 (D-040), desde un privilegio sin resistencia: no describe cómo dobla a la gente porque nunca tuvo que doblar a nadie.
 
 Las IA no hablan, pero sí piensan: sus interludios usan el mismo cálculo preciso y la misma duda moral, sin el humor humano.
 

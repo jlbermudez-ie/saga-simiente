@@ -12,10 +12,11 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [ ] ¿El 1% de la luz es una decisión de fiabilidad del Consejo o un límite de recursos?
 - [ ] ¿Qué puso a Emi al frente de la misión?
 - [ ] Confirmar el oficio de Lorenzo: ingeniero del consorcio de saneamiento del delta del Po (propuesto en el capítulo 2). ¿Sobrevive al libro 1?
-- [ ] ¿Richard Hale narra algún capítulo?
+- [ ] ¿Hale cae en la redada? Si cae, cambia el libro 4.
+- [ ] Elegir el final del libro 1: Emi manda la orden de purga o elige la fe.
 - [ ] ¿Hale tiene descendencia viva?
-- [ ] ¿Descubren a Chinchilla en el libro 1, o la misión parte sin que nadie lo sepa?
-- [ ] ¿A quién le debe dinero Chinchilla y qué pasa si no paga?
+- [ ] ¿Qué hace Chinchilla después de la conversación final con Emi?
+- [ ] Además de Emi, ¿a quién le debe dinero Chinchilla?
 - [ ] ¿Qué bloque dio forma a las prioridades de cada IA?
 - [ ] ¿El adoctrinamiento de Hale tocó las prioridades de alguna IA?
 
@@ -45,5 +46,9 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [x] Hijos de Emi: dos, tras tres pérdidas (D-034).
 - [x] Límite de la ciencia: se edita la vida, no se crea desde cero (D-035).
 - [x] Hale no sabe del fallo en los nacimientos (D-036).
+- [x] Chinchilla nunca es descubierto en público (D-037).
+- [x] El aviso de Lorenzo destapa un enjambre de corrupción (D-038).
+- [x] Emi se entera con la misión ya en camino (D-039).
+- [x] Hale narra el capítulo 11 (D-040).
 - [x] Referencia de voz guardada en `biblia/voz-y-estilo.md` (D-027).
 - [x] Línea de tiempo recalculada al 1% de la luz hacia Barnard.

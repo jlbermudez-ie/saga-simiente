@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-13 | Rehacer la Parte III con las decisiones del autor | D-037 a D-040; escaleta de 35 capítulos; fichas actualizadas | Hecha |
 | 2026-12-13 | Borrador del capítulo 2 como muestra de voz | `libros/libro-1/capitulos/02-lo-que-se-queda.md`; oficio de Lorenzo propuesto | Hecha |
 | 2026-12-13 | Fase 4: escaleta del libro 1 | 32 capítulos con narrador, qué cambia y pregunta abierta; cuatro decisiones grandes a aprobar | Hecha |
 | 2026-12-13 | Fase 3: mundo y ciencia del libro 1 | `biblia/la-tierra.md` y `biblia/ciencia.md` con fuentes; D-034 a D-036 | Hecha |

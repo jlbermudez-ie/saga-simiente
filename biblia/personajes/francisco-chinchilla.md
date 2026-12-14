@@ -2,13 +2,19 @@
 
 Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o descartar.
 
-**Qué sabemos:** científico del equipo de Emi Hoshino, corrompido por Richard Hale (D-014, D-023). Se conocieron en la universidad, donde ella dirigió su tesis. Siempre vivió al límite, gastando de más y pidiendo prestado, pero es muy inteligente (D-030). Inserta el ADN de los políticos y el adoctrinamiento donde Emi no lo detecta.
+**Qué sabemos:** nunca es descubierto públicamente (D-037). Científico del equipo de Emi Hoshino, corrompido por Richard Hale (D-014, D-023). Se conocieron en la universidad, donde ella dirigió su tesis. Siempre vivió al límite, gastando de más y pidiendo prestado, pero es muy inteligente (D-030). Inserta el ADN de los políticos y el adoctrinamiento donde Emi no lo detecta.
 
 ## Qué quiere
 
 Primero, dejar de deber. Después, que alguien registre que él también estuvo ahí.
 
 Es tan bueno como Emi y lo sabe. La diferencia entre los dos nunca fue el talento: fue que ella supo esperar y él no. En la misión más importante de la historia, su nombre va a quedar en una lista de colaboradores.
+
+## El dinero de Emi
+
+Emi le ha prestado dinero durante años, desde la universidad (D-037). Él lo acepta siempre con una broma y casi siempre lo devuelve tarde.
+
+Eso es lo que lo protege: Emi cree conocer la forma exacta de su problema, porque ella es su solución. No se le ocurre que haya otro prestamista. Y es también el rastro que acaba delatándolo, cuando entre el papeleo de la redada aparecen préstamos que no son los suyos.
 
 ## Qué teme
 
@@ -46,5 +52,5 @@ Su voz es más rápida que la de Emi, más defensiva, con explicaciones que nadi
 
 ## Preguntas abiertas
 
-- ¿Lo descubren en el libro 1, o la misión parte sin que nadie lo sepa?
-- ¿A quién le debe dinero y qué pasa si no paga? Eso define si actúa por miedo o por ambición.
+- ¿Qué hace Chinchilla después de la conversación final con Emi?
+- Además de Emi, ¿a quién le debe y qué pasa si no paga?
