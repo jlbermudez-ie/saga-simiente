@@ -255,3 +255,31 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** Richard Hale no conoce la gravedad del fallo en los nacimientos.
 - **Impacto:** su interés en meter su ADN en las naves es legado, no desesperación: cree que su línea continúa aquí y que los problemas acaban resolviéndose, porque en su vida siempre se resolvieron. Nadie le escondió nada; simplemente no le pareció un asunto suyo.
 - **Afecta:** `biblia/personajes/richard-hale.md`, `biblia/la-tierra.md`
+
+## D-037 — Chinchilla nunca es descubierto en público
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Chinchilla no es descubierto públicamente. Lorenzo sospechó de él desde siempre, convencido de que estaba interesado en Emi. Ella le ha prestado dinero durante años.
+- **Impacto:** la advertencia existe desde el principio del libro y nadie la escucha, porque viene envuelta en celos: Lorenzo acierta en el peligro y se equivoca en el motivo. Los préstamos explican la ceguera de Emi, que cree conocer la forma del problema de dinero de su alumno porque ella es su solución, y nunca imagina otro prestamista. También son el rastro por el que acaba entendiéndolo todo.
+- **Afecta:** `biblia/personajes/francisco-chinchilla.md`, `biblia/personajes/lorenzo-bellandi.md`, `biblia/personajes/emi-hoshino.md`, `libros/libro-1/escaleta.md`
+
+## D-038 — El aviso de Lorenzo destapa un enjambre de corrupción
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Lorenzo le destapa a Emi el plan de sabotaje de su grupo; ella decide avisar, y en la Tierra se inicia una redada que descubre una red de corrupción que nadie podía imaginar.
+- **Impacto:** la corrupción de la misión no es obra de un hombre, sino de muchos bloques a la vez. La redada limpia casi todo y, al hacerlo, da la confianza para lanzar: lo de Chinchilla sobrevive precisamente porque la operación fue un éxito. Lorenzo pierde a su grupo por una denuncia que no sirvió para lo único en lo que él tenía razón.
+- **Afecta:** `libros/libro-1/escaleta.md`, `biblia/la-tierra.md`
+
+## D-039 — Emi se entera cuando la misión ya partió
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Emi no lanza sabiendo. Se entera de lo de Chinchilla cuando las naves ya iban en camino, y tiene que decidir entre parar todo o tener fe en el futuro.
+- **Impacto:** cambia su culpa: no es cómplice de lanzar algo corrompido, es responsable de no haberlo visto. La decisión final deja de ser administrativa y se vuelve existencial, porque las naves todavía están al alcance de una señal durante unos meses.
+- **Afecta:** `libros/libro-1/escaleta.md`, `biblia/personajes/emi-hoshino.md`
+
+## D-040 — Hale narra el capítulo 11
+
+- **Fecha:** 2026-12-13
+- **Decisión:** Richard Hale narra el capítulo 11. En su cabeza repasa sus experiencias desde un privilegio que una persona común nunca va a poder entender, un mundo donde lo que él quiere se hace.
+- **Impacto:** el capítulo más perturbador del libro no es una escena de maldad, sino una vida entera en la que nada se resistió nunca. Explica D-036 (no sabe del fallo en los nacimientos) sin necesidad de justificarlo: nunca tuvo que enterarse de nada.
+- **Afecta:** `biblia/personajes/richard-hale.md`, `biblia/voz-y-estilo.md`, `libros/libro-1/escaleta.md`

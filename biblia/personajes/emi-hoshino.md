@@ -35,11 +35,17 @@ Segundo defecto, más sutil: resuelve los dilemas morales convirtiéndolos en pr
 
 ## Su arco en el libro 1
 
-De "esto es un problema de ingeniería" a "autoricé la creación de seres que van a morir para que otros vivan".
+De "esto es un problema de ingeniería" a "autoricé la creación de seres que van a morir para que otros vivan", y de ahí a enterarse, con las naves ya en camino, de que lo que se fue no es lo que ella creía (D-039).
 
 El punto sin retorno es el día en que firma el protocolo de civilizaciones temporales. Hasta ese momento podía decirse que diseñaba un archivo; después de ese momento diseñó un método para fabricar personas y descartarlas. Nadie la obliga: lo firma porque sin ese protocolo la vida que llegue a Barnard será inviable, y ella lo sabe mejor que nadie.
 
 Al final del libro no se ha perdonado. Sigue trabajando.
+
+## Su punto ciego
+
+Le ha prestado dinero a Chinchilla durante años (D-037). Cree conocer la forma exacta del problema de su alumno porque ella es su solución, así que nunca imagina otro prestamista. Y lleva una década oyendo las advertencias de Lorenzo sobre él como lo que parecen: celos.
+
+Cuando por fin le creyera, tendría que admitir dos cosas a la vez, y ninguna de las dos es técnica.
 
 ## Como narradora
 

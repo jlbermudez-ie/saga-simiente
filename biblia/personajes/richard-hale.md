@@ -40,7 +40,9 @@ No cambia. Es el único personaje que termina el libro exactamente igual que com
 
 ## Como narrador
 
-Decisión pendiente del autor. A favor: un capítulo en su voz, razonable y tranquilo, sería la página más perturbadora del libro, porque el lector se descubriría asintiendo. En contra: con tres narradores la novela ya está poblada, y Hale conserva más fuerza si solo lo vemos desde afuera.
+Narra el capítulo 11 (D-040). En su cabeza repasa sus experiencias desde un privilegio que una persona común nunca va a poder entender: un mundo donde lo que él quiere simplemente se hace.
+
+La clave de esa voz es que no hay crueldad. Hale no describe cómo dobla a la gente, porque nunca ha tenido que doblar a nadie: las cosas ya venían dobladas. Nunca ha comprobado si lo que quiere es justo, porque nunca encontró resistencia que lo obligara a preguntárselo. Ese capítulo también explica por qué no sabe del fallo en los nacimientos (D-036): nunca tuvo que enterarse de nada.
 
 ## Pregunta que encarna
 

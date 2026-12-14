@@ -23,6 +23,12 @@ No es un fanático y la saga no debe tratarlo como tal. Su caso es sólido:
 - **Se envía una promesa, no gente.** No va ningún ser vivo. Se manda la receta de la vida y se confía en que una máquina la cocine bien, sola, durante seis siglos.
 - **El dinero tiene dueño.** Cada peso que entra a la misión viene de alguien que quiere algo a cambio, y eso se nota en el diseño. En esto tiene más razón de la que sabe (D-019, D-030).
 
+## Su sospecha de Chinchilla
+
+Desconfía de Chinchilla desde el principio, convencido de que está interesado en Emi (D-037). Acierta en el peligro y se equivoca en el motivo, así que durante años su advertencia suena a celos y nadie la toma en serio, Emi menos que nadie.
+
+Es la tragedia pequeña dentro de la grande: el único que vio el problema lo vio por la razón equivocada, y eso bastó para que no sirviera de nada.
+
 ## Qué teme
 
 Que su convicción sea envidia. Que todo su discurso sea el de un hombre que no soporta competir con algo tan grande, y que si Emi dejara la misión mañana, él perdería la causa junto con el pleito.
@@ -33,9 +39,9 @@ Necesita tener razón más de lo que necesita ganar. Es capaz de desmontar un ar
 
 ## Su arco en el libro 1
 
-Es el moderado dentro de los radicales: cree en la causa y no en los métodos. Esa posición lo deja sin lugar. Para su grupo, dormir con la directora de la misión lo vuelve sospechoso; para la gente de Emi, él es el enemigo en la casa.
+Le entrega a su propia gente para frenar un sabotaje, y esa denuncia desata una redada que destapa una red de corrupción enorme (D-038). Pierde a su grupo, pierde la discusión, y la única cosa en la que tenía razón sigue sin que nadie le crea.
 
-Camino propuesto: su grupo decide actuar y él se entera tarde, o se entera a tiempo y tiene que elegir entre avisar o no. Si avisa, traiciona a los suyos; si calla, traiciona a Emi. Cualquiera de las dos lo deja solo.
+Antes de eso es el moderado dentro de los radicales: cree en la causa y no en los métodos. Esa posición lo deja sin lugar. Para su grupo, dormir con la directora de la misión lo vuelve sospechoso; para la gente de Emi, él es el enemigo en la casa.
 
 La saga no debe darle la razón ni quitársela.
 
@@ -53,4 +59,4 @@ Sus capítulos sirven para sacar al lector del laboratorio y mostrarle la Tierra
 
 - Confirmar el oficio propuesto.
 - Propuesta del capítulo 2: no es el padre de los hijos de Emi, pero vive con ellos.
-- ¿Su organización llega a sabotear algo, y él sobrevive al libro 1?
+- ¿Sobrevive al libro 1 y en qué estado queda su grupo después de la redada?
