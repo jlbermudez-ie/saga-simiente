@@ -72,37 +72,37 @@ Consecuencias que hay que aceptar:
 
 ## Parte II — El diseño
 
-**10. Qué sube.** Emi. La biblioteca genética y el acervo cultural. Empiezan las exclusiones. *Cambia:* alguien decide qué se pierde para siempre. *Pregunta:* ¿con qué derecho?
+**10. Qué sube.** *(año 2)* Emi. La biblioteca genética y el acervo cultural. Empiezan las exclusiones. *Cambia:* alguien decide qué se pierde para siempre. *Pregunta:* ¿con qué derecho?
 
-**11. El museo.** Hale (D-040). Su tesis, tranquila: sin el motor que levantó la civilización, mandas un museo. Pero sobre todo su cabeza: repasa su vida desde un privilegio que una persona común no puede ni imaginar, un mundo donde lo que él quiere simplemente ocurre y nunca ha tenido que comprobar si eso es justo. *Cambia:* el dinero entra con condiciones y el lector se descubre asintiendo. *Pregunta:* ¿se puede tomar el dinero sin tomar la idea?
+**11. El museo.** *(año 2)* Hale (D-040). Su tesis, tranquila: sin el motor que levantó la civilización, mandas un museo. Pero sobre todo su cabeza: repasa su vida desde un privilegio que una persona común no puede ni imaginar, un mundo donde lo que él quiere simplemente ocurre y nunca ha tenido que comprobar si eso es justo. *Cambia:* el dinero entra con condiciones y el lector se descubre asintiendo. *Pregunta:* ¿se puede tomar el dinero sin tomar la idea?
 
-**12. El encargo.** Chinchilla. Hale le pide algo concreto, y ahora sí hay dinero. *Cambia:* deja de ser un favor. *Pregunta:* ¿esto rompe algo?
+**12. El encargo.** *(año 3)* Chinchilla. Hale le pide algo concreto, y ahora sí hay dinero. *Cambia:* deja de ser un favor. *Pregunta:* ¿esto rompe algo?
 
-**13. Tres furias.** Emi. Tres IA iguales votarían igual; cada bloque da forma a una. *Cambia:* nacen Alecto, Megera y Tisífone con prioridades enfrentadas. *Pregunta:* ¿se puede diseñar un criterio moral?
+**13. Tres furias.** *(año 3)* Emi. Tres IA iguales votarían igual; cada bloque da forma a una. *Cambia:* nacen Alecto, Megera y Tisífone con prioridades enfrentadas. *Pregunta:* ¿se puede diseñar un criterio moral?
 
-**14. El hash.** Emi. La negociación del desempate: se elige lo único que no favorece a nadie. *Cambia:* queda escrito el hueco del momento del voto. *Pregunta:* ¿cuántas cosas más se escribieron así?
+**14. El hash.** *(año 4)* Emi. La negociación del desempate: se elige lo único que no favorece a nadie. *Cambia:* queda escrito el hueco del momento del voto. *Pregunta:* ¿cuántas cosas más se escribieron así?
 
-**15. La parte dura.** Lorenzo. Su movimiento se parte entre presionar y detener. *Cambia:* pierde el control de su causa. *Pregunta:* ¿se puede frenar algo sin romperlo?
+**15. La parte dura.** *(año 6)* Lorenzo. Su movimiento se parte entre presionar y detener. *Cambia:* pierde el control de su causa. *Pregunta:* ¿se puede frenar algo sin romperlo?
 
-**16. Sin cuerpo.** Emi. Nadie ha gestado nunca un ser completo fuera de un cuerpo. *Cambia:* aparece la necesidad de generaciones de prueba. *Pregunta:* ¿probar en quién?
+**16. Sin cuerpo.** *(año 7)* Emi. Nadie ha gestado nunca un ser completo fuera de un cuerpo. *Cambia:* aparece la necesidad de generaciones de prueba. *Pregunta:* ¿probar en quién?
 
-**17. Donde ya confió.** Chinchilla. Conoce la forma de revisar de Emi porque ella se la enseñó: no esconde nada en la oscuridad, lo pone donde ella ya dio el visto bueno. *Cambia:* el adoctrinamiento entra al programa educativo. *Pregunta:* ¿esto ya es un crimen?
+**17. Donde ya confió.** *(año 9)* Chinchilla. Conoce la forma de revisar de Emi porque ella se la enseñó: no esconde nada en la oscuridad, lo pone donde ella ya dio el visto bueno. *Cambia:* el adoctrinamiento entra al programa educativo. *Pregunta:* ¿esto ya es un crimen?
 
-**18. El protocolo.** Emi. Firma el protocolo de civilizaciones temporales. Nadie la obliga. *Cambia:* el punto sin retorno. *Pregunta:* ¿qué les debemos?
+**18. El protocolo.** *(año 10)* Emi. Firma el protocolo de civilizaciones temporales. Nadie la obliga. *Cambia:* el punto sin retorno. *Pregunta:* ¿qué les debemos?
 
 > *Interludio I.* Las tres IA arrancan. Tres pensamientos, tres prioridades, ningún interlocutor.
 
-**19. La noche de la firma.** Lorenzo. Se entera. La única pelea del libro. *Cambia:* la pareja no se rompe, se congela. *Pregunta:* ¿qué queda de los dos?
+**19. La noche de la firma.** *(año 10)* Lorenzo. Se entera. La única pelea del libro. *Cambia:* la pareja no se rompe, se congela. *Pregunta:* ¿qué queda de los dos?
 
-**20. El ADN.** Chinchilla. La parte que no se negoció en ninguna mesa: el peso del nombre de Hale en el linaje. *Cambia:* ya no hay forma de llamarlo otra cosa. *Pregunta:* ¿cuánto costaría deshacerlo?
+**20. El ADN.** *(año 12)* Chinchilla. La parte que no se negoció en ninguna mesa: el peso del nombre de Hale en el linaje. *Cambia:* ya no hay forma de llamarlo otra cosa. *Pregunta:* ¿cuánto costaría deshacerlo?
 
-**21. Las naves.** Emi. Construcción, el escudo de partículas por delante, y por qué el 1% de la luz y no más. *Cambia:* la misión se vuelve física. *Pregunta:* ¿seiscientos años de qué?
+**21. Las naves.** *(año 13)* Emi. Construcción, el escudo de partículas por delante, y por qué el 1% de la luz y no más. *Cambia:* la misión se vuelve física. *Pregunta:* ¿seiscientos años de qué?
 
-**22. Lo que no entendemos.** Emi. Los ensayos fallan: en el genoma mínimo hay genes indispensables cuya función nadie conoce. *Cambia:* entra la humildad técnica. *Pregunta:* ¿se puede sembrar lo que no se entiende?
+**22. Lo que no entendemos.** *(año 15)* Emi. Los ensayos fallan: en el genoma mínimo hay genes indispensables cuya función nadie conoce. *Cambia:* entra la humildad técnica. *Pregunta:* ¿se puede sembrar lo que no se entiende?
 
-**23. El plan.** Lorenzo. Su grupo decide actuar y él se entera a tiempo. *Cambia:* tiene que elegir a quién traiciona. *Pregunta:* ¿avisar es cobardía o lealtad?
+**23. El plan.** *(año 17)* Lorenzo. Su grupo decide actuar y él se entera a tiempo. *Cambia:* tiene que elegir a quién traiciona. *Pregunta:* ¿avisar es cobardía o lealtad?
 
-**24. Carga cerrada.** Chinchilla. Último día de carga. *Cambia:* ya no se puede sacar nada. *Pregunta:* ¿alguien va a mirar?
+**24. Carga cerrada.** *(año 18)* Chinchilla. Último día de carga. *Cambia:* ya no se puede sacar nada. *Pregunta:* ¿alguien va a mirar?
 
 > *Interludio II.* Primer desacuerdo entre las IA, con el retraso de segundos entre naves.
 
