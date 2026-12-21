@@ -53,4 +53,6 @@ Su voz es más rápida que la de Emi, más defensiva, con explicaciones que nadi
 ## Preguntas abiertas
 
 - ¿Qué hace Chinchilla después de la conversación final con Emi?
+    - En su departamento, que es un hermoso penthouse siente un deseo inmenso de quitarse la vida. Entiende que ha traisionado a la única persona que le dió la oportunidad que todos le negaron. Habia adquirido una pistola, de las antiguas, jala el gatillo, una pequeña pausa y despues la descripción de un hueco en la pared, el, aturdido. No pudo hacerlo. Acepta un último pago de Hale y se marcha a otro país, solo ya que su nivio lo deja, todo lo que hay a su alrededor se desmorona de golpe. El sabe que morirá, pero es muy cobarde para arepentirse. Sin embargo, cuando llega a su nuevo destino, un "accidente" le quita la vida.
 - Además de Emi, ¿a quién le debe y qué pasa si no paga?
+    - Solo Haleha tendido su red. Se han encargado de limitar otras fuentes u opotinidades de deudores. A´punque suena como un simple préstamos, todo lo que hay alrededor de el, el departament a un buen precio, su encantador novio, su vida de lujo, todo, ha sido cuidadosamente construido y orquestado por Hale para tener una conexión directa con Emi.

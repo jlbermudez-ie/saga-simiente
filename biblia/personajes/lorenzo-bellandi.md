@@ -58,5 +58,9 @@ Sus capítulos sirven para sacar al lector del laboratorio y mostrarle la Tierra
 ## Preguntas abiertas
 
 - Confirmar el oficio propuesto.
+    - de acuerdo con su oficio
 - Propuesta del capítulo 2: no es el padre de los hijos de Emi, pero vive con ellos.
+    - Es el padre, pero ha cambiado mucho. Al principio, decia sin miramiento que no le impoataban. Pero su gata le enseño a ser mejor persona, y cuando los dejo, el entendió que no podia seguir siendo como e pensaba.
 - ¿Sobrevive al libro 1 y en qué estado queda su grupo después de la redada?
+    - Ahora todos le dan la razón, pero se ha agotado, su vida se ha consumido en demostrar sus puntos. Ahora, tiene varias enfermedades, poco tratables a pesar de loa vances en ese momento, y menos aún sin dinero o un grupo de apoyo. Solo, sin contacto con sus hijos ni Emi, se acuesta, saca una foto de su gata e inicia a llorar.
+    No se cuenta mas, pero se sobre entiende que ya no despertará al día siguiente.

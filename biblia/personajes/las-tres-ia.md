@@ -7,6 +7,9 @@ Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o 
 ## Por qué hay tres
 
 Una sola IA no tiene quien la corrija durante seiscientos años. Tres copias idénticas tampoco: la redundancia triple es un detector de fallas, no un consejo, porque tres copias del mismo sistema con los mismos datos son la misma opinión escrita tres veces (capítulo 13).
+Ademas, emi, vivió vieodo una serie de ánime muy popular llamada Neon Genesys Evangelion., Ella siempre se vió como la doctora Ritsuko, y pensó en no ser seducida en Ikari, por lo que construyo un fuerte escudo en su trabajo.
+En Neon Genesys Evangelion, tambien hay tres coputadoras, llamadas Melchor, Gaspar y Baltazar, que representaban las tres "personalidades" de la mamá de Ritsuko. Pero para Emi, son tres personalidades racionales.
+Finalmente, Emi también leyó la serie de Cita con Rama de Arthur C. Clarke, donde ellos "lo hacen todo por triplicado".
 
 ## Por qué son distintas entre sí
 
@@ -56,4 +59,6 @@ En la mitología, las Erinias castigan los crímenes contra el orden natural. La
 
 - ¿Qué bloque dio forma a cada una?
 - ¿El adoctrinamiento de Hale tocó también las prioridades de alguna IA, o solo el programa educativo y la biblioteca genética?
+    -  Los cambios de Hale no tocaron ninguna IA, la vigilancia aqui era muy estricta, el hacer un cambio aqui, sin duda lo delataría. Las empresas de Hale como proveedoras de AI para temas genéticos, le dieron el acceso a solo una perte delproyecto, y en se pusieron todo su esfuerzo. Intencionalmente prepararon sus modelos para permitir  esos pequeños ajustes sin alertar.
 - ¿En qué momento del viaje notan Alecto y Megera lo de los hashes?
+    - Si bien cada nave lleva estadisticas completas de forma auto gestionables, Megera tiene como encargo trabajar con todos los datos y buscar "des ajustes". Al ser un cambio lento y progresivo, no se ve relación, pero al extender la escala a décadas, se nota una tendencia invisible a la vida humana y el pensamiento que dió nacimiento a los indicadores iniciales.

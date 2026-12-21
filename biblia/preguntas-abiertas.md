@@ -7,11 +7,15 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 ### Del libro 1
 
 - [ ] ¿Cae Claudia Rueda en la redada?
+    - Si, ella acepta toda la culpa del entramado. Siempre que Richard esta apunto de caer, pone planes en marcha para desviar la atención. Finalmente, ella acepta la culpa de lo que ha pasado.
 - [ ] Aprobar la estructura temporal propuesta en la escaleta: dieciocho años, con saltos en la Parte II.
 - [ ] ¿Qué fue del amigo de secundaria que le enseñó a leer la mano?
+    - No sabe, su amiga se perdió, mas bien, ella la dejo atras.
 - [ ] Confirmar las cifras del presupuesto propuestas en el capítulo 9 (14% de capacidad industrial, 61/39).
+    - Si, adelante
 
 - [ ] ¿Qué edad tienen los hijos de Emi? El capítulo 6 propone que el mayor tiene catorce. El capítulo 2 propone que Lorenzo no es el padre.
+    - Lorenzo es el padre.
 - [ ] Fijar la época del libro 1 y cuánto hace que se perdieron los planetas vecinos.
 - [ ] ¿Las naves se construyen en órbita, y quién las construye?
 - [ ] ¿El 1% de la luz es una decisión de fiabilidad del Consejo o un límite de recursos?

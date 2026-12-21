@@ -14,7 +14,7 @@ Esto importa para el tono: el libro 1 no transcurre en ruinas. Transcurre en un 
 
 En el libro 1 esto es historia reciente que todos dan por sabida, y nadie examina. El cómo y el quién son la revelación del libro 4 (D-004).
 
-Lo que conviene que el lector sepa en el libro 1: hubo una expansión económica fuera de la Tierra, salió mal, y los mundos vecinos quedaron inservibles.
+Lo que conviene que el lector sepa en el libro 1: hubo una expansión económica fuera de la Tierra, salió mal, y los mundos vecinos quedaron inservibles, gracias a la sobre explotación, el uso indiscriminado de energía atómica, ya que, no había humanos que cuidar en los planetas externos.
 
 **Mecanismo propuesto para el libro 4:** las técnicas de ingeniería planetaria que arruinaron a los vecinos eran las mismas que algún día iban a reparar la Tierra. Los planetas vecinos eran a la vez el laboratorio y el repuesto. Se quemaron los dos, convencidos de que en el futuro eso no les afectaría. Es la frase original del autor y es el corazón del libro 4.
 
@@ -73,5 +73,8 @@ No la eligieron: la dejaron. Es el residuo de un proceso de eliminación, y una 
 
 - Fijar la época exacta.
 - ¿Cuánto hace que se perdieron los planetas vecinos: una generación, dos?
+    - Dos o tres generaciones. Se uso enegía nuclear sin medidas técnicas, ya que no había vida que proteger. El resultado, planetas inhabitables por cientos de años.
 - ¿Cómo es la vida diaria? Conviene elegir dos o tres detalles concretos y repetirlos: qué se come, qué cuesta caro, qué desapareció.
+    - La vida es muy sparecida a la actual. La ONU existe, pero muy debilitada despues de que el bloque asíatico llegara a un acuerdo de cooperación, despues de que Estados Unidos implementara sanciones mas fuertes contra diversos paises, lo que causó que China y Japón dejaran atras su rivalidad, y formaran junto con otros paises un bloque común. Rusia, por su parte, se debilitó muchissimo intentando doblegar a la unión europea y ahora, si bien tiene un peso impornatnte, por si misma, no puede mover el orden político y económico del planeta.
 - ¿Las naves se construyen en órbita o en otro lado, y quién las construye?
+    - Las naves se construyen en el espacio, haciendo uso de las plataformas usadas para poner transbordadores y naves mineras y de extracción en otros planetas. El avance de la humanidad aumentado por inteleigencia artificial fue increible. Lo que salió mal, fue la codicia humana. El no poder esperar a un análisis de riesgos completo.

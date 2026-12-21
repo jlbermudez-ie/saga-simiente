@@ -6,6 +6,7 @@ Richard Hale, presidente de Advanced Global Business, siembra dos cosas en la mi
 
 - Ideales capitalistas: el trabajo es lo más importante y hay que ser siempre productivo.
 - Su nombre con un peso preponderante, para que sus descendientes sean líderes "naturales". Es una ventaja pequeña que, acumulada generación tras generación, consolida su legado y su poder.
+    La inteligencia artificial tiene un conjunto de valores y actividades pensadas en dar a cada nuevo miembro de la futuracivilicación igual cantidad de derechos y obligaciones, tambien de oportinidades, sin embargo, gracias a su poder de manipulación de los proveedores de modelos de inteligencia artificial, han logrado ajustar los pesos para que en proporciones humanamente inperceptibles, den la ventaja a los Hales del nuevo mundo.
 
 ## Cómo puede recorrer la saga (propuesta)
 
