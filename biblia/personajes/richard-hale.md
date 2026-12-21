@@ -79,12 +79,11 @@ La clave de esa voz es que no hay crueldad. Hale no describe cómo dobla a la ge
 
 Los Hale siguen y seguirán controlando lo que pasa en la Tierra: son fuertes y han sabido extender su influencia a todo tipo de actividades. Richard siempre se sintió atraído por la ciencia, y de ahí le viene la idea de lo que significaría llevar su linaje a otras partes del universo.
 
-- ¿Cómo se concilia D-058 (la vida de Chinchilla construida durante años) con un hombre que nunca ha tenido que empujar nada? Ver la nota de abajo.
 
 ## La tensión de D-058
 
 El capítulo 11 se sostiene sobre que a Hale nunca le dicen que no y nunca tiene que doblar a nadie: las cosas le llegan ya dobladas. Construir la vida entera de un hombre durante años para llegar a Emi parece lo contrario.
 
-Se concilia así, y conviene que sea así: Hale no lo hace. Hale dice una vez, en una frase, que le interesa tener una línea con Hoshino, y la máquina a su alrededor construye el resto durante años. Claudia Rueda sí sabe los detalles (D-043, D-054); él probablemente no sabría decir el nombre de Chinchilla.
+Se concilia así (D-066): Hale no lo hace. Dice una vez, en una frase, que le interesa tener una línea con Hoshino, y la máquina a su alrededor construye el resto durante años. Quien entendió de más y llevó las cosas al extremo fue Claudia Rueda, que sí sabe los detalles (D-043, D-054); él probablemente no sabría decir el nombre de Chinchilla.
 
 Eso mantiene intacta su voz y lo vuelve peor: el daño no lo hace su crueldad, lo hace que nadie a su alrededor tenga que preguntarle si está bien.

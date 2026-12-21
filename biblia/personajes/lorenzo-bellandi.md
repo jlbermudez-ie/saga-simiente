@@ -65,7 +65,7 @@ Con los años todos acaban dándole la razón, y para entonces ya se agotó: la 
 
 Solo, sin contacto con sus hijos ni con Emi, se acuesta, saca una foto de su gata y llora. No se cuenta más. Se entiende que no despierta al día siguiente.
 
-Es la peor respuesta posible a su propia pregunta: sirvió, y llegó tarde para él. Pendiente decidir dónde va esta escena, porque no cabe dentro del libro 1.
+Es la peor respuesta posible a su propia pregunta: sirvió, y llegó tarde para él. La escena va en otro libro (D-067); los finales de los personajes del libro 1 se reparten, no se concentran en uno solo.
 
 ## Pregunta que encarna
 
@@ -73,6 +73,6 @@ Es la peor respuesta posible a su propia pregunta: sirvió, y llegó tarde para 
 
 ## Preguntas abiertas
 
-- ¿Dónde va la escena final (D-056)? No cabe en el libro 1: ¿epílogo, libro 4, o un capítulo suelto?
+- ¿En qué libro aparece su final (D-067)?
 - ¿Cómo se llamaba la gata y cuándo la pierde? Conviene que sea antes del libro 1.
 - ¿En qué estado queda su grupo después de la redada?

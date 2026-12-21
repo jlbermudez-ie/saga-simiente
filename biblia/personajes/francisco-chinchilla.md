@@ -24,7 +24,9 @@ El departamento a buen precio, el novio encantador, la vida de lujo: todo fue cu
 
 Esto cambia el género de su historia. Deja de ser un hombre que se corrompió poco a poco y pasa a ser un hombre cultivado durante años para un solo uso. Su descubrimiento del capítulo 20, que la deuda nunca fue el motivo sino la puerta, resulta ser otra ilusión dentro de la misma jaula: creyó que se conocía y ni siquiera eso era suyo.
 
-Pendiente: cuándo se entera el lector. Si es en el libro 1, los capítulos 4, 8, 12, 17 y 20 se leen distinto desde el principio; si se guarda para después, funcionan tal como están y la revelación golpea más tarde.
+Se descubre por capas (D-065): temprano, el lector nota que algo a su alrededor está acomodado; la red completa llega mucho más tarde, o nunca. Puede reservarse para un libro propio donde se cuente su historia.
+
+Por eso los capítulos 4, 8, 12, 17 y 20 funcionan tal como están.
 
 ## Qué teme
 
@@ -64,7 +66,9 @@ Acepta un último pago de Hale y se marcha a otro país. Su novio lo deja y todo
 
 Nadie lo descubrió nunca (D-037) y aun así no se salvó. El "accidente" cierra el circuito de D-058 sin que Hale aparezca jamás.
 
-Nota de escritura: la escena del intento se registra aquí al nivel del hecho, no del método. Conviene escribirla igual, por el efecto y por cuidado con el lector.
+El accidente se queda así: un accidente, sin más detalle (D-067). Que nadie lo explique es más inquietante que cualquier explicación, y encaja con una saga donde nadie verifica nada.
+
+Nota de escritura: la escena del intento se queda al nivel del hecho, no del método.
 
 ## Pregunta que encarna
 
@@ -72,6 +76,5 @@ Nota de escritura: la escena del intento se registra aquí al nivel del hecho, n
 
 ## Preguntas abiertas
 
-- ¿Cuándo se entera el lector de que su vida fue construida (D-058)?
 - ¿Su novio sabe para qué está ahí, o también lo usaron?
-- ¿Dónde va su final (D-057)? No cabe dentro del libro 1.
+- ¿En qué libro aparece su final (D-067)?

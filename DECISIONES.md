@@ -445,3 +445,31 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Fecha:** 2026-12-20
 - **Decisión:** se confirman las cifras del capítulo 9: la misión consume el 14% de la capacidad industrial pesada del planeta durante 18 años, con 61% de fondos públicos comprometidos y 39% privado en negociación.
 - **Afecta:** `biblia/la-tierra.md`
+
+## D-064 — Emi inventó el Consejo y después se lo dieron por descarte
+
+- **Fecha:** 2026-12-20
+- **Decisión:** las dos cosas son ciertas. Su visión dio forma a lo que se llamó Consejo para la Continuidad de la Vida (D-060) y, cuando hubo que nombrar director, los bloques vetaron once nombres y ella quedó por defecto (capítulo 3).
+- **Impacto:** inventó el organismo y después se lo entregaron porque nadie quería que lo tuviera otro. Es peor que cualquiera de las dos versiones por separado: su autoridad es real y su nombramiento no la reconoce. Y le quita la posibilidad de sentirse elegida, que es lo que la sostendría más tarde.
+- **Afecta:** `biblia/personajes/emi-hoshino.md`, `libros/libro-1/capitulos/03-el-consejo.md`
+
+## D-065 — La red de Chinchilla se descubre por capas
+
+- **Fecha:** 2026-12-20
+- **Decisión:** el lector descubre algo temprano y la red completa mucho más tarde, o nunca. Puede reservarse para un libro propio donde se cuente su historia.
+- **Impacto:** los capítulos 4, 8, 12, 17 y 20 funcionan tal como están, porque lo que el lector sabe temprano es que algo a su alrededor está acomodado, no que todo fue construido. La revelación completa queda disponible como material futuro.
+- **Afecta:** `biblia/personajes/francisco-chinchilla.md`
+
+## D-066 — Claudia Rueda llevó las cosas al extremo
+
+- **Fecha:** 2026-12-20
+- **Decisión:** Hale no orquesta nada: dice una frase y la máquina a su alrededor construye el resto. Quien entendió de más y llevó las cosas al extremo fue Claudia Rueda.
+- **Impacto:** mantiene intacta la voz de Hale en el capítulo 11 y explica por qué ella carga con toda la culpa (D-054): no es solo lealtad, es que una parte de lo que se destapa de verdad fue suya. El daño no lo hace la crueldad de nadie: lo hace que nadie alrededor de Hale tenga que preguntarle si está bien.
+- **Afecta:** `biblia/personajes.md`, `biblia/personajes/richard-hale.md`
+
+## D-067 — Dónde van los dos finales
+
+- **Fecha:** 2026-12-20
+- **Decisión:** los finales de Lorenzo y de Chinchilla se reparten entre los distintos libros, no se concentran en uno. El de Chinchilla se queda como está: un accidente, sin más detalle.
+- **Impacto:** que su muerte no se explique es más inquietante que cualquier explicación, y es coherente con una saga donde nadie verifica nada. Resuelve además la escena del intento: no hace falta desarrollarla.
+- **Afecta:** `biblia/personajes/lorenzo-bellandi.md`, `biblia/personajes/francisco-chinchilla.md`

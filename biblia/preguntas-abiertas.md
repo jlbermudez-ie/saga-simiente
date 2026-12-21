@@ -7,8 +7,6 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 ### Del libro 1
 
 - [ ] Aprobar la estructura temporal propuesta en la escaleta: dieciocho años, con saltos en la Parte II.
-- [ ] Conciliar D-060 (su visión dio forma al CCV) con los once vetos del capítulo 3.
-- [ ] ¿Cuándo se entera el lector de que la vida de Chinchilla fue construida (D-058)?
 - [ ] ¿Su novio sabe para qué está ahí, o también lo usaron?
 - [ ] ¿Cómo se llamaba la gata de Lorenzo y cuándo la pierde?
 - [ ] ¿Cuánto se ve, en las escenas, un mundo donde los agentes hacen casi todo (D-051)?
@@ -17,10 +15,11 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [ ] ¿Qué bloque dio forma a cada IA, ahora que los bloques tienen nombre (D-049)?
 - [ ] ¿El 1% de la luz es decisión de fiabilidad del Consejo o límite de recursos? El capítulo 21 propone que las dos cosas.
 
-### Dónde colocar dos escenas que no caben en el libro 1
+### Claudia Rueda
 
-- [ ] El final de Lorenzo (D-056): ¿epílogo, libro 4 o capítulo suelto?
-- [ ] El final de Chinchilla (D-057): lo mismo.
+- [ ] Decidir si su exceso se explica por un trastorno o por cercanía al poder sin contrapeso. Hay una objeción argumentada en su ficha.
+- [ ] ¿Narra un capítulo en la Parte III, cuando decide cargar con todo?
+- [ ] ¿En qué libro aparece el final de Lorenzo y el de Chinchilla (D-067)?
 
 ### Del resto de la saga
 
@@ -54,6 +53,10 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [x] El mundo lo controlan unos cuantos que manejan el dinero global (D-044).
 - [x] Emi cree en la lectura de la mano (D-045).
 - [x] El hijo mayor de Emi tiene quince años (D-046).
+- [x] El puesto de Emi: inventó el Consejo y se lo dieron por descarte (D-064).
+- [x] La red de Chinchilla se descubre por capas (D-065).
+- [x] Claudia llevó las cosas al extremo, no Hale (D-066).
+- [x] Los dos finales se reparten entre libros (D-067).
 - [x] Época: siglo XXII (D-051).
 - [x] Cómo se arruinaron los planetas vecinos (D-048).
 - [x] Orden geopolítico (D-049).
