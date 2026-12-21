@@ -1,4 +1,4 @@
-# 31 — Tener razón
+# 32 — Tener razón
 
 **Narrador:** Lorenzo Bellandi
 **Parte:** III. La partida · año 18, dos semanas después del lanzamiento

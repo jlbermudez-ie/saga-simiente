@@ -17,9 +17,9 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 
 ### Claudia Rueda
 
-- [ ] Decidir si su exceso se explica por un trastorno o por cercanía al poder sin contrapeso. Hay una objeción argumentada en su ficha.
-- [ ] ¿Narra un capítulo en la Parte III, cuando decide cargar con todo?
-- [ ] ¿En qué libro aparece el final de Lorenzo y el de Chinchilla (D-067)?
+- [ ] ¿Cuántos años lleva con Hale y cómo llegó?
+- [ ] ¿Sabe lo del ADN del año 12, o también eso lo armó ella sola?
+- [ ] ¿Qué le pasa después del juicio?
 
 ### Del resto de la saga
 
@@ -53,6 +53,8 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [x] El mundo lo controlan unos cuantos que manejan el dinero global (D-044).
 - [x] Emi cree en la lectura de la mano (D-045).
 - [x] El hijo mayor de Emi tiene quince años (D-046).
+- [x] Claudia es lúcida y narra el capítulo 28 (D-068).
+- [x] Los dos finales abren el libro 2 (D-069).
 - [x] El puesto de Emi: inventó el Consejo y se lo dieron por descarte (D-064).
 - [x] La red de Chinchilla se descubre por capas (D-065).
 - [x] Claudia llevó las cosas al extremo, no Hale (D-066).

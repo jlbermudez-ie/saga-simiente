@@ -66,7 +66,7 @@ Acepta un último pago de Hale y se marcha a otro país. Su novio lo deja y todo
 
 Nadie lo descubrió nunca (D-037) y aun así no se salvó. El "accidente" cierra el circuito de D-058 sin que Hale aparezca jamás.
 
-El accidente se queda así: un accidente, sin más detalle (D-067). Que nadie lo explique es más inquietante que cualquier explicación, y encaja con una saga donde nadie verifica nada.
+El accidente se queda así: un accidente, sin más detalle (D-067), y aparece en el arranque del libro 2 como interludio fechado en el año 19 (D-069). Que nadie lo explique es más inquietante que cualquier explicación, y encaja con una saga donde nadie verifica nada.
 
 Nota de escritura: la escena del intento se queda al nivel del hecho, no del método.
 
@@ -77,4 +77,4 @@ Nota de escritura: la escena del intento se queda al nivel del hecho, no del mé
 ## Preguntas abiertas
 
 - ¿Su novio sabe para qué está ahí, o también lo usaron?
-- ¿En qué libro aparece su final (D-067)?
+

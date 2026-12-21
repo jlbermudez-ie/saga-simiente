@@ -1,4 +1,4 @@
-# 30 — El lanzamiento
+# 31 — El lanzamiento
 
 **Narrador:** Emi Hoshino
 **Parte:** III. La partida · año 18, el día
