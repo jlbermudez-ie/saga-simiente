@@ -12,6 +12,8 @@ Los libros 1 a 3 avanzan con el viaje; el libro 4 es una precuela que cierra la 
 
 ## Libro 2 — La civilización temporal
 
+Abre con una serie breve de interludios fechados desde la Tierra, antes de llegar al año 150: el accidente de Chinchilla en el año 19 y la muerte de Lorenzo hacia el año 32 (D-069). Son los últimos mensajes de un planeta que todavía manda telemetría y que después se apaga.
+
 Se centra en una sola generación de prueba, por ejemplo la quinta, que encuentra ruinas, registros o leyendas de las anteriores. Aprenden a hablar, a contar y ciencia, dentro de su propio ecosistema de prueba. Las IA planean escapes; la contención falla y nacen los seres de las sombras. Las IA detectan las primeras anomalías que anuncian la desviación.
 
 ## Libro 3 — La llegada

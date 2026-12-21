@@ -22,21 +22,22 @@ Es, además, la mejor profesional de cualquier sala donde entre. El capítulo 8 
 
 No es solo lealtad. Una parte de lo que se destapa de verdad fue suya (D-066), así que al asumirla está diciendo una verdad que además salva a Hale. Es la confesión perfecta: cierra el caso porque es cierta.
 
-## Sobre explicar su exceso por un trastorno
+## Es lúcida (D-068)
 
-La idea del autor es que quizá un trastorno, causado por la edad y por alteraciones genéticas no previstas, explique que llevara las cosas tan lejos. Tiene sentido en este mundo, donde el daño en la línea germinal alcanza a todos (D-002), y conviene que ella pertenezca a la primera generación afectada: le da algo personal en juego en una misión que fabrica vida corregida.
+Nada de lo que hace se explica por un trastorno. Es una mujer perfectamente lúcida que llegó hasta ahí paso a paso, y eso da más miedo.
 
-Pero usarlo como explicación de su conducta tiene dos costos y vale la pena medirlos antes:
+Pertenece a la primera generación alcanzada por el daño en la línea germinal (D-002), lo que le da algo personal en juego en una misión que fabrica vida corregida. Pero eso es contexto, no causa.
 
-1. **Le quita el peso a la tesis.** Toda la saga sostiene que no hace falta un villano: basta con incentivos, prisa y gente competente empujando en su dirección. Si la única persona que actúa con plan resulta ser un caso clínico, el sistema queda absuelto y el libro pierde su argumento.
-2. **Es un lugar común y hace daño fuera del libro.** Explicar la maldad por enfermedad mental es un recurso gastado y una idea con consecuencias reales sobre cómo se trata a la gente enferma.
+Lo que produce su exceso es lo que lo produce en el mundo real: cercanía al poder, ausencia total de contrapeso y la certeza de estar sirviendo a algo más grande que ella. Como lo dice en su capítulo, no le faltó conciencia, le faltó fricción.
 
-**Propuesta:** quedarse con el dato de que es de la generación dañada, y que su exceso venga de lo que de verdad lo produce en el mundo real: cercanía al poder, ausencia total de contrapeso y la certeza de estar sirviendo a algo más grande que ella. Da más miedo una mujer perfectamente lúcida que llegó hasta ahí paso a paso.
+## Su capítulo (D-068)
 
-Si aun así prefieres el trastorno, funciona mejor como algo que ella sospecha de sí misma y nadie confirma, en vez de un diagnóstico que el libro valide.
+Narra el capítulo 28, en la Parte III, cuando decide ser el nombre con el que se cierra el caso.
+
+Lo importante de ese capítulo: no es un sacrificio. Lo que confiesa es verdad, y por eso funciona. Es la confesión perfecta, la verdadera, cuando resulta que la verdadera también sirve.
 
 ## Preguntas abiertas
 
 - ¿Cuántos años lleva con Hale y cómo llegó?
 - ¿Sabe lo del ADN del año 12, o también eso lo armó ella sola?
-- ¿Narra algún capítulo? Un capítulo suyo en la Parte III, cuando decide cargar con todo, sería muy fuerte.
+- ¿Qué le pasa después? ¿Cumple condena, y aparece en algún libro posterior?

@@ -473,3 +473,17 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** los finales de Lorenzo y de Chinchilla se reparten entre los distintos libros, no se concentran en uno. El de Chinchilla se queda como está: un accidente, sin más detalle.
 - **Impacto:** que su muerte no se explique es más inquietante que cualquier explicación, y es coherente con una saga donde nadie verifica nada. Resuelve además la escena del intento: no hace falta desarrollarla.
 - **Afecta:** `biblia/personajes/lorenzo-bellandi.md`, `biblia/personajes/francisco-chinchilla.md`
+
+## D-068 — Claudia Rueda es lúcida y narra el capítulo 28
+
+- **Fecha:** 2026-12-20
+- **Decisión:** se elimina el trastorno. Es una mujer perfectamente lúcida. Narra un capítulo propio en la Parte III, cuando decide cargar con todo.
+- **Impacto:** mantiene en pie la tesis de la saga, que no hace falta un villano ni una patología, bastan incentivos y ausencia de contrapeso. Su capítulo es el 28 y el libro pasa de 35 a 36 capítulos; el resto de la Parte III se recorre un número.
+- **Afecta:** `biblia/personajes/claudia-rueda.md`, `libros/libro-1/escaleta.md`, `libros/libro-1/capitulos/`
+
+## D-069 — Los dos finales abren el libro 2
+
+- **Fecha:** 2026-12-20
+- **Decisión:** las muertes de Chinchilla (año 19) y de Lorenzo (año 32, aproximadamente) van al arranque del libro 2, como interludios breves y fechados desde la Tierra, antes de que empiece la civilización temporal del año 150.
+- **Impacto:** el libro 1 conserva su cierre con el voto de las IA, y el libro 2 abre fijando la escala de la saga antes de la primera página a bordo: dos vidas humanas completas caben en el hueco entre un libro y otro. Aprovecha el retraso creciente de la señal, que ya es parte del mundo.
+- **Afecta:** `libros/libro-1/escaleta.md`, `biblia/personajes/lorenzo-bellandi.md`, `biblia/personajes/francisco-chinchilla.md`, `biblia/estructura-libros.md`

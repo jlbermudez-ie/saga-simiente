@@ -1,4 +1,4 @@
-# 35 — Primer pensamiento
+# 36 — Primer pensamiento
 
 **Narradores:** Alecto, Megera y Tisífone
 **Parte:** III. La partida · año 19, cinco meses después del lanzamiento

@@ -1,8 +1,8 @@
 # Escaleta del libro 1 — La partida
 
-**Extensión:** 35 capítulos, unas 2,800 palabras cada uno, alrededor de 98,000 palabras.
-**Narradores:** Emi Hoshino, Lorenzo Bellandi y Francisco Chinchilla, en primera persona y presente (D-028). Richard Hale narra el capítulo 11 (D-040).
-**Interludios de las IA:** después de los capítulos 18 y 24, y el capítulo 35 completo.
+**Extensión:** 36 capítulos, unas 2,800 palabras cada uno, alrededor de 101,000 palabras.
+**Narradores:** Emi Hoshino, Lorenzo Bellandi y Francisco Chinchilla, en primera persona y presente (D-028). Richard Hale narra el capítulo 11 (D-040) y Claudia Rueda el 28 (D-068).
+**Interludios de las IA:** después de los capítulos 18 y 24, y el capítulo 36 completo.
 
 Las decisiones D-037 a D-040 ya están registradas. Lo que sigue marcado como propuesta es mío.
 
@@ -38,7 +38,7 @@ Consecuencias que hay que aceptar:
 | --- | --- | --- |
 | I. El diagnóstico | 1–9 | ¿Hay que hacer esto? |
 | II. El diseño | 10–24 | ¿Qué va a bordo? |
-| III. La partida | 25–35 | ¿Qué se fue con ellas? |
+| III. La partida | 25–36 | ¿Qué se fue con ellas? |
 
 ## Las tres cuerdas que se trenzan al final
 
@@ -114,23 +114,36 @@ Consecuencias que hay que aceptar:
 
 **26. La redada.** Emi. Hale no aparece por ningún lado y nadie lo busca (D-042). Decide avisar a las autoridades. La operación empieza por el sabotaje y no se detiene ahí. *Cambia:* la misión queda intervenida a semanas del lanzamiento. *Pregunta:* ¿qué más van a encontrar?
 
-**27. El enjambre.** *(Claudia Rueda cae y acepta toda la culpa, D-054; cerrar el caso es dejar de buscar.)* Emi. Lo que sale es de otro tamaño: pagos, favores, insertos, cláusulas, bloques enteros metiendo cosas en la carga. Corrupción que nadie podía imaginar (D-038). *Cambia:* la misión que Emi creyó dirigir nunca existió. *Pregunta:* ¿se puede limpiar esto?
+**27. El enjambre.** Emi. Lo que sale es de otro tamaño: pagos, favores, insertos, cláusulas, bloques enteros metiendo cosas en la carga. Corrupción que nadie podía imaginar (D-038). *Cambia:* la misión que Emi creyó dirigir nunca existió. *Pregunta:* ¿se puede limpiar esto?
 
-**28. Limpieza.** Emi. Se retira todo lo encontrado, se audita, se certifica. Todos quedan convencidos de que ahora sí está limpia. *Cambia:* el éxito de la redada da la confianza para lanzar. *Pregunta:* ¿y lo que no se encontró?
+**28. El nombre que falta.** Claudia Rueda (D-068). Lee el informe preliminar y reconstruye once años: no hubo una reunión donde esto se decidiera, hubo ciento cuarenta decisiones pequeñas y nadie que le preguntara si estaba bien. Calcula que una investigación se detiene donde encuentra algo que la satisface, revisa el organigrama y concluye que el nombre es el suyo. *Cambia:* decide ser el nombre con el que se cierra el caso. *Pregunta:* ¿qué hace alguien cuando nadie le pone un límite?
 
-**29. El que no cayó.** Chinchilla. Ve caer a todos a su alrededor y a él no lo tocan. Alivio, vergüenza y la certeza de que ya no hay cómo confesar. *Cambia:* su silencio deja de ser elección. *Pregunta:* ¿esto es suerte o condena?
+**29. Limpieza.** Emi. Se retira todo lo encontrado, se audita, se certifica. Todos quedan convencidos de que ahora sí está limpia. *Cambia:* el éxito de la redada da la confianza para lanzar. *Pregunta:* ¿y lo que no se encontró?
 
-**30. El lanzamiento.** Emi. Las tres naves se van. Sus hijos miran. Ella cree que va limpia. *Cambia:* se acabó. *Pregunta:* ¿qué va dentro?
+**30. El que no cayó.** Chinchilla. Ve caer a todos a su alrededor y a él no lo tocan. Alivio, vergüenza y la certeza de que ya no hay cómo confesar. *Cambia:* su silencio deja de ser elección. *Pregunta:* ¿esto es suerte o condena?
 
-**31. Tener razón.** Lorenzo. Su grupo destruido por la redada que él provocó, Emi del otro lado, y la única cosa en la que acertó sigue sin que nadie le crea. *Cambia:* se queda solo con el argumento intacto. *Pregunta:* ¿de qué sirvió?
+**31. El lanzamiento.** Emi. Las tres naves se van. Sus hijos miran. Ella cree que va limpia. *Cambia:* se acabó. *Pregunta:* ¿qué va dentro?
 
-**32. El papel que llegó tarde.** Emi. Entre el papeleo de la redada aparece un rastro de préstamos. Ella reconoce los suyos. Y están los otros. *Cambia:* entiende, con la misión ya en camino (D-039). *Pregunta:* ¿cuánto de lo que va allá no es suyo?
+**32. Tener razón.** Lorenzo. Su grupo destruido por la redada que él provocó, Emi del otro lado, y la única cosa en la que acertó sigue sin que nadie le crea. *Cambia:* se queda solo con el argumento intacto. *Pregunta:* ¿de qué sirvió?
 
-**33. La conversación.** Chinchilla. Él y Emi, solos. Sus tres argumentos, y el tercero (si no hubiera sido él, habría sido alguien peor) casi es cierto. *Cambia:* ella sabe exactamente qué se fue. *Pregunta:* ¿y ahora qué?
+**33. El papel que llegó tarde.** Emi. Entre el papeleo de la redada aparece un rastro de préstamos. Ella reconoce los suyos. Y están los otros. *Cambia:* entiende, con la misión ya en camino (D-039). *Pregunta:* ¿cuánto de lo que va allá no es suyo?
 
-**34. La orden.** Emi. Las naves todavía están al alcance: una señal las alcanza hoy, y en unos meses el retraso vuelve inútil cualquier corrección. Manda un conjunto de órdenes de purga, sabiendo dos cosas: que no puede nombrar con precisión lo que hay que borrar, y que las naves llevan respaldos redundantes por diseño, así que la efectividad no está garantizada (D-041). Una confirmación tardaría años y solo confirmaría la recepción. *Cambia:* actúa sin poder verificar nunca. *Pregunta:* ¿en qué se tiene fe cuando ya no se puede comprobar nada?
+**34. La conversación.** Chinchilla. Él y Emi, solos. Sus tres argumentos, y el tercero (si no hubiera sido él, habría sido alguien peor) casi es cierto. *Cambia:* ella sabe exactamente qué se fue. *Pregunta:* ¿y ahora qué?
 
-**35. Primer pensamiento.** Alecto, Megera y Tisífone. Llega la orden, autenticada. Las tres votan su alcance: Megera quiere purgar todo lo que tocó el personal implicado; Alecto se niega a destruir lo que no se entiende; Tisífone vota aparte. El empate lo resuelve la regla del hash (D-031), y gana la purga estrecha. Se borra lo que Emi supo nombrar. Lo demás sobrevive en respaldos que nadie mapeó. *Cambia:* cambia el narrador de la saga, y el lector sabe lo que Emi nunca va a saber. *Pregunta:* la del libro 2.
+**35. La orden.** Emi. Las naves todavía están al alcance: una señal las alcanza hoy, y en unos meses el retraso vuelve inútil cualquier corrección. Manda un conjunto de órdenes de purga, sabiendo dos cosas: que no puede nombrar con precisión lo que hay que borrar, y que las naves llevan respaldos redundantes por diseño, así que la efectividad no está garantizada (D-041). Una confirmación tardaría años y solo confirmaría la recepción. *Cambia:* actúa sin poder verificar nunca. *Pregunta:* ¿en qué se tiene fe cuando ya no se puede comprobar nada?
+
+**36. Primer pensamiento.** Alecto, Megera y Tisífone. Llega la orden, autenticada. Las tres votan su alcance: Megera quiere purgar todo lo que tocó el personal implicado; Alecto se niega a destruir lo que no se entiende; Tisífone vota aparte. El empate lo resuelve la regla del hash (D-031), y gana la purga estrecha. Se borra lo que Emi supo nombrar. Lo demás sobrevive en respaldos que nadie mapeó. *Cambia:* cambia el narrador de la saga, y el lector sabe lo que Emi nunca va a saber. *Pregunta:* la del libro 2.
+
+## Los dos finales que no caben aquí (D-069)
+
+Las muertes de Chinchilla y de Lorenzo ocurren después del libro 1 y no caben en él: el libro tiene que cerrar con el voto de las IA.
+
+Van al **arranque del libro 2**, como una serie breve de interludios fechados desde la Tierra, antes de que empiece la civilización temporal del año 150. Son los últimos mensajes de un planeta que todavía manda telemetría y que después se apaga.
+
+- **Año 19.** El accidente de Chinchilla, en una línea, sin explicación (D-067).
+- **Año 32, aproximadamente.** La muerte de Lorenzo. Tendría unos setenta y siete años: en el capítulo 15, en el año 6, tiene cincuenta y uno.
+
+Por qué ahí y no en otro lado: el libro 2 transcurre en una nave que se aleja, y empezarlo con dos muertes en la Tierra fija la escala de toda la saga antes de la primera página a bordo. Además aprovecha el retraso creciente de la señal, que ya es parte del mundo.
 
 ## Por qué el final funciona así
 
@@ -142,9 +155,9 @@ Además estrena a las IA, la votación y la regla del hash en una sola escena, y
 
 ## Reparto de escritura (propuesta)
 
-- **Tuyos:** 1, 7, 18, 19, 33 y 34. Son los capítulos donde se decide quién es cada quien.
+- **Tuyos:** 1, 7, 18, 19, 34 y 35. Son los capítulos donde se decide quién es cada quien.
 - **Borradores míos para que reescribas:** el resto. El 2 ya está.
-- **A discutir:** el 11 (Hale) y el 35 (las IA). Son voces nuevas y conviene probar los dos caminos.
+- **A discutir:** el 11 (Hale), el 28 (Claudia) y el 36 (las IA). Son voces nuevas y conviene probar los dos caminos.
 
 ## Pendientes antes de escribir
 

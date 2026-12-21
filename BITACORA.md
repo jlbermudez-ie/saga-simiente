@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-20 | Capítulo de Claudia y colocación de los dos finales | D-068 y D-069; capítulo 28 escrito; Parte III renumerada a 36 capítulos | Hecha |
 | 2026-12-20 | Resolver las cuatro tensiones | D-064 a D-067; ficha de Claudia Rueda; capítulo 3 reescrito | Hecha |
 | 2026-12-20 | Integrar la rama feat/personajes_001 | D-048 a D-063; biblia reescrita; capítulo 2 corregido; cuatro tensiones señaladas | Hecha |
 | 2026-12-13 | Borradores de la Parte III | Capítulos 25 a 32 y 35; primer borrador del libro 1 completo salvo seis capítulos del autor | Hecha |

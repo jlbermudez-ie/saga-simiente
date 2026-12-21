@@ -1,4 +1,4 @@
-# 32 — El papel que llegó tarde
+# 33 — El papel que llegó tarde
 
 **Narrador:** Emi Hoshino
 **Parte:** III. La partida · año 18, siete semanas después del lanzamiento
