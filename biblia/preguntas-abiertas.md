@@ -6,6 +6,9 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 
 ### Del libro 1
 
+- [ ] Confirmar los nombres de los hijos: Luca y Hana (capítulo 7).
+- [ ] Confirmar el nombre del novio de Chinchilla: Mateo (capítulo 34).
+
 - [ ] Aprobar la estructura temporal propuesta en la escaleta: dieciocho años, con saltos en la Parte II.
 - [ ] ¿Su novio sabe para qué está ahí, o también lo usaron?
 - [ ] ¿Cómo se llamaba la gata de Lorenzo y cuándo la pierde?

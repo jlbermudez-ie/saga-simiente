@@ -21,6 +21,14 @@ Consecuencias (propuesta):
 - Sus dos hijos son la razón por la que no puede irse de la Tierra ni en sueños, y por la que entiende a Lorenzo mejor de lo que admite: ella también está construyendo algo para gente que no va a conocer.
 - Sus hijos van a morir aquí. La misión no los salva. Emi lo sabe desde el primer día.
 
+## Los hijos (propuesta de los capítulos 7 y 19)
+
+Luca, quince años al empezar el libro, y Hana, once. Lorenzo es el padre (D-055).
+
+Perdió tres embarazos antes de Luca: a las nueve semanas, a las once y a las dieciséis. Después de la tercera pérdida le hicieron los estudios completos y le explicaron que no era mala suerte, que había una razón escrita y que ella la llevaba.
+
+No eligió este trabajo por eso: ya llevaba seis años en el tema. Lo que cambió fue que dejó de poder trabajar en abstracto, y esa es una pérdida profesional de la que no se habla. Lo compensa con método y con revisión externa.
+
 ## Qué teme
 
 Que el procedimiento funcione y el resultado no valga la pena. Que dentro de seiscientos años despierte en Barnard una especie que comparta su ADN y nada más: sin música, sin duda, sin la capacidad de preguntarse si lo que hace está bien.

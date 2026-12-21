@@ -17,7 +17,9 @@ El conflicto del libro 1 se da en cuatro niveles: político, económico, persona
 | Organizaciones radicales | Se oponen a abandonar la Tierra | — | — |
 | Los seres de las sombras | Humanos de prueba cuyo escape planean las IA | — | — |
 
-Narradores del libro 1: Emi, Lorenzo y Chinchilla (D-028). Hale, por definir.
+Narradores del libro 1: Emi, Lorenzo y Chinchilla (D-028). Hale narra el capítulo 11 (D-040) y Claudia Rueda el 28 (D-068).
+
+Los hijos de Emi y Lorenzo: Luca, quince años al empezar, y Hana, once (propuesta del capítulo 7).
 
 ## Las tres IA
 

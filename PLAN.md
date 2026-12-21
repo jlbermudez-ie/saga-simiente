@@ -6,8 +6,8 @@ Antes de escribir prosa se cierra la base de la saga y se baja el libro 1 a cap�
 
 Las fases 1 a 4 están hechas. Para seguir escribiendo capítulos hace falta esto:
 
-1. **Los seis capítulos que son tuyos:** 1 (hay boceto), 7, 18, 19, 34 y 35. El 1 fija la voz de todo el libro.
-2. **Leer los borradores** de los treinta capítulos escritos y marcarlos.
+1. **Los seis capítulos bisagra:** 1, 7, 18, 19, 34 y 35. Hay borrador de los seis; son tuyos para reescribir. El 1 fija la voz de todo el libro.
+2. **Leer los borradores** de los treinta y seis capítulos y marcarlos.
 3. **Aprobar la estructura temporal:** dieciocho años con saltos en la Parte II.
 4. **Las preguntas abiertas del libro 1** en `biblia/preguntas-abiertas.md`, sobre todo la época.
 5. **Títulos** de la saga y del libro 1.
