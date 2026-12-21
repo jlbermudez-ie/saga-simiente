@@ -3,7 +3,7 @@
 Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o descartar.
 
 **Qué sabemos:** presidente de Advanced Global Business, multinacional con sede en Estados Unidos. Compra a políticos y a un científico para que la misión lleve sus ideales (D-014, D-023). Impone una ética del trabajo y la productividad, y coloca su nombre con un peso preponderante para que sus descendientes sean líderes "naturales" (D-019).
-La fammilia Hale fue uno de los principales fondeadores de varias empresas de inteligecia artificial durante el sigo XXII con lo que ganó mucho dinero y diversificó su implerio.
+
 
 ## La trampa que hay que evitar
 
@@ -14,13 +14,24 @@ Un villano de caricatura arruinaría el libro 1. Hale tiene que creer que está 
 Permanencia. Está financiando lo único que va a sobrevivir a todo lo demás, y no piensa aparecer en ello como un donante anónimo.
 
 Su tesis, que dice en voz alta y sin esconderse: una civilización no se construye con conocimiento, se construye con la gente que lo pone a trabajar. Si mandas la biblioteca de la humanidad sin el motor que la levantó (la ambición, la jerarquía, el impulso de producir) no mandas una civilización, mandas un museo. Y los museos no sobreviven en un planeta hostil.
-Cuando la inteligencia artificial inicio a expendirse en el siglo XXII, se perdieron millines de trabajaos, las personas al principio sintieron miedo. Una crisis se desató durante una década, pero pronto, los agentes tomaron el control de todo y la civilización humana avanzó como  nunca. Sin embargo, cometimos errores al no pensar en las consecuencias de nuestros actos por usar tecnología que aún no entendíamos. 
-Sin embargo la familia Hale siguió empeñada en respaldar la inteligencia artificial, buscando obtener lo mejor de ambos mundos, el avance humano, y la ganancia económica.
+## De dónde viene el dinero (D-052)
+
+La familia Hale fue uno de los principales fondeadores de empresas de inteligencia artificial durante el siglo XXII. Ganó mucho dinero y diversificó el imperio.
+
+Cuando la IA se expandió hubo una crisis de una década y millones de empleos perdidos, y después los agentes tomaron el control de casi todo y la civilización avanzó como nunca (D-051). Los Hale sostuvieron la apuesta todo el tiempo, buscando las dos cosas a la vez: el avance humano y la ganancia.
+
+Eso les da una autoridad moral que Richard usa sin esfuerzo. Él puede decir, y es verdad, que su familia pagó el salto que ahora permite construir las naves.
 
 ## Qué teme
 
 Ser una nota al pie. Morir en un mundo que se acaba sin nada que lo sobreviva.
-Su familia creció su imperio. Todo lo que ha querido, lo ha tenido, sin embargo, sabe que es técnicamente imposible continuar su legado en un mundo distante, donde seguramente un nuevo orden social se creará y donde volveremos a vivir los errores que cometimos en el pasado. A lo largo de la historia, su famila ha creado una biblioteca con pasos claros de como hacer crecer su imperio, y ahora, le toca a el el perpetuarlo a una humanidad nueva y diferente. El va a escribir el primer cápitulo en de un nuevo libro. Algo que salga bien o mal el avance en la tierra, llevara a la dinastia Hale a las estrellas, donde nadie nunca ha tenido esa msma oportunidad.
+## La biblioteca de la familia (D-052)
+
+A lo largo de generaciones, su familia construyó una biblioteca con los pasos claros de cómo hacer crecer el imperio. Todo lo que Richard ha querido lo ha tenido, y sabe que en un mundo distante va a surgir un orden social nuevo donde se repetirán los errores de siempre.
+
+Ahora le toca a él perpetuar eso en una humanidad distinta. Lo piensa en esos términos: va a escribir el primer capítulo de un libro nuevo. Salga bien o salga mal el avance en la Tierra, la dinastía Hale llega a las estrellas, donde nadie ha tenido nunca esa oportunidad.
+
+Esto vuelve su motivación heredada y metódica, no vanidad personal, y es coherente con D-044: los Hale no son ricos, son parte del grupo que maneja el dinero global.
 
 ## Por qué es peligroso
 
@@ -66,5 +77,14 @@ La clave de esa voz es que no hay crueldad. Hale no describe cómo dobla a la ge
 
 ## Preguntas abiertas
 
-- ¿Tiene descendencia viva, o el linaje que protege es solamente el de las naves?
-    - Los Hale siguen y seguiran controlando lo que pasa en la tierra, son fuertes, han sabido extender su influencia en todo tipo de actividades, sin embargo Richard, siempre se ha sentido atraido por la ciencia y es esto donde le hace tened una idea de el crecimiento que significaría llevar su linaje a otras partes del universo.
+Los Hale siguen y seguirán controlando lo que pasa en la Tierra: son fuertes y han sabido extender su influencia a todo tipo de actividades. Richard siempre se sintió atraído por la ciencia, y de ahí le viene la idea de lo que significaría llevar su linaje a otras partes del universo.
+
+- ¿Cómo se concilia D-058 (la vida de Chinchilla construida durante años) con un hombre que nunca ha tenido que empujar nada? Ver la nota de abajo.
+
+## La tensión de D-058
+
+El capítulo 11 se sostiene sobre que a Hale nunca le dicen que no y nunca tiene que doblar a nadie: las cosas le llegan ya dobladas. Construir la vida entera de un hombre durante años para llegar a Emi parece lo contrario.
+
+Se concilia así, y conviene que sea así: Hale no lo hace. Hale dice una vez, en una frase, que le interesa tener una línea con Hoshino, y la máquina a su alrededor construye el resto durante años. Claudia Rueda sí sabe los detalles (D-043, D-054); él probablemente no sabría decir el nombre de Chinchilla.
+
+Eso mantiene intacta su voz y lo vuelve peor: el daño no lo hace su crueldad, lo hace que nadie a su alrededor tenga que preguntarle si está bien.

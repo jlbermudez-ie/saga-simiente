@@ -16,6 +16,16 @@ Emi le ha prestado dinero durante años, desde la universidad (D-037). Él lo ac
 
 Eso es lo que lo protege: Emi cree conocer la forma exacta de su problema, porque ella es su solución. No se le ocurre que haya otro prestamista. Y es también el rastro que acaba delatándolo, cuando entre el papeleo de la redada aparecen préstamos que no son los suyos.
 
+## Su vida fue construida (D-058)
+
+Solo le debe a Hale. La red de Hale se encargó de limitarle otras fuentes y otras oportunidades.
+
+El departamento a buen precio, el novio encantador, la vida de lujo: todo fue cuidadosamente construido y orquestado para tener una conexión directa con Emi.
+
+Esto cambia el género de su historia. Deja de ser un hombre que se corrompió poco a poco y pasa a ser un hombre cultivado durante años para un solo uso. Su descubrimiento del capítulo 20, que la deuda nunca fue el motivo sino la puerta, resulta ser otra ilusión dentro de la misma jaula: creyó que se conocía y ni siquiera eso era suyo.
+
+Pendiente: cuándo se entera el lector. Si es en el libro 1, los capítulos 4, 8, 12, 17 y 20 se leen distinto desde el principio; si se guarda para después, funcionan tal como están y la revelación golpea más tarde.
+
 ## Qué teme
 
 La cara de Emi. No las consecuencias legales, no el juicio público: el momento exacto en que ella entienda.
@@ -46,13 +56,22 @@ Es el narrador más valioso del libro, porque permite que el lector sepa antes q
 
 Su voz es más rápida que la de Emi, más defensiva, con explicaciones que nadie le pidió.
 
+## Su final (D-057)
+
+Después de la conversación con Emi intenta quitarse la vida en su departamento y no puede. Entiende que traicionó a la única persona que le dio la oportunidad que todos le negaron.
+
+Acepta un último pago de Hale y se marcha a otro país. Su novio lo deja y todo a su alrededor se desmorona de golpe. Sabe que va a morir y es demasiado cobarde para arrepentirse. Al llegar a su nuevo destino, un "accidente" le quita la vida.
+
+Nadie lo descubrió nunca (D-037) y aun así no se salvó. El "accidente" cierra el circuito de D-058 sin que Hale aparezca jamás.
+
+Nota de escritura: la escena del intento se registra aquí al nivel del hecho, no del método. Conviene escribirla igual, por el efecto y por cuidado con el lector.
+
 ## Pregunta que encarna
 
 ¿En qué momento deja de ser un favor y se vuelve un crimen?
 
 ## Preguntas abiertas
 
-- ¿Qué hace Chinchilla después de la conversación final con Emi?
-    - En su departamento, que es un hermoso penthouse siente un deseo inmenso de quitarse la vida. Entiende que ha traisionado a la única persona que le dió la oportunidad que todos le negaron. Habia adquirido una pistola, de las antiguas, jala el gatillo, una pequeña pausa y despues la descripción de un hueco en la pared, el, aturdido. No pudo hacerlo. Acepta un último pago de Hale y se marcha a otro país, solo ya que su nivio lo deja, todo lo que hay a su alrededor se desmorona de golpe. El sabe que morirá, pero es muy cobarde para arepentirse. Sin embargo, cuando llega a su nuevo destino, un "accidente" le quita la vida.
-- Además de Emi, ¿a quién le debe y qué pasa si no paga?
-    - Solo Haleha tendido su red. Se han encargado de limitar otras fuentes u opotinidades de deudores. A´punque suena como un simple préstamos, todo lo que hay alrededor de el, el departament a un buen precio, su encantador novio, su vida de lujo, todo, ha sido cuidadosamente construido y orquestado por Hale para tener una conexión directa con Emi.
+- ¿Cuándo se entera el lector de que su vida fue construida (D-058)?
+- ¿Su novio sabe para qué está ahí, o también lo usaron?
+- ¿Dónde va su final (D-057)? No cabe dentro del libro 1.

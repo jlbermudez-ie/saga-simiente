@@ -114,7 +114,7 @@ Consecuencias que hay que aceptar:
 
 **26. La redada.** Emi. Hale no aparece por ningún lado y nadie lo busca (D-042). Decide avisar a las autoridades. La operación empieza por el sabotaje y no se detiene ahí. *Cambia:* la misión queda intervenida a semanas del lanzamiento. *Pregunta:* ¿qué más van a encontrar?
 
-**27. El enjambre.** Emi. Lo que sale es de otro tamaño: pagos, favores, insertos, cláusulas, bloques enteros metiendo cosas en la carga. Corrupción que nadie podía imaginar (D-038). *Cambia:* la misión que Emi creyó dirigir nunca existió. *Pregunta:* ¿se puede limpiar esto?
+**27. El enjambre.** *(Claudia Rueda cae y acepta toda la culpa, D-054; cerrar el caso es dejar de buscar.)* Emi. Lo que sale es de otro tamaño: pagos, favores, insertos, cláusulas, bloques enteros metiendo cosas en la carga. Corrupción que nadie podía imaginar (D-038). *Cambia:* la misión que Emi creyó dirigir nunca existió. *Pregunta:* ¿se puede limpiar esto?
 
 **28. Limpieza.** Emi. Se retira todo lo encontrado, se audita, se certifica. Todos quedan convencidos de que ahora sí está limpia. *Cambia:* el éxito de la redada da la confianza para lanzar. *Pregunta:* ¿y lo que no se encontró?
 

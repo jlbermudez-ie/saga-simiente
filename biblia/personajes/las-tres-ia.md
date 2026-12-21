@@ -7,9 +7,15 @@ Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o 
 ## Por qué hay tres
 
 Una sola IA no tiene quien la corrija durante seiscientos años. Tres copias idénticas tampoco: la redundancia triple es un detector de fallas, no un consejo, porque tres copias del mismo sistema con los mismos datos son la misma opinión escrita tres veces (capítulo 13).
-Ademas, emi, vivió vieodo una serie de ánime muy popular llamada Neon Genesys Evangelion., Ella siempre se vió como la doctora Ritsuko, y pensó en no ser seducida en Ikari, por lo que construyo un fuerte escudo en su trabajo.
-En Neon Genesys Evangelion, tambien hay tres coputadoras, llamadas Melchor, Gaspar y Baltazar, que representaban las tres "personalidades" de la mamá de Ritsuko. Pero para Emi, son tres personalidades racionales.
-Finalmente, Emi también leyó la serie de Cita con Rama de Arthur C. Clarke, donde ellos "lo hacen todo por triplicado".
+### De dónde se le ocurrió a Emi (D-061)
+
+El argumento de ingeniería es lo que ella dice en las juntas. El origen es otro y es privado.
+
+Creció viendo una serie de animación donde tres computadoras deciden en conjunto, y se identificaba con la científica que las construyó: se prometió no dejarse seducir por su superior y levantó un escudo en el trabajo que nunca bajó. También leyó a Arthur C. Clarke, donde todo se hace por triplicado.
+
+En aquella serie las tres máquinas eran tres personalidades de una misma mujer. Para Emi no: son tres personalidades racionales, que es exactamente la diferencia entre heredar un conflicto y diseñar un desacuerdo.
+
+Nota de tono: conviene dejarlo como un detalle interior breve y no nombrar ninguna obra en el texto. Una saga filosófica con trasfondo científico puede permitirse que su protagonista tenga una deuda con la ficción de su adolescencia; no puede permitirse que el diseño de las tres IA parezca un homenaje.
 
 ## Por qué son distintas entre sí
 
@@ -51,6 +57,22 @@ Los interludios de las IA usan la precisión de cálculo y la duda moral de la v
 
 Entre ellas sí hay diálogo, con el retraso de unos segundos que impone la distancia entre naves (D-010). Ese retraso es tiempo largo para una IA: cada una delibera sola antes de conocer la postura de las otras.
 
+## Las tres llegan limpias (D-053)
+
+Los cambios de Hale no tocaron a ninguna de las tres. Aquí la vigilancia era muy estricta y cualquier modificación lo habría delatado.
+
+Sus empresas, proveedoras de IA para temas genéticos, tuvieron acceso solo a una parte del proyecto y ahí pusieron todo su esfuerzo: prepararon intencionalmente sus modelos para permitir pequeños ajustes sin alertar.
+
+De ahí sale la respuesta a por qué once auditorías no vieron nada. La detección automática venía desafinada de fábrica, así que lo de Chinchilla pasó revisión en parte porque las herramientas que revisaban estaban hechas para no marcarlo.
+
+Alecto, Megera y Tisífone son, literalmente, lo único limpio que sale de la Tierra.
+
+## Cómo se descubre lo de los hashes (D-062)
+
+Cada nave lleva estadísticas completas y autogestionadas. El encargo de Megera es trabajar con todos esos datos y buscar desajustes.
+
+Como el cambio de Tisífone es lento y progresivo, no se ve ninguna relación. Solo al extender la escala a décadas aparece una tendencia, y es una tendencia invisible para la vida y el pensamiento humanos: hay que vivir siglos para poder verla.
+
 ## El crimen que llevan dentro
 
 En la mitología, las Erinias castigan los crímenes contra el orden natural. Las tres guardianas de la vida nueva cargan en su biblioteca genética y en su programa educativo el crimen de Hale (D-019), sin saberlo.
@@ -58,7 +80,4 @@ En la mitología, las Erinias castigan los crímenes contra el orden natural. La
 ## Preguntas abiertas
 
 - ¿Qué bloque dio forma a cada una?
-- ¿El adoctrinamiento de Hale tocó también las prioridades de alguna IA, o solo el programa educativo y la biblioteca genética?
-    -  Los cambios de Hale no tocaron ninguna IA, la vigilancia aqui era muy estricta, el hacer un cambio aqui, sin duda lo delataría. Las empresas de Hale como proveedoras de AI para temas genéticos, le dieron el acceso a solo una perte delproyecto, y en se pusieron todo su esfuerzo. Intencionalmente prepararon sus modelos para permitir  esos pequeños ajustes sin alertar.
-- ¿En qué momento del viaje notan Alecto y Megera lo de los hashes?
-    - Si bien cada nave lleva estadisticas completas de forma auto gestionables, Megera tiene como encargo trabajar con todos los datos y buscar "des ajustes". Al ser un cambio lento y progresivo, no se ve relación, pero al extender la escala a décadas, se nota una tendencia invisible a la vida humana y el pensamiento que dió nacimiento a los indicadores iniciales.
+- ¿Qué bloque dio forma a cada una, ahora que los bloques tienen nombre (D-049)?

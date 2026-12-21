@@ -9,6 +9,7 @@ Las fases 1 a 4 están hechas. Para seguir escribiendo capítulos hace falta est
 1. **Los seis capítulos que son tuyos:** 1 (hay boceto), 7, 18, 19, 33 y 34. El 1 fija la voz de todo el libro.
 2. **Leer los borradores** de los capítulos 2 a 32 y 35, y marcarlos.
 3. **Aprobar la estructura temporal:** dieciocho años con saltos en la Parte II.
+3b. **Resolver las cuatro tensiones** que dejó la integración de `feat/personajes_001`: el origen del puesto de Emi, cuándo se entera el lector de lo de Chinchilla, dónde van los dos finales que no caben en el libro 1, y cuánto se ve el mundo de agentes.
 4. **Las preguntas abiertas del libro 1** en `biblia/preguntas-abiertas.md`, sobre todo la época.
 5. **Títulos** de la saga y del libro 1.
 6. **Ritmo de trabajo:** cuántas sesiones por semana.
