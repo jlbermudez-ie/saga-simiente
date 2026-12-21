@@ -20,7 +20,17 @@ Déjenme explicarles cómo funciona un consejo así, porque lo aprendí en nueve
 
 No hay mayorías. Hay bloques, y cada bloque tiene una cosa que no está dispuesto a perder. Lo que un bloque quiere casi nunca es lo que dice que quiere; lo que dice que quiere es lo que puede sostener en público. Entonces uno se pasa las sesiones traduciendo. Cuando alguien defiende con pasión un criterio técnico, hay que preguntarse qué criterio técnico le conviene. Cuando alguien exige que una decisión se posponga, hay que preguntarse qué cambia en tres meses. Casi siempre cambia quién paga.
 
-Yo entré a esa sala como asesora. Era la autora principal del informe sobre la carga mutacional heredable, y mi trabajo consistía en explicar un gráfico. Lo expliqué. Tardé once minutos. El gráfico tiene una línea que baja y no se endereza en ninguno de los escenarios, incluido el escenario optimista que mi propio equipo consideraba inverosímil y que incluimos por honestidad.
+Yo entré a esa sala como asesora, y entré antes de que la sala existiera.
+
+Eso hay que decirlo porque después se contó de otra manera. Dos años antes de que se fundara nada, me invitaron a un grupo de trabajo de catorce personas para estudiar si era posible llevar una generación humana a un planeta exterior. Era un encargo acotado y aburrido. Entregamos un documento de noventa páginas donde, entre otras cosas, explicábamos por qué la pregunta estaba mal formulada y cuál era la pregunta correcta.
+
+Ese documento es el que se convirtió en el Consejo para la Continuidad de la Vida. No todo: la parte que quedó fue la mía.
+
+Así que sí: esto existe porque a mí se me ocurrió.
+
+Guárdense ese dato para dentro de cuatro párrafos.
+
+Era, además, la autora principal del informe sobre la carga mutacional heredable, y mi trabajo esa mañana consistía en explicar un gráfico. Lo expliqué. Tardé once minutos. El gráfico tiene una línea que baja y no se endereza en ninguno de los escenarios, incluido el escenario optimista que mi propio equipo consideraba inverosímil y que incluimos por honestidad.
 
 Cuando terminé hubo un silencio que no era de respeto. Era de cálculo. Catorce personas estaban haciendo al mismo tiempo la misma operación mental: si esto es verdad, ¿a quién le conviene?
 
@@ -30,7 +40,15 @@ Se propusieron once nombres para dirigir el proyecto. No sé si han participado 
 
 Al final quedé yo.
 
-Quiero ser muy precisa con esto, porque la versión que se contó después fue más bonita y no la voy a sostener. A mí no me eligieron. A mí me dejaron. Fui el residuo de un proceso de eliminación: la única persona a la que ningún bloque tenía una razón concreta para bloquear, porque mi laboratorio es público, mis fondos son rastreables, no he trabajado nunca para nadie que importe y no le debo nada a nadie que importe.
+Quiero ser muy precisa con esto, porque la versión que se contó después fue más bonita y no la voy a sostener. A mí no me eligieron. A mí me dejaron.
+
+Y aquí es donde les pedí que guardaran el dato.
+
+Yo inventé esto. La idea es mía, el planteamiento es mío, el nombre que lleva salió de un párrafo que escribí una noche. Y cuando llegó el momento de decidir quién lo dirigía, nadie dijo "la que lo pensó". Dijeron once nombres que no eran el mío, los tumbaron entre todos, y cuando ya no quedaba nadie, me tocó.
+
+No es que me hayan robado nada. Nadie me quitó el crédito, está documentado, cualquiera puede leerlo.
+
+Es otra cosa, más chica y más difícil de explicar. En ninguno de los once intentos a nadie se le ocurrió que la persona indicada podía ser la que lo había imaginado. Durante ocho semanas no fui una candidata: fui el fondo del proceso. Fui el residuo de un proceso de eliminación: la única persona a la que ningún bloque tenía una razón concreta para bloquear, porque mi laboratorio es público, mis fondos son rastreables, no he trabajado nunca para nadie que importe y no le debo nada a nadie que importe.
 
 Mi mayor mérito, visto desde esa sala, era no tener historia.
 
@@ -50,10 +68,12 @@ La primera es que el gráfico es correcto. Lo he mandado revisar dos veces por g
 
 La segunda es que soy la persona técnicamente indicada. Eso no es soberbia; es una incomodidad. Llevo diecinueve años trabajando en lo mismo y casualmente lo mismo se volvió lo único que importa. Si yo no estuviera preparada para esto, nadie lo estaría.
 
-La tercera es que estoy aquí por la razón equivocada. No me pusieron por capaz. Me pusieron por limpia, y "limpia" en esa sala no significa honesta: significa inútil para los intereses de los demás. Me eligieron porque nadie me quería, y una persona a la que nadie quiere tampoco tiene a nadie que la respalde cuando haga falta.
+La tercera es que estoy aquí por la razón equivocada. No me pusieron por capaz ni por haberlo pensado. Me pusieron por limpia, y "limpia" en esa sala no significa honesta: significa inútil para los intereses de los demás. Me quedé porque nadie me quería, y una persona a la que nadie quiere tampoco tiene a nadie que la respalde cuando haga falta.
+
+Eso va a importar dentro de dieciocho años. Lo escribo hoy sin saberlo.
 
 Lo pienso cada vez que entro a esa sala con mala ventilación.
 
-Me dieron la misión no porque fuera la mejor, sino porque fui la última de pie después de que todos se dispararan entre ellos. Y ahora tengo que decidir qué partes de la vida terrestre merecen existir en otro planeta.
+Me dieron mi propia idea no porque fuera la mejor para dirigirla, sino porque fui la última de pie después de que todos se dispararan entre ellos. Y ahora tengo que decidir qué partes de la vida terrestre merecen existir en otro planeta.
 
 ¿A ustedes les parece que así deberían tomarse estas cosas?

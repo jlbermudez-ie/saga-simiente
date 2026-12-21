@@ -66,7 +66,9 @@ Pronto empezó a hacer aportaciones importantes y escaló. Antes de que existier
 Dos consecuencias que conviene no suavizar:
 
 - Su carrera empezó alargándole la vida a gente rica. Está más cerca del mundo de Hale de lo que le gustaría admitir, y eso le quita el derecho a mirarlo desde arriba.
-- El Consejo nació de su visión. Dirigirlo no es un accidente, y eso cambia la respuesta a "¿por qué ella?" del capítulo 3.
+- El Consejo nació de su visión. Pero cuando hubo que nombrar director, los bloques vetaron once nombres y ella quedó por defecto (D-064).
+
+Las dos cosas a la vez son peores que cualquiera por separado: inventó el organismo y después se lo entregaron porque nadie quería que lo tuviera otro. Su autoridad es real y su nombramiento no la reconoce, así que nunca puede apoyarse en haber sido elegida.
 
 ## Su punto ciego
 
@@ -97,5 +99,5 @@ Las mejores escenas de los dos no son peleas, son silencios eficientes: dos pers
     - Si, Lorenzo es el padre, pero vienen de un pasado muy distinto. Se enamoraron en la universidad. Ambos sin tener claro su objetivo en la vida.
 
     - Emi al salir de una escuela, un trabajo o una construcción social, lo abandona todo. No es capaz de conservar un vínculo fuera de su entorno cercano. Hoy simplemente no sabe que ha sido de ella. A veces, tampoco la recuerda, sin embargo, conserva un libro que habla de la lectura de manos, en un cajón olvidado en la vieja casa de sus padres.
-- Conciliar D-060 con los once vetos del capítulo 3.
+
     - Cuando terminó la universidad, una profesora investigadora le ayudó a hacer su tesis. Años despues de tener a sus hijos, en búsqueda de un empleo esta profesora le dió trabajo en una compañia privada de investigación genética para mejorar la salud de personas adineradas. Pronto, ella inicio a hacer aportaciones importantes, lo que le ayudó a escalar en esa compañia. Antes de la integración del CCV, fue invitada como experta para estudiar la forma en poder llevar a una generación a un plneta exterior, sin embargo, su visión dió forma a lo que se llamó CCV.
