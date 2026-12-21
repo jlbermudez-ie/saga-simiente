@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-20 | Compilador de libros | `herramientas/compilar.py`; EPUB y DOCX del libro 1 generados | Hecha |
 | 2026-12-20 | Borradores de los seis capítulos bisagra | Capítulos 1, 7, 18, 19, 34 y 35; libro 1 con primer borrador completo | Hecha |
 | 2026-12-20 | Capítulo de Claudia y colocación de los dos finales | D-068 y D-069; capítulo 28 escrito; Parte III renumerada a 36 capítulos | Hecha |
 | 2026-12-20 | Resolver las cuatro tensiones | D-064 a D-067; ficha de Claudia Rueda; capítulo 3 reescrito | Hecha |
