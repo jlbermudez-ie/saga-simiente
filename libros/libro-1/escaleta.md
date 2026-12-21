@@ -155,8 +155,8 @@ Además estrena a las IA, la votación y la regla del hash en una sola escena, y
 
 ## Reparto de escritura (propuesta)
 
-- **Tuyos:** 1, 7, 18, 19, 34 y 35. Son los capítulos donde se decide quién es cada quien.
-- **Borradores míos para que reescribas:** el resto. El 2 ya está.
+- **Tuyos:** 1, 7, 18, 19, 34 y 35. Son los capítulos donde se decide quién es cada quien. Hay borrador de los seis, escrito a petición del autor, para tomarlo y hacerlo suyo.
+- **Borradores míos para que reescribas:** el resto.
 - **A discutir:** el 11 (Hale), el 28 (Claudia) y el 36 (las IA). Son voces nuevas y conviene probar los dos caminos.
 
 ## Pendientes antes de escribir
