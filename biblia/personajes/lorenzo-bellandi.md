@@ -2,7 +2,7 @@
 
 Todo lo que no cite una decisión (D-NNN) es propuesta, para aceptar, cambiar o descartar.
 
-**Qué sabemos:** italiano, pareja de Emi Hoshino, miembro de una de las organizaciones radicales que se oponen a dejar la Tierra (D-014, D-023).
+**Qué sabemos:** italiano, pareja de Emi Hoshino y padre de sus dos hijos (D-055), miembro de una de las organizaciones radicales que se oponen a dejar la Tierra (D-014, D-023).
 
 ## Su oficio (propuesta)
 
@@ -29,6 +29,14 @@ Desconfía de Chinchilla desde el principio, convencido de que está interesado 
 
 Es la tragedia pequeña dentro de la grande: el único que vio el problema lo vio por la razón equivocada, y eso bastó para que no sirviera de nada.
 
+## Emi y los hijos (D-055)
+
+Es el padre de los dos. Se enamoraron en la universidad, los dos sin tener claro su objetivo en la vida.
+
+Al principio decía sin miramientos que los hijos no le importaban. Su gata le enseñó a ser mejor persona, y cuando la perdió entendió que no podía seguir siendo como pensaba.
+
+Que el cambio venga de un animal y no de una idea es lo mejor que tiene este personaje: un hombre que vive de argumentos se volvió decente por algo que no se argumenta.
+
 ## Qué teme
 
 Que su convicción sea envidia. Que todo su discurso sea el de un hombre que no soporta competir con algo tan grande, y que si Emi dejara la misión mañana, él perdería la causa junto con el pleito.
@@ -51,12 +59,20 @@ Voz más caliente que la de Emi, más retórica, más dada a la frase que remata
 
 Sus capítulos sirven para sacar al lector del laboratorio y mostrarle la Tierra que se está quedando.
 
+## Su final (D-056)
+
+Con los años todos acaban dándole la razón, y para entonces ya se agotó: la vida se le fue en demostrar sus puntos. Tiene varias enfermedades poco tratables incluso con los avances de la época, y menos aún sin dinero y sin grupo de apoyo.
+
+Solo, sin contacto con sus hijos ni con Emi, se acuesta, saca una foto de su gata y llora. No se cuenta más. Se entiende que no despierta al día siguiente.
+
+Es la peor respuesta posible a su propia pregunta: sirvió, y llegó tarde para él. Pendiente decidir dónde va esta escena, porque no cabe dentro del libro 1.
+
 ## Pregunta que encarna
 
 ¿Salvar la vida allá justifica dejar de salvarla aquí?
 
 ## Preguntas abiertas
 
-- Confirmar el oficio propuesto.
-- Propuesta del capítulo 2: no es el padre de los hijos de Emi, pero vive con ellos.
-- ¿Sobrevive al libro 1 y en qué estado queda su grupo después de la redada?
+- ¿Dónde va la escena final (D-056)? No cabe en el libro 1: ¿epílogo, libro 4, o un capítulo suelto?
+- ¿Cómo se llamaba la gata y cuándo la pierde? Conviene que sea antes del libro 1.
+- ¿En qué estado queda su grupo después de la redada?

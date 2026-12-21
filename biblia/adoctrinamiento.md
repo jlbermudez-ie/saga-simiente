@@ -7,6 +7,19 @@ Richard Hale, presidente de Advanced Global Business, siembra dos cosas en la mi
 - Ideales capitalistas: el trabajo es lo más importante y hay que ser siempre productivo.
 - Su nombre con un peso preponderante, para que sus descendientes sean líderes "naturales". Es una ventaja pequeña que, acumulada generación tras generación, consolida su legado y su poder.
 
+## Cómo entra, exactamente (D-053)
+
+El programa de formación está diseñado con un conjunto de valores y actividades pensado para dar a cada nuevo miembro de la civilización futura la misma cantidad de derechos, obligaciones y oportunidades.
+
+Lo que hace la red de Hale es ajustar los pesos para que, en proporciones humanamente imperceptibles, la ventaja quede del lado de los suyos.
+
+El alcance importa y conviene no confundirlo:
+
+- **Las tres IA de las naves no se tocaron.** Ahí la vigilancia era estricta y cualquier cambio lo habría delatado.
+- **Lo que sí se preparó** fueron las herramientas de IA para temas genéticos que proveyeron sus empresas, con acceso a una sola parte del proyecto. Sus modelos se construyeron para permitir ajustes pequeños sin levantar alertas.
+
+Por eso el adoctrinamiento no necesita esconderse: vive en el programa educativo y en la ponderación de las líneas fundadoras, y las herramientas que deberían marcarlo fueron hechas para no marcarlo.
+
 ## Cómo puede recorrer la saga (propuesta)
 
 - **Libro 1:** se negocia y se esconde en el programa educativo y en la biblioteca genética.

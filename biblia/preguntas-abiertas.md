@@ -6,22 +6,21 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 
 ### Del libro 1
 
-- [ ] ¿Cae Claudia Rueda en la redada?
 - [ ] Aprobar la estructura temporal propuesta en la escaleta: dieciocho años, con saltos en la Parte II.
-- [ ] ¿Qué fue del amigo de secundaria que le enseñó a leer la mano?
-- [ ] Confirmar las cifras del presupuesto propuestas en el capítulo 9 (14% de capacidad industrial, 61/39).
+- [ ] Conciliar D-060 (su visión dio forma al CCV) con los once vetos del capítulo 3.
+- [ ] ¿Cuándo se entera el lector de que la vida de Chinchilla fue construida (D-058)?
+- [ ] ¿Su novio sabe para qué está ahí, o también lo usaron?
+- [ ] ¿Cómo se llamaba la gata de Lorenzo y cuándo la pierde?
+- [ ] ¿Cuánto se ve, en las escenas, un mundo donde los agentes hacen casi todo (D-051)?
+- [ ] ¿Cómo es la vida diaria? Dos o tres detalles concretos que se repitan.
+- [ ] ¿En qué estado queda el grupo de Lorenzo después de la redada?
+- [ ] ¿Qué bloque dio forma a cada IA, ahora que los bloques tienen nombre (D-049)?
+- [ ] ¿El 1% de la luz es decisión de fiabilidad del Consejo o límite de recursos? El capítulo 21 propone que las dos cosas.
 
-- [ ] ¿Qué edad tienen los hijos de Emi? El capítulo 6 propone que el mayor tiene catorce. El capítulo 2 propone que Lorenzo no es el padre.
-- [ ] Fijar la época del libro 1 y cuánto hace que se perdieron los planetas vecinos.
-- [ ] ¿Las naves se construyen en órbita, y quién las construye?
-- [ ] ¿El 1% de la luz es una decisión de fiabilidad del Consejo o un límite de recursos?
-- [ ] ¿Qué puso a Emi al frente de la misión?
-- [ ] Confirmar el oficio de Lorenzo: ingeniero del consorcio de saneamiento del delta del Po (propuesto en el capítulo 2). ¿Sobrevive al libro 1?
-- [ ] ¿Hale tiene descendencia viva?
-- [ ] ¿Qué hace Chinchilla después de la conversación final con Emi?
-- [ ] Además de Emi, ¿a quién le debe dinero Chinchilla?
-- [ ] ¿Qué bloque dio forma a las prioridades de cada IA?
-- [ ] ¿El adoctrinamiento de Hale tocó las prioridades de alguna IA?
+### Dónde colocar dos escenas que no caben en el libro 1
+
+- [ ] El final de Lorenzo (D-056): ¿epílogo, libro 4 o capítulo suelto?
+- [ ] El final de Chinchilla (D-057): lo mismo.
 
 ### Del resto de la saga
 
@@ -55,6 +54,20 @@ Al resolver una, marcarla y registrar la decisión en el archivo de la biblia qu
 - [x] El mundo lo controlan unos cuantos que manejan el dinero global (D-044).
 - [x] Emi cree en la lectura de la mano (D-045).
 - [x] El hijo mayor de Emi tiene quince años (D-046).
+- [x] Época: siglo XXII (D-051).
+- [x] Cómo se arruinaron los planetas vecinos (D-048).
+- [x] Orden geopolítico (D-049).
+- [x] Las naves se construyen en el espacio (D-050).
+- [x] La familia Hale y la IA (D-052).
+- [x] Los cambios de Hale no tocaron a las tres IA (D-053).
+- [x] Claudia Rueda carga con toda la culpa (D-054).
+- [x] Lorenzo es el padre, y la gata (D-055).
+- [x] La vida de Chinchilla fue construida (D-058).
+- [x] La amiga de la secundaria y el libro en el cajón (D-059).
+- [x] El camino de Emi hasta el Consejo (D-060).
+- [x] De dónde sacó la idea de tres (D-061).
+- [x] Cómo nota Megera lo de los hashes (D-062).
+- [x] Cifras del presupuesto confirmadas (D-063).
 - [x] Chinchilla nunca es descubierto en público (D-037).
 - [x] El aviso de Lorenzo destapa un enjambre de corrupción (D-038).
 - [x] Emi se entera con la misión ya en camino (D-039).

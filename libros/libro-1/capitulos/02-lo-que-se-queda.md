@@ -6,7 +6,7 @@
 **Pregunta que deja abierta:** ¿quién decidió que esto es lo que sobra?
 **Estado:** borrador de Claude, para reescribir
 
-> **Nota de trabajo.** Este capítulo propone el oficio de Lorenzo: ingeniero del consorcio de saneamiento del delta del Po. Si no te gusta, hay que cambiarlo en `biblia/personajes/lorenzo-bellandi.md` y reescribir el capítulo.
+> **Nota de trabajo.** Oficio de Lorenzo confirmado: ingeniero del consorcio de saneamiento del delta del Po. Corregido por D-055: es el padre de los dos hijos.
 >
 > Base real de las cifras: la cuña salina del Po afecta unos 300 km² del delta; en el verano seco de 2022 entró más de 40 km tierra adentro desde el Adriático; la regla de Ghijben-Herzberg dice que un centímetro de hundimiento del terreno equivale a unos treinta centímetros de acuífero perdidos por salinización. Fuentes en `biblia/ciencia.md` y en [Al Jazeera](https://www.aljazeera.com/features/longform/2024/7/20/the-sea-has-taken-everything-how-rising-salt-is-destroying-italian-coast) y [Regione Emilia-Romagna](https://ambiente.regione.emilia-romagna.it/en/geologia/dissemination/meeting-and-seminars/euregeo2012/presentations/Euregeo2012Antonellini.pdf/@@download/file).
 
@@ -54,7 +54,7 @@ Eso no es una semilla. Es una coartada.
 
 Ahora bien. Les debo una advertencia, porque si no la digo yo la va a decir alguien.
 
-La mujer que dirige la Misión Simiente se llama Emi Hoshino. Duerme en mi cama, o lo hacía las últimas tres noches, que últimamente es lo mismo. Comparto con ella una casa, un refrigerador vacío y dos hijos que no son míos pero que me dicen Lorenzo con una confianza que no me he ganado del todo.
+La mujer que dirige la Misión Simiente se llama Emi Hoshino. Duerme en mi cama, o lo hacía las últimas tres noches, que últimamente es lo mismo. Compartimos una casa, un refrigerador vacío y dos hijos que son míos y que me miran, cuando hablo de esto, con una paciencia que no me he ganado del todo.
 
 Así que sí: tienen todo el derecho de preguntarse si lo que acaban de leer es el análisis de un ingeniero o el berrinche de un hombre que compite con algo demasiado grande. Yo me lo pregunto cada noche. Me lo pregunto con honestidad, que es distinto a preguntárselo para quedar bien, y les juro que no he conseguido una respuesta que me deje tranquilo.
 

@@ -4,6 +4,7 @@ Registro de lo que se hace en cada sesión de trabajo, la más reciente primero.
 
 | Fecha | Tarea | Resultado | Estado |
 | --- | --- | --- | --- |
+| 2026-12-20 | Integrar la rama feat/personajes_001 | D-048 a D-063; biblia reescrita; capítulo 2 corregido; cuatro tensiones señaladas | Hecha |
 | 2026-12-13 | Borradores de la Parte III | Capítulos 25 a 32 y 35; primer borrador del libro 1 completo salvo seis capítulos del autor | Hecha |
 | 2026-12-13 | Borradores del resto de la Parte II | Capítulos 10, 12, 15, 16, 17, 20, 21, 22, 23 y 24; años asignados a toda la parte | Hecha |
 | 2026-12-13 | Boceto del capítulo 1 y estructura temporal | `01-BOCETO-el-numero.md`; D-047; propuesta de dieciocho años con saltos | Hecha |

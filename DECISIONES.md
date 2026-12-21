@@ -332,3 +332,116 @@ Cada decisión del autor sobre la historia, con su impacto y los archivos de la 
 - **Decisión:** un amigo de la secundaria le enseñó a Emi a leer la mano cuando era muy joven, y varias de aquellas lecturas se cumplieron. Le quedó marcado.
 - **Impacto:** la creencia no es un rasgo pintoresco, es un recuerdo de adolescencia con una persona concreta. La científica que exige verificación para todo guarda una excepción que viene de antes de que supiera exigirla, y la conserva por quién se la enseñó más que por lo que predice. Da una escena para el capítulo 7 y prepara el final (D-041, D-045).
 - **Afecta:** `biblia/personajes/emi-hoshino.md`
+
+## D-048 — Cómo se arruinaron los planetas vecinos
+
+- **Fecha:** 2026-12-20
+- **Decisión:** los mundos vecinos quedaron inservibles por sobreexplotación y uso indiscriminado de energía nuclear, aplicada sin medidas técnicas porque no había vida que proteger. Ocurrió hace dos o tres generaciones y quedaron inhabitables por cientos de años.
+- **Impacto:** da el mecanismo concreto del libro 4 y explica por qué nadie lo frenó: la ausencia de humanos a quienes cuidar eliminó el único criterio de precaución que la industria respetaba. También fija la distancia: es historia que los abuelos vivieron.
+- **Afecta:** `biblia/la-tierra.md`, `biblia/estructura-libros.md`
+
+## D-049 — El orden geopolítico del libro 1
+
+- **Fecha:** 2026-12-20
+- **Decisión:** la ONU existe pero está muy debilitada. Estados Unidos aplicó sanciones cada vez más fuertes contra varios países, lo que llevó a China y Japón a dejar atrás su rivalidad y formar con otros un bloque común. Rusia se debilitó intentando doblegar a la Unión Europea y conserva peso propio, pero ya no puede mover sola el orden político y económico.
+- **Impacto:** explica por qué el Consejo para la Continuidad de la Vida se crea al margen de la ONU y por qué todo en él se negocia entre bloques (D-033). Da nombre a los bloques que dieron forma a cada IA.
+- **Afecta:** `biblia/la-tierra.md`
+
+## D-050 — Las naves se construyen en el espacio
+
+- **Fecha:** 2026-12-20
+- **Decisión:** las naves se construyen en órbita, aprovechando las plataformas que se usaban para poner transbordadores y naves mineras y de extracción rumbo a otros planetas.
+- **Impacto:** la infraestructura que arruinó a los planetas vecinos es la misma que construye la misión para salvar la vida. No hay que inventar nada: se reutiliza lo que ya existía.
+- **Afecta:** `biblia/la-tierra.md`, `biblia/reglas-del-mundo.md`
+
+## D-051 — El siglo XXII y la expansión de la inteligencia artificial
+
+- **Fecha:** 2026-12-20
+- **Decisión:** la saga transcurre en el siglo XXII. Cuando la IA se expandió se perdieron millones de empleos y hubo miedo; una crisis duró una década. Después los agentes tomaron el control de casi todo y la civilización avanzó como nunca. Los errores vinieron de usar tecnología que aún no entendíamos y de no esperar a un análisis de riesgos completo.
+- **Impacto:** fija la época y explica a la vez el poder técnico de la misión y la causa del desastre. "No esperar al análisis de riesgos" es la misma falla que arruinó los planetas vecinos y la que amenaza a la misión.
+- **Afecta:** `biblia/la-tierra.md`, `biblia/ciencia.md`
+
+## D-052 — La familia Hale financió la inteligencia artificial
+
+- **Fecha:** 2026-12-20
+- **Decisión:** la familia Hale fue uno de los principales fondeadores de empresas de IA durante el siglo XXII, ganó mucho dinero y diversificó su imperio. A lo largo de generaciones construyó una biblioteca con los pasos para hacerlo crecer. Richard considera que le toca escribir el primer capítulo del libro de un mundo nuevo: salga bien o mal la Tierra, la dinastía Hale llega a las estrellas.
+- **Impacto:** convierte su motivación en algo heredado y metódico, no en vanidad personal. Y lo vuelve coherente con D-044: los Hale no son ricos, son parte del grupo que maneja el dinero global.
+- **Afecta:** `biblia/personajes/richard-hale.md`, `biblia/adoctrinamiento.md`
+
+## D-053 — Dónde se manipuló y dónde no
+
+- **Fecha:** 2026-12-20
+- **Decisión:** los cambios de Hale no tocaron a ninguna de las tres IA de las naves: ahí la vigilancia era muy estricta y cualquier cambio lo habría delatado. Sus empresas, proveedoras de IA para temas genéticos, tuvieron acceso solo a una parte del proyecto, y prepararon intencionalmente sus modelos para permitir pequeños ajustes sin alertar.
+- **Impacto:** deslinda a Alecto, Megera y Tisífone, que llegan limpias. Y explica por qué once auditorías no vieron nada: la detección automática venía desafinada de fábrica. Lo que hizo Chinchilla pasó revisión en parte porque las herramientas que revisaban estaban hechas para no marcarlo.
+- **Afecta:** `biblia/personajes/las-tres-ia.md`, `biblia/adoctrinamiento.md`
+
+## D-054 — Claudia Rueda carga con toda la culpa
+
+- **Fecha:** 2026-12-20
+- **Decisión:** Claudia Rueda cae en la redada y acepta toda la culpa del entramado. Cada vez que Richard está a punto de caer, pone en marcha planes para desviar la atención, y al final asume la responsabilidad.
+- **Impacto:** sostiene D-042: hay un culpable con nombre, el caso se cierra y cerrar un caso es dejar de buscar. Ella es el mecanismo concreto por el que Hale nunca aparece.
+- **Afecta:** `biblia/personajes.md`, `libros/libro-1/escaleta.md`
+
+## D-055 — Lorenzo es el padre, y la gata
+
+- **Fecha:** 2026-12-20
+- **Reemplaza a:** la propuesta del capítulo 2 de que no lo era
+- **Decisión:** Lorenzo sí es el padre de los hijos de Emi. Se enamoraron en la universidad, los dos sin tener claro su objetivo en la vida. Al principio decía sin miramientos que los hijos no le importaban; su gata le enseñó a ser mejor persona, y cuando la perdió entendió que no podía seguir siendo como pensaba.
+- **Impacto:** todo lo que Lorenzo defiende sobre el mundo de aquí deja de ser abstracto. Y su cambio no viene de una idea sino de un animal, lo que lo hace más humano y prepara su final (D-056). Hay que corregir el capítulo 2.
+- **Afecta:** `biblia/personajes/lorenzo-bellandi.md`, `libros/libro-1/capitulos/02-lo-que-se-queda.md`
+
+## D-056 — El final de Lorenzo
+
+- **Fecha:** 2026-12-20
+- **Decisión:** con los años todos acaban dándole la razón, pero él ya se agotó: la vida se le fue en demostrar sus puntos. Tiene varias enfermedades poco tratables, sin dinero y sin grupo de apoyo. Solo, sin contacto con sus hijos ni con Emi, se acuesta, saca una foto de su gata y llora. No se cuenta más, pero se entiende que no despierta al día siguiente.
+- **Impacto:** cierra la pregunta "¿de qué sirvió?" de la peor manera posible: sirvió, y llegó tarde para él. Falta decidir dónde va esta escena, porque no cabe dentro del libro 1.
+- **Afecta:** `biblia/personajes/lorenzo-bellandi.md`
+
+## D-057 — El final de Chinchilla
+
+- **Fecha:** 2026-12-20
+- **Decisión:** después de la conversación con Emi intenta quitarse la vida en su departamento y no puede. Entiende que traicionó a la única persona que le dio la oportunidad que todos le negaron. Acepta un último pago de Hale y se marcha a otro país; su novio lo deja y todo a su alrededor se desmorona de golpe. Sabe que va a morir y es demasiado cobarde para arrepentirse. Al llegar a su nuevo destino, un "accidente" le quita la vida.
+- **Impacto:** nadie lo descubre nunca (D-037) y aun así no se salva. El "accidente" cierra el circuito de D-058 sin que Hale aparezca jamás.
+- **Afecta:** `biblia/personajes/francisco-chinchilla.md`
+
+## D-058 — La vida de Chinchilla fue construida
+
+- **Fecha:** 2026-12-20
+- **Decisión:** Chinchilla solo le debe a Hale. La red de Hale se encargó de limitarle otras fuentes y oportunidades. El departamento a buen precio, el novio encantador, la vida de lujo: todo fue cuidadosamente construido y orquestado para tener una conexión directa con Emi.
+- **Impacto:** cambia el género de su historia. Deja de ser un hombre que se corrompió poco a poco y pasa a ser un hombre cultivado durante años para un solo uso. Su descubrimiento del capítulo 20 ("la deuda nunca fue el motivo") se vuelve otra ilusión dentro de la jaula. Falta decidir cuándo se entera el lector.
+- **Afecta:** `biblia/personajes/francisco-chinchilla.md`, `biblia/personajes/richard-hale.md`
+
+## D-059 — La amiga de la secundaria
+
+- **Fecha:** 2026-12-20
+- **Reemplaza a:** D-047 en el género del personaje
+- **Decisión:** fue una amiga, no un amigo, quien le enseñó a leer la mano. Emi, al salir de una escuela, un trabajo o una construcción social, lo abandona todo: no es capaz de conservar un vínculo fuera de su entorno cercano. Hoy no sabe qué fue de ella y a veces ni la recuerda, pero conserva un libro de lectura de manos en un cajón olvidado de la vieja casa de sus padres.
+- **Impacto:** explica por qué el vínculo con Chinchilla duró dieciséis años: sobrevivió porque él nunca salió de su entorno. Y el libro en el cajón es el objeto donde esa creencia vive, lo que permite mostrarla sin que ella la defienda.
+- **Afecta:** `biblia/personajes/emi-hoshino.md`
+
+## D-060 — El camino de Emi hasta el Consejo
+
+- **Fecha:** 2026-12-20
+- **Decisión:** al terminar la universidad, una profesora investigadora le ayudó con su tesis. Años después de tener a sus hijos, buscando empleo, esa profesora le dio trabajo en una compañía privada de investigación genética dedicada a mejorar la salud de personas adineradas. Sus aportaciones la hicieron escalar. Antes de que existiera el Consejo fue invitada como experta para estudiar cómo llevar una generación a un planeta exterior, y su visión dio forma a lo que se llamó CCV.
+- **Impacto:** Emi no es una académica pura: su carrera empezó alargándole la vida a los ricos, lo que la pone más cerca de Hale de lo que le gustaría. Y el Consejo nació de su visión, así que dirigirlo no es un accidente. Esto contradice en parte el capítulo 3, que habla de once vetos.
+- **Afecta:** `biblia/personajes/emi-hoshino.md`, `biblia/la-tierra.md`, `libros/libro-1/capitulos/03-el-consejo.md`
+
+## D-061 — De dónde sacó Emi la idea de tres
+
+- **Fecha:** 2026-12-20
+- **Decisión:** Emi creció viendo una serie de animación donde tres computadoras deciden en conjunto, y se identificaba con la científica que las construyó, cuidándose de no ser seducida por su superior; por eso levantó un escudo en el trabajo. También leyó a Arthur C. Clarke, donde todo se hace por triplicado. Para ella las tres no son personalidades de una persona, sino tres personalidades racionales.
+- **Impacto:** el argumento de ingeniería del capítulo 13 es lo que ella dice en las juntas; esto es por qué se le ocurrió. Conviene dejarlo como un detalle interior y breve, sin nombrar obras en el texto.
+- **Afecta:** `biblia/personajes/las-tres-ia.md`, `biblia/personajes/emi-hoshino.md`
+
+## D-062 — Cómo nota Megera lo de los hashes
+
+- **Fecha:** 2026-12-20
+- **Decisión:** cada nave lleva estadísticas completas autogestionadas, y el encargo de Megera es trabajar con todos esos datos y buscar desajustes. Como el cambio de Tisífone es lento y progresivo, no se ve ninguna relación; al extender la escala a décadas aparece una tendencia invisible para la vida y el pensamiento humanos.
+- **Impacto:** da la escala en que se descubre y la razón por la que nadie lo habría visto antes. Es un hallazgo que solo una mente que vive siglos puede tener.
+- **Afecta:** `biblia/personajes/las-tres-ia.md`
+
+## D-063 — Cifras del presupuesto confirmadas
+
+- **Fecha:** 2026-12-20
+- **Decisión:** se confirman las cifras del capítulo 9: la misión consume el 14% de la capacidad industrial pesada del planeta durante 18 años, con 61% de fondos públicos comprometidos y 39% privado en negociación.
+- **Afecta:** `biblia/la-tierra.md`
